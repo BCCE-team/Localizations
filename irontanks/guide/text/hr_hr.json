@@ -3,193 +3,173 @@
   "language": "hr_hr",
   "pages": {
     "irontanks/block/copper_tank": [
-      "Spremi više tekućine za svoje strojeve.",
-      "Bakreni spremnik ima kapacitet od 27 kanti (27.000 mB).",
-      "Ako postoji odgovarajuća nadogradnja, spremnik se može zamijeniti bez gubitka sadržaja.",
-      "Povezivanje",
-      "Kompatibilni spremnici mogu se povezati okomito. BuildCraftove cijevi i strojevi mogu izravno puniti i prazniti spremnik."
+      "Više prostora za tekućine koje pokreću industriju.",
+      "Rana razina skladištenja metala, s 11 više kanti po bloku od standardnog spremnika od 16 kante BuildCraft.\n\nKapacitet: 27 kanti (27,000 mB) po bloku.",
+      "Koristite odgovarajuću nadogradnju na mjestu kako biste promijenili postavljeni spremnik bez njegovog pražnjenja.",
+      "Rad",
+      "Postavite obične Iron Tanks spremnike direktno iznad ili ispod jednog drugog ili ih kombinirajte s normalnim BuildCraft spremnicima kako biste formirali stupac. Ukupni kapacitet je zbroj kompatibilnih spremnika. Susjedni spremnici na istoj razini ostaju odvojeni. Tekućine se talože prema dnu, a plinovi prema vrhu. Različite tekućine se ne miješaju. Koristite uobičajene interakcije kanti BuildCraft, cijevi za tekućine i izlaz komparatora. Sam spremnik ne ispumpava tekućinu kroz cijev; koristite prikladnu cijev za ekstrakciju ili drugi stroj koji je prazni.",
+      "Dobivanje i izrada",
+      "Izradite novi bakreni spremnik koristeći stakleni spremnik BuildCraft kao ulazni spremnik.\n\n<recipes_usages stack=\"irontanks:copper_tank\"/>",
+      "Nadogradnje na mjestu",
+      "Za postavljeni tenk, držite odgovarajući predmet za nadogradnju i upotrijebite ga na izvornom tenku. Blok se vraća na mjesto, zajednička svojstva stanja bloka i pohranjena tekućina se kopiraju, a novi tenk uravnotežuje svoj stupac. Jedan predmet za nadogradnju se troši pri uspjehu u preživljavanju; kreativni igrači ga zadržavaju. Neusklađeni izvorni tenk se ne pretvara. Ovo se razlikuje od izrade novog tenka s predmetom tenka u mreži za izradu: koristite nadogradnju na mjestu kada je važno očuvanje tekućine koja se već nalazi u postavljenom bloku.\n\n<chapter name=\"Nadogradnja u ovaj tenk\"/>\n\nNadogradnja iz staklenog u bakreni tenk: BuildCraft Stakleni tenk (16 kante) -> Bakreni tenk (27 kante).\n\n<recipes_usages stack=\"irontanks:glass_copper_upgrade\"/>\n\n<chapter name=\"Nadogradnja iz ovog tenka\"/>\n\nNadogradnja tenka iz bakra u željezo: Bakreni tenk (27 kanti) -> Željezni tenk (32 kanti).\n\n<recipes_usages stack=\"irontanks:copper_iron_upgrade\"/>\n\nNadogradnja tenka iz bakra u srebro: Bakreni tenk (27 kanti) -> Srebrni tenk (43 kanti).\n\n<recipes_usages stack=\"irontanks:copper_silver_upgrade\"/>",
+      "Povezani tenkovi",
+      "[Spremnik](buildcraftfactory:block/tank)\n\n[Željezni spremnik](irontanks:block/iron_tank)\n\n[Srebrni spremnik](irontanks:block/silver_tank)"
     ],
     "irontanks/block/iron_tank": [
-      "Spremi više tekućine za svoje strojeve.",
-      "Željezni spremnik ima kapacitet od 32 kante (32.000 mB).",
-      "Ako postoji odgovarajuća nadogradnja, spremnik se može zamijeniti bez gubitka sadržaja.",
-      "Povezivanje",
-      "Kompatibilni spremnici mogu se povezati okomito. BuildCraftove cijevi i strojevi mogu izravno puniti i prazniti spremnik."
+      "Više prostora za tekućine koje pokreću industriju.",
+      "Osnovni sloj za skladištenje željeza. Njegova dva puta od stakla ili bakra daju izbor materijala i napredovanja.\n\nKapacitet: 32 kanti (32,000 mB) po bloku.",
+      "Koristite odgovarajuću nadogradnju na mjestu kako biste promijenili postavljeni spremnik bez njegovog pražnjenja.",
+      "Rad",
+      "Postavite obične Iron Tanks spremnike direktno iznad ili ispod jednog drugog ili ih kombinirajte s normalnim BuildCraft spremnicima kako biste formirali stupac. Ukupni kapacitet je zbroj kompatibilnih spremnika. Susjedni spremnici na istoj razini ostaju odvojeni. Tekućine se talože prema dnu, a plinovi prema vrhu. Različite tekućine se ne miješaju. Koristite uobičajene interakcije kanti BuildCraft, cijevi za tekućine i izlaz komparatora. Sam spremnik ne ispumpava tekućinu kroz cijev; koristite prikladnu cijev za ekstrakciju ili drugi stroj koji je prazni. Željezni spremnik ispod bakrenog spremnika formira stupac od kanti 59 kada oba sadrže kompatibilnu tekućinu.",
+      "Dobivanje i izrada",
+      "Izradite novi željezni spremnik koristeći bakreni spremnik kao ulazni spremnik.\n\nIzradite novi Željezni tenk koristeći BuildCraft Stakleni tenk kao ulazni tenk.\n\nZaseban recept za izradu koristi Željezni tenk za izradu Srebrnog tenka, ali nema predmeta za nadogradnju od Željeza do Srebra.\n\n<recipes_usages stack=\"irontanks:iron_tank\"/>",
+      "Nadogradnje na mjestu",
+      "Za postavljeni tenk, držite odgovarajući predmet za nadogradnju i upotrijebite ga na izvornom tenku. Blok se vraća na mjesto, zajednička svojstva stanja bloka i pohranjena tekućina se kopiraju, a novi tenk uravnotežuje svoj stupac. Jedan predmet za nadogradnju se troši pri uspjehu u preživljavanju; kreativni igrači ga zadržavaju. Neusklađeni izvorni tenk se ne pretvara. Ovo se razlikuje od izrade novog tenka s predmetom tenka u mreži za izradu: koristite nadogradnju na mjestu kada je važno očuvanje tekućine koja se već nalazi u postavljenom bloku.\n\n<chapter name=\"Nadogradnja u ovaj tenk\"/>\n\nNadogradnja od Stakla do Željeznog tenka: BuildCraft Stakleni tenk (16 kante) -> Željezni tenk (32 kante).\n\n<recipes_usages stack=\"irontanks:glass_iron_upgrade\"/>\n\nNadogradnja tenka iz bakra u željezo: Bakreni tenk (27 kanti) -> Željezni tenk (32 kanti).\n\n<recipes_usages stack=\"irontanks:copper_iron_upgrade\"/>\n\n<chapter name=\"Nadogradnja iz ovog tenka\"/>\n\nNadogradnja od Željeza do Zlatnog tenka: Željezni tenk (32 kante) -> Zlatni tenk (48 kante).\n\n<recipes_usages stack=\"irontanks:iron_gold_upgrade\"/>",
+      "Povezani tenkovi",
+      "[Spremnik](buildcraftfactory:block/tank)\n\n[Bakreni spremnik](irontanks:block/copper_tank)\n\n[Zlatni spremnik](irontanks:block/gold_tank)\n\n[Srebrni spremnik](irontanks:block/silver_tank)"
     ],
     "irontanks/block/silver_tank": [
-      "Spremi više tekućine za svoje strojeve.",
-      "Srebrni spremnik ima kapacitet od 43 kante (43.000 mB).",
-      "Ako postoji odgovarajuća nadogradnja, spremnik se može zamijeniti bez gubitka sadržaja.",
-      "Povezivanje",
-      "Kompatibilni spremnici mogu se povezati okomito. BuildCraftove cijevi i strojevi mogu izravno puniti i prazniti spremnik."
+      "Više prostora za tekućine koje pokreću industriju.",
+      "Alternativa većeg kapaciteta željezu prije zlata. Srebrni recepti zahtijevaju kompatibilnu srebrnu polugu koju isporučuje drugi mod.\n\nKapacitet: 43 kanti (43,000 mB) po bloku.",
+      "Koristite odgovarajuću nadogradnju na mjestu kako biste promijenili postavljeni spremnik bez njegovog pražnjenja.",
+      "Rad",
+      "Postavite obične Iron Tanks spremnike direktno iznad ili ispod jednog drugog ili ih kombinirajte s normalnim BuildCraft spremnicima kako biste formirali stupac. Ukupni kapacitet je zbroj kompatibilnih spremnika. Susjedni spremnici na istoj razini ostaju odvojeni. Tekućine se talože prema dnu, a plinovi prema vrhu. Različite tekućine se ne miješaju. Koristite uobičajene interakcije kanti BuildCraft, cijevi za tekućine i izlaz komparatora. Sam spremnik ne ispumpava tekućinu kroz cijev; koristite prikladnu cijev za ekstrakciju ili drugi stroj koji je prazni.",
+      "Dobivanje i izrada",
+      "Izradite novi srebrni tenk koristeći bakreni tenk kao ulazni tenk.\n\nIzradite novi srebrni tenk koristeći željezni tenk kao ulazni tenk.\n\nŽeljezo u srebro dostupno je samo kao recept za izradu. Ne postoji predmet za nadogradnju na mjestu od željeza do srebra; nadogradnja bakrenog tenka u srebro je podržana ruta na mjestu.\n\nOdgovarajuća metalna oznaka mora sadržavati dostupan sastojak u vašem modpacku da bi recept bio upotrebljiv.\n\n<recipes_usages stack=\"irontanks:silver_tank\"/>",
+      "Nadogradnje na mjestu",
+      "Za postavljeni tenk, držite odgovarajući predmet za nadogradnju i upotrijebite ga na izvornom tenku. Blok se vraća na mjesto, zajednička svojstva stanja bloka i pohranjena tekućina se kopiraju, a novi tenk uravnotežuje svoj stupac. Jedan predmet za nadogradnju se troši pri uspjehu u preživljavanju; kreativni igrači ga zadržavaju. Neusklađeni izvorni tenk se ne pretvara. Ovo se razlikuje od izrade novog tenka s predmetom tenka u mreži za izradu: koristite nadogradnju na mjestu kada je važno očuvanje tekućine koja se već nalazi u postavljenom bloku.\n\n<chapter name=\"Nadogradnja u ovaj tenk\"/>\n\nNadogradnja tenka iz bakra u srebro: Bakreni tenk (27 kanti) -> Srebrni tenk (43 kanti).\n\n<recipes_usages stack=\"irontanks:copper_silver_upgrade\"/>\n\n<chapter name=\"Nadogradnja iz ovog tenka\"/>\n\nNadogradnja tenka od srebra do zlata: Srebrni tenk (43 kanti) -> Zlatni tenk (48 kanti).\n\n<recipes_usages stack=\"irontanks:silver_gold_upgrade\"/>",
+      "Povezani tenkovi",
+      "[Bakreni spremnik](irontanks:block/copper_tank)\n\n[Zlatni spremnik](irontanks:block/gold_tank)\n\n[Željezni spremnik](irontanks:block/iron_tank)\n\n[Spremnik](buildcraftfactory:block/tank)"
     ],
     "irontanks/block/gold_tank": [
-      "Spremi više tekućine za svoje strojeve.",
-      "Zlatni spremnik ima kapacitet od 48 kanti (48.000 mB).",
-      "Ako postoji odgovarajuća nadogradnja, spremnik se može zamijeniti bez gubitka sadržaja.",
-      "Povezivanje",
-      "Kompatibilni spremnici mogu se povezati okomito. BuildCraftove cijevi i strojevi mogu izravno puniti i prazniti spremnik."
+      "Više prostora za tekućine koje pokreću industriju.",
+      "Sljedeća razina skladištenja nakon željeza ili srebra i uobičajena ruta do dijamanta.\n\nKapacitet: 48 kanti (48,000 mB) po bloku.",
+      "Koristite odgovarajuću nadogradnju na mjestu kako biste promijenili postavljeni spremnik bez njegovog pražnjenja.",
+      "Rad",
+      "Postavite obične Iron Tanks spremnike direktno iznad ili ispod jednog drugog ili ih kombinirajte s normalnim BuildCraft spremnicima kako biste formirali stupac. Ukupni kapacitet je zbroj kompatibilnih spremnika. Susjedni spremnici na istoj razini ostaju odvojeni. Tekućine se talože prema dnu, a plinovi prema vrhu. Različite tekućine se ne miješaju. Koristite uobičajene interakcije kanti BuildCraft, cijevi za tekućine i izlaz komparatora. Sam spremnik ne ispumpava tekućinu kroz cijev; koristite prikladnu cijev za ekstrakciju ili drugi stroj koji je prazni.",
+      "Dobivanje i izrada",
+      "Izradite novi Zlatni tenk koristeći Željezni tenk kao ulazni tenk.\n\nIzradite novi Zlatni tenk koristeći Srebrni tenk kao ulazni tenk.\n\n<recipes_usages stack=\"irontanks:gold_tank\"/>",
+      "Nadogradnje na mjestu",
+      "Za postavljeni tenk, držite odgovarajući predmet za nadogradnju i upotrijebite ga na izvornom tenku. Blok se vraća na mjesto, zajednička svojstva stanja bloka i pohranjena tekućina se kopiraju, a novi tenk uravnotežuje svoj stupac. Jedan predmet za nadogradnju se troši pri uspjehu u preživljavanju; kreativni igrači ga zadržavaju. Neusklađeni izvorni tenk se ne pretvara. Ovo se razlikuje od izrade novog tenka s predmetom tenka u mreži za izradu: koristite nadogradnju na mjestu kada je važno očuvanje tekućine koja se već nalazi u postavljenom bloku.\n\n<chapter name=\"Nadogradnja u ovaj tenk\"/>\n\nNadogradnja od Željeza do Zlatnog tenka: Željezni tenk (32 kante) -> Zlatni tenk (48 kante).\n\n<recipes_usages stack=\"irontanks:iron_gold_upgrade\"/>\n\nNadogradnja tenka od srebra do zlata: Srebrni tenk (43 kanti) -> Zlatni tenk (48 kanti).\n\n<recipes_usages stack=\"irontanks:silver_gold_upgrade\"/>\n\n<chapter name=\"Nadogradnja iz ovog tenka\"/>\n\nNadogradnja od Zlatnog do Dijamantnog tenka: Zlatni tenk (48 kanti) -> Dijamantni tenk (64 kanti).\n\n<recipes_usages stack=\"irontanks:gold_diamond_upgrade\"/>",
+      "Povezani tenkovi",
+      "[Željezni spremnik](irontanks:block/iron_tank)\n\n[Srebrni spremnik](irontanks:block/silver_tank)\n\n[Dijamantni spremnik](irontanks:block/diamond_tank)\n\n[Spremnik](buildcraftfactory:block/tank)"
     ],
     "irontanks/block/diamond_tank": [
-      "Spremi više tekućine za svoje strojeve.",
-      "Dijamantni spremnik ima kapacitet od 64 kante (64.000 mB).",
-      "Ako postoji odgovarajuća nadogradnja, spremnik se može zamijeniti bez gubitka sadržaja.",
-      "Povezivanje",
-      "Kompatibilni spremnici mogu se povezati okomito. BuildCraftove cijevi i strojevi mogu izravno puniti i prazniti spremnik."
+      "Više prostora za tekućine koje pokreću industriju.",
+      "Skladišna razina od 64 kanti s tri grane nadogradnje: otpornost na eksploziju, smaragd ili aluminij.\n\nKapacitet: 64 kanti (64,000 mB) po bloku.",
+      "Koristite odgovarajuću nadogradnju na mjestu kako biste promijenili postavljeni spremnik bez njegovog pražnjenja.",
+      "Rad",
+      "Postavite obične Iron Tanks spremnike direktno iznad ili ispod jednog drugog ili ih kombinirajte s normalnim BuildCraft spremnicima kako biste formirali stupac. Ukupni kapacitet je zbroj kompatibilnih spremnika. Susjedni spremnici na istoj razini ostaju odvojeni. Tekućine se talože prema dnu, a plinovi prema vrhu. Različite tekućine se ne miješaju. Koristite uobičajene interakcije kanti BuildCraft, cijevi za tekućine i izlaz komparatora. Sam spremnik ne ispumpava tekućinu kroz cijev; koristite prikladnu cijev za ekstrakciju ili drugi stroj koji je prazni.",
+      "Dobivanje i izrada",
+      "Izradite novi Dijamantni tenk koristeći Zlatni tenk kao ulazni tenk.\n\n<recipes_usages stack=\"irontanks:diamond_tank\"/>",
+      "Nadogradnje na mjestu",
+      "Za postavljeni tenk, držite odgovarajući predmet za nadogradnju i upotrijebite ga na izvornom tenku. Blok se vraća na mjesto, zajednička svojstva stanja bloka i pohranjena tekućina se kopiraju, a novi tenk uravnotežuje svoj stupac. Jedan predmet za nadogradnju se troši pri uspjehu u preživljavanju; kreativni igrači ga zadržavaju. Neusklađeni izvorni tenk se ne pretvara. Ovo se razlikuje od izrade novog tenka s predmetom tenka u mreži za izradu: koristite nadogradnju na mjestu kada je važno očuvanje tekućine koja se već nalazi u postavljenom bloku.\n\n<chapter name=\"Nadogradnja u ovaj tenk\"/>\n\nNadogradnja od Zlatnog do Dijamantnog tenka: Zlatni tenk (48 kanti) -> Dijamantni tenk (64 kanti).\n\n<recipes_usages stack=\"irontanks:gold_diamond_upgrade\"/>\n\n<chapter name=\"Nadogradnja iz ovog tenka\"/>\n\nNadogradnja spremnika s dijamantnog na opsidijanski: Dijamantni spremnik (64 kanti) -> Opsidijanski spremnik (64 kanti).\n\n<recipes_usages stack=\"irontanks:diamond_obsidian_upgrade\"/>\n\nNadogradnja spremnika s dijamantnog na smaragdni: Dijamantni spremnik (64 kanti) -> Smaragdni spremnik (96 kanti).\n\n<recipes_usages stack=\"irontanks:diamond_emerald_upgrade\"/>\n\nNadogradnja spremnika s dijamantnog na aluminijski: Dijamantni spremnik (64 kanti) -> Aluminijski spremnik (96 kanti).\n\n<recipes_usages stack=\"irontanks:diamond_aluminium_upgrade\"/>",
+      "Povezani tenkovi",
+      "[Zlatni spremnik](irontanks:block/gold_tank)\n\n[Opsidijanski spremnik](irontanks:block/obsidian_tank)\n\n[Smaragdni spremnik](irontanks:block/emerald_tank)\n\n[Aluminijski spremnik](irontanks:block/aluminium_tank)\n\n[Spremnik](buildcraftfactory:block/tank)"
     ],
     "irontanks/block/obsidian_tank": [
-      "Spremi više tekućine za svoje strojeve.",
-      "Opsidijanski spremnik ima kapacitet od 64 kante (64.000 mB).",
-      "Ako postoji odgovarajuća nadogradnja, spremnik se može zamijeniti bez gubitka sadržaja.",
-      "Povezivanje",
-      "Kompatibilni spremnici mogu se povezati okomito. BuildCraftove cijevi i strojevi mogu izravno puniti i prazniti spremnik."
+      "Više prostora za tekućine koje pokreću industriju.",
+      "Alternativa dijamantnom spremniku s istim kapacitetom i puno većom otpornošću na eksploziju. Koristi istu mehaniku fluida kao i obični spremnici.\n\nKapacitet: 64 kanti (64,000 mB) po bloku.",
+      "Koristite odgovarajuću nadogradnju na mjestu kako biste promijenili postavljeni spremnik bez njegovog pražnjenja.",
+      "Rad",
+      "Postavite obične Iron Tanks spremnike direktno iznad ili ispod jednog drugog ili ih kombinirajte s normalnim BuildCraft spremnicima kako biste formirali stupac. Ukupni kapacitet je zbroj kompatibilnih spremnika. Susjedni spremnici na istoj razini ostaju odvojeni. Tekućine se talože prema dnu, a plinovi prema vrhu. Različite tekućine se ne miješaju. Koristite uobičajene interakcije kanti BuildCraft, cijevi za tekućine i izlaz komparatora. Sam spremnik ne ispumpava tekućinu kroz cijev; koristite prikladnu cijev za ekstrakciju ili drugi stroj koji je prazni.",
+      "Dobivanje i izrada",
+      "Izradite novi Opsidijanski tenk koristeći Dijamantni tenk kao ulazni tenk.\n\nOdaberite opsidijan zbog otpornosti na eksplozije, a ne zbog dodatnog kapaciteta tekućine. Dijamantni i obsidijan sadrže 64 kanti.\n\n<recipes_usages stack=\"irontanks:obsidian_tank\"/>",
+      "Nadogradnje na mjestu",
+      "Za postavljeni tenk, držite odgovarajući predmet za nadogradnju i upotrijebite ga na izvornom tenku. Blok se vraća na mjesto, zajednička svojstva stanja bloka i pohranjena tekućina se kopiraju, a novi tenk uravnotežuje svoj stupac. Jedan predmet za nadogradnju se troši pri uspjehu u preživljavanju; kreativni igrači ga zadržavaju. Neusklađeni izvorni tenk se ne pretvara. Ovo se razlikuje od izrade novog tenka s predmetom tenka u mreži za izradu: koristite nadogradnju na mjestu kada je važno očuvanje tekućine koja se već nalazi u postavljenom bloku.\n\n<chapter name=\"Nadogradnja u ovaj tenk\"/>\n\nNadogradnja spremnika s dijamantnog na opsidijanski: Dijamantni spremnik (64 kanti) -> Opsidijanski spremnik (64 kanti).\n\n<recipes_usages stack=\"irontanks:diamond_obsidian_upgrade\"/>\n\nNema daljnjih nadogradnji na licu mjesta za ovu razinu.",
+      "Povezani tenkovi",
+      "[Dijamantni spremnik](irontanks:block/diamond_tank)\n\n[Spremnik](buildcraftfactory:block/tank)"
     ],
     "irontanks/block/emerald_tank": [
-      "Spremi više tekućine za svoje strojeve.",
-      "Smaragdni spremnik ima kapacitet od 96 kanti (96.000 mB).",
-      "Ako postoji odgovarajuća nadogradnja, spremnik se može zamijeniti bez gubitka sadržaja.",
-      "Povezivanje",
-      "Kompatibilni spremnici mogu se povezati okomito. BuildCraftove cijevi i strojevi mogu izravno puniti i prazniti spremnik."
+      "Više prostora za tekućine koje pokreću industriju.",
+      "Slobodna razina s 96 kanti i jedna ruta od dijamanta do nehrđajućeg čelika.\n\nKapacitet: 96 kanti (96,000 mB) po bloku.",
+      "Koristite odgovarajuću nadogradnju na mjestu kako biste promijenili postavljeni spremnik bez njegovog pražnjenja.",
+      "Rad",
+      "Postavite obične Iron Tanks spremnike direktno iznad ili ispod jednog drugog ili ih kombinirajte s normalnim BuildCraft spremnicima kako biste formirali stupac. Ukupni kapacitet je zbroj kompatibilnih spremnika. Susjedni spremnici na istoj razini ostaju odvojeni. Tekućine se talože prema dnu, a plinovi prema vrhu. Različite tekućine se ne miješaju. Koristite uobičajene interakcije kanti BuildCraft, cijevi za tekućine i izlaz komparatora. Sam spremnik ne ispumpava tekućinu kroz cijev; koristite prikladnu cijev za ekstrakciju ili drugi stroj koji je prazni.",
+      "Dobivanje i izrada",
+      "Izradite novi Smaragdni tenk koristeći Dijamantni tenk kao ulazni tenk.\n\n<recipes_usages stack=\"irontanks:emerald_tank\"/>",
+      "Nadogradnje na mjestu",
+      "Za postavljeni tenk, držite odgovarajući predmet za nadogradnju i upotrijebite ga na izvornom tenku. Blok se vraća na mjesto, zajednička svojstva stanja bloka i pohranjena tekućina se kopiraju, a novi tenk uravnotežuje svoj stupac. Jedan predmet za nadogradnju se troši pri uspjehu u preživljavanju; kreativni igrači ga zadržavaju. Neusklađeni izvorni tenk se ne pretvara. Ovo se razlikuje od izrade novog tenka s predmetom tenka u mreži za izradu: koristite nadogradnju na mjestu kada je važno očuvanje tekućine koja se već nalazi u postavljenom bloku.\n\n<chapter name=\"Nadogradnja u ovaj tenk\"/>\n\nNadogradnja spremnika s dijamantnog na smaragdni: Dijamantni spremnik (64 kanti) -> Smaragdni spremnik (96 kanti).\n\n<recipes_usages stack=\"irontanks:diamond_emerald_upgrade\"/>\n\n<chapter name=\"Nadogradnja iz ovog tenka\"/>\n\nNadogradnja od Smaragdnog do Nehrđajućeg čelika: Smaragdni tenk (96 kanti) -> Tenk od Nehrđajućeg čelika (128 kanti).\n\n<recipes_usages stack=\"irontanks:emerald_stainlesssteel_upgrade\"/>",
+      "Povezani tenkovi",
+      "[Dijamantni spremnik](irontanks:block/diamond_tank)\n\n[Spremnik od nehrđajućeg čelika](irontanks:block/stainlesssteel_tank)\n\n[Spremnik](buildcraftfactory:block/tank)"
     ],
     "irontanks/block/aluminium_tank": [
-      "Spremi više tekućine za svoje strojeve.",
-      "Aluminijski spremnik ima kapacitet od 96 kanti (96.000 mB).",
-      "Ako postoji odgovarajuća nadogradnja, spremnik se može zamijeniti bez gubitka sadržaja.",
-      "Povezivanje",
-      "Kompatibilni spremnici mogu se povezati okomito. BuildCraftove cijevi i strojevi mogu izravno puniti i prazniti spremnik."
+      "Više prostora za tekućine koje pokreću industriju.",
+      "Alternativa smaragdnom s istim kapacitetom. Njegovi recepti zahtijevaju kompatibilni aluminijski ingot.\n\nKapacitet: 96 kanti (96,000 mB) po bloku.",
+      "Koristite odgovarajuću nadogradnju na mjestu kako biste promijenili postavljeni spremnik bez njegovog pražnjenja.",
+      "Rad",
+      "Postavite obične Iron Tanks spremnike direktno iznad ili ispod jednog drugog ili ih kombinirajte s normalnim BuildCraft spremnicima kako biste formirali stupac. Ukupni kapacitet je zbroj kompatibilnih spremnika. Susjedni spremnici na istoj razini ostaju odvojeni. Tekućine se talože prema dnu, a plinovi prema vrhu. Različite tekućine se ne miješaju. Koristite uobičajene interakcije kanti BuildCraft, cijevi za tekućine i izlaz komparatora. Sam spremnik ne ispumpava tekućinu kroz cijev; koristite prikladnu cijev za ekstrakciju ili drugi stroj koji je prazni.",
+      "Dobivanje i izrada",
+      "Izradite novi aluminijski spremnik koristeći dijamantni spremnik kao ulazni spremnik.\n\nOdgovarajuća metalna oznaka mora sadržavati dostupan sastojak u vašem modpacku da bi recept bio upotrebljiv.\n\n<recipes_usages stack=\"irontanks:aluminium_tank\"/>",
+      "Nadogradnje na mjestu",
+      "Za postavljeni tenk, držite odgovarajući predmet za nadogradnju i upotrijebite ga na izvornom tenku. Blok se vraća na mjesto, zajednička svojstva stanja bloka i pohranjena tekućina se kopiraju, a novi tenk uravnotežuje svoj stupac. Jedan predmet za nadogradnju se troši pri uspjehu u preživljavanju; kreativni igrači ga zadržavaju. Neusklađeni izvorni tenk se ne pretvara. Ovo se razlikuje od izrade novog tenka s predmetom tenka u mreži za izradu: koristite nadogradnju na mjestu kada je važno očuvanje tekućine koja se već nalazi u postavljenom bloku.\n\n<chapter name=\"Nadogradnja u ovaj tenk\"/>\n\nNadogradnja spremnika s dijamantnog na aluminijski: Dijamantni spremnik (64 kanti) -> Aluminijski spremnik (96 kanti).\n\n<recipes_usages stack=\"irontanks:diamond_aluminium_upgrade\"/>\n\n<chapter name=\"Nadogradnja iz ovog tenka\"/>\n\nNadogradnja spremnika od aluminija do nehrđajućeg čelika: Aluminijski spremnik (96 kanti) -> Spremnik od nehrđajućeg čelika (128 kanti).\n\n<recipes_usages stack=\"irontanks:aluminium_stainlesssteel_upgrade\"/>",
+      "Povezani tenkovi",
+      "[Dijamantni spremnik](irontanks:block/diamond_tank)\n\n[Spremnik od nehrđajućeg čelika](irontanks:block/stainlesssteel_tank)\n\n[Spremnik](buildcraftfactory:block/tank)"
     ],
     "irontanks/block/stainlesssteel_tank": [
-      "Spremi više tekućine za svoje strojeve.",
-      "Spremnik od nehrđajućeg čelika ima kapacitet od 128 kanti (128.000 mB).",
-      "Ako postoji odgovarajuća nadogradnja, spremnik se može zamijeniti bez gubitka sadržaja.",
-      "Povezivanje",
-      "Kompatibilni spremnici mogu se povezati okomito. BuildCraftove cijevi i strojevi mogu izravno puniti i prazniti spremnik."
+      "Više prostora za tekućine koje pokreću industriju.",
+      "Kanala razine 128 koja se može dobiti od smaragda ili aluminija i vodi do titana. Njegovi recepti zahtijevaju kompatibilni ingot od nehrđajućeg čelika.\n\nKapacitet: 128 kanti (128,000 mB) po bloku.",
+      "Koristite odgovarajuću nadogradnju na mjestu kako biste promijenili postavljeni spremnik bez njegovog pražnjenja.",
+      "Rad",
+      "Postavite obične Iron Tanks spremnike direktno iznad ili ispod jednog drugog ili ih kombinirajte s normalnim BuildCraft spremnicima kako biste formirali stupac. Ukupni kapacitet je zbroj kompatibilnih spremnika. Susjedni spremnici na istoj razini ostaju odvojeni. Tekućine se talože prema dnu, a plinovi prema vrhu. Različite tekućine se ne miješaju. Koristite uobičajene interakcije kanti BuildCraft, cijevi za tekućine i izlaz komparatora. Sam spremnik ne ispumpava tekućinu kroz cijev; koristite prikladnu cijev za ekstrakciju ili drugi stroj koji je prazni.",
+      "Dobivanje i izrada",
+      "Izradite novi spremnik od nehrđajućeg čelika koristeći aluminijski spremnik kao ulazni spremnik.\n\nIzradite novi spremnik od nehrđajućeg čelika koristeći smaragdni spremnik kao ulazni spremnik.\n\nOdgovarajuća metalna oznaka mora sadržavati dostupan sastojak u vašem modpacku da bi recept bio upotrebljiv.\n\n<recipes_usages stack=\"irontanks:stainlesssteel_tank\"/>",
+      "Nadogradnje na mjestu",
+      "Za postavljeni tenk, držite odgovarajući predmet za nadogradnju i upotrijebite ga na izvornom tenku. Blok se vraća na mjesto, zajednička svojstva stanja bloka i pohranjena tekućina se kopiraju, a novi tenk uravnotežuje svoj stupac. Jedan predmet za nadogradnju se troši pri uspjehu u preživljavanju; kreativni igrači ga zadržavaju. Neusklađeni izvorni tenk se ne pretvara. Ovo se razlikuje od izrade novog tenka s predmetom tenka u mreži za izradu: koristite nadogradnju na mjestu kada je važno očuvanje tekućine koja se već nalazi u postavljenom bloku.\n\n<chapter name=\"Nadogradnja u ovaj tenk\"/>\n\nNadogradnja od Smaragdnog do Nehrđajućeg čelika: Smaragdni tenk (96 kanti) -> Tenk od Nehrđajućeg čelika (128 kanti).\n\n<recipes_usages stack=\"irontanks:emerald_stainlesssteel_upgrade\"/>\n\nNadogradnja spremnika od aluminija do nehrđajućeg čelika: Aluminijski spremnik (96 kanti) -> Spremnik od nehrđajućeg čelika (128 kanti).\n\n<recipes_usages stack=\"irontanks:aluminium_stainlesssteel_upgrade\"/>\n\n<chapter name=\"Nadogradnja iz ovog tenka\"/>\n\nNadogradnja spremnika od nehrđajućeg čelika do titana: Spremnik od nehrđajućeg čelika (128 kanti) -> Spremnik od titana (256 kanti).\n\n<recipes_usages stack=\"irontanks:stainlesssteel_titanium_upgrade\"/>",
+      "Povezani tenkovi",
+      "[Smaragdni spremnik](irontanks:block/emerald_tank)\n\n[Aluminijski spremnik](irontanks:block/aluminium_tank)\n\n[Titanijski spremnik](irontanks:block/titanium_tank)\n\n[Spremnik](buildcraftfactory:block/tank)"
     ],
     "irontanks/block/titanium_tank": [
-      "Spremi više tekućine za svoje strojeve.",
-      "Titanijski spremnik ima kapacitet od 256 kanti (256.000 mB).",
-      "Ako postoji odgovarajuća nadogradnja, spremnik se može zamijeniti bez gubitka sadržaja.",
-      "Povezivanje",
-      "Kompatibilni spremnici mogu se povezati okomito. BuildCraftove cijevi i strojevi mogu izravno puniti i prazniti spremnik."
+      "Više prostora za tekućine koje pokreću industriju.",
+      "Skladišna razina s 256 kanti koja vodi do volframovog čelika. Njegovi recepti zahtijevaju kompatibilnu titansku polugu.\n\nKapacitet: 256 kanti (256,000 mB) po bloku.",
+      "Koristite odgovarajuću nadogradnju na mjestu kako biste promijenili postavljeni spremnik bez njegovog pražnjenja.",
+      "Rad",
+      "Postavite obične Iron Tanks spremnike direktno iznad ili ispod jednog drugog ili ih kombinirajte s normalnim BuildCraft spremnicima kako biste formirali stupac. Ukupni kapacitet je zbroj kompatibilnih spremnika. Susjedni spremnici na istoj razini ostaju odvojeni. Tekućine se talože prema dnu, a plinovi prema vrhu. Različite tekućine se ne miješaju. Koristite uobičajene interakcije kanti BuildCraft, cijevi za tekućine i izlaz komparatora. Sam spremnik ne ispumpava tekućinu kroz cijev; koristite prikladnu cijev za ekstrakciju ili drugi stroj koji je prazni.",
+      "Dobivanje i izrada",
+      "Izradite novi spremnik od titana koristeći spremnik od nehrđajućeg čelika kao ulazni spremnik.\n\nOdgovarajuća metalna oznaka mora sadržavati dostupan sastojak u vašem modpacku da bi recept bio upotrebljiv.\n\n<recipes_usages stack=\"irontanks:titanium_tank\"/>",
+      "Nadogradnje na mjestu",
+      "Za postavljeni tenk, držite odgovarajući predmet za nadogradnju i upotrijebite ga na izvornom tenku. Blok se vraća na mjesto, zajednička svojstva stanja bloka i pohranjena tekućina se kopiraju, a novi tenk uravnotežuje svoj stupac. Jedan predmet za nadogradnju se troši pri uspjehu u preživljavanju; kreativni igrači ga zadržavaju. Neusklađeni izvorni tenk se ne pretvara. Ovo se razlikuje od izrade novog tenka s predmetom tenka u mreži za izradu: koristite nadogradnju na mjestu kada je važno očuvanje tekućine koja se već nalazi u postavljenom bloku.\n\n<chapter name=\"Nadogradnja u ovaj tenk\"/>\n\nNadogradnja spremnika od nehrđajućeg čelika do titana: Spremnik od nehrđajućeg čelika (128 kanti) -> Spremnik od titana (256 kanti).\n\n<recipes_usages stack=\"irontanks:stainlesssteel_titanium_upgrade\"/>\n\n<chapter name=\"Nadogradnja iz ovog tenka\"/>\n\nNadogradnja spremnika od titana do volframovog čelika: Spremnik od titana (256 kanti) -> Spremnik od volframovog čelika (512 kanti).\n\n<recipes_usages stack=\"irontanks:titanium_tungstensteel_upgrade\"/>",
+      "Povezani tenkovi",
+      "[Spremnik od nehrđajućeg čelika](irontanks:block/stainlesssteel_tank)\n\n[Spremnik od volframova čelika](irontanks:block/tungstensteel_tank)\n\n[Spremnik](buildcraftfactory:block/tank)"
     ],
     "irontanks/block/tungstensteel_tank": [
-      "Spremi više tekućine za svoje strojeve.",
-      "Spremnik od volframova čelika ima kapacitet od 512 kanti (512.000 mB).",
-      "Ako postoji odgovarajuća nadogradnja, spremnik se može zamijeniti bez gubitka sadržaja.",
-      "Povezivanje",
-      "Kompatibilni spremnici mogu se povezati okomito. BuildCraftove cijevi i strojevi mogu izravno puniti i prazniti spremnik."
+      "Više prostora za tekućine koje pokreću industriju.",
+      "Najveća razina običnog tenka. Njegovi recepti zahtijevaju kompatibilni ingot od volframovog čelika.\n\nKapacitet: 512 kanti (512,000 mB) po bloku.",
+      "Koristite odgovarajuću nadogradnju na mjestu kako biste promijenili postavljeni spremnik bez njegovog pražnjenja.",
+      "Rad",
+      "Postavite obične Iron Tanks spremnike direktno iznad ili ispod jednog drugog ili ih kombinirajte s normalnim BuildCraft spremnicima kako biste formirali stupac. Ukupni kapacitet je zbroj kompatibilnih spremnika. Susjedni spremnici na istoj razini ostaju odvojeni. Tekućine se talože prema dnu, a plinovi prema vrhu. Različite tekućine se ne miješaju. Koristite uobičajene interakcije kanti BuildCraft, cijevi za tekućine i izlaz komparatora. Sam spremnik ne ispumpava tekućinu kroz cijev; koristite prikladnu cijev za ekstrakciju ili drugi stroj koji je prazni.",
+      "Dobivanje i izrada",
+      "Izradite novi spremnik od volframovog čelika koristeći spremnik od titana kao ulazni spremnik.\n\nOdgovarajuća metalna oznaka mora sadržavati dostupan sastojak u vašem modpacku da bi recept bio upotrebljiv.\n\n<recipes_usages stack=\"irontanks:tungstensteel_tank\"/>",
+      "Nadogradnje na mjestu",
+      "Za postavljeni tenk, držite odgovarajući predmet za nadogradnju i upotrijebite ga na izvornom tenku. Blok se vraća na mjesto, zajednička svojstva stanja bloka i pohranjena tekućina se kopiraju, a novi tenk uravnotežuje svoj stupac. Jedan predmet za nadogradnju se troši pri uspjehu u preživljavanju; kreativni igrači ga zadržavaju. Neusklađeni izvorni tenk se ne pretvara. Ovo se razlikuje od izrade novog tenka s predmetom tenka u mreži za izradu: koristite nadogradnju na mjestu kada je važno očuvanje tekućine koja se već nalazi u postavljenom bloku.\n\n<chapter name=\"Nadogradnja u ovaj tenk\"/>\n\nNadogradnja spremnika od titana do volframovog čelika: Spremnik od titana (256 kanti) -> Spremnik od volframovog čelika (512 kanti).\n\n<recipes_usages stack=\"irontanks:titanium_tungstensteel_upgrade\"/>\n\nNema daljnjih nadogradnji na licu mjesta za ovu razinu.",
+      "Povezani tenkovi",
+      "[Titanijski spremnik](irontanks:block/titanium_tank)\n\n[Spremnik](buildcraftfactory:block/tank)"
     ],
     "irontanks/block/void_tank": [
-      "Sigurno uklanjanje viška tekućine.",
-      "Spremnik za uništavanje tekućina trajno uklanja do 80 mB tekućine po tiku.",
-      "Oprez: jednom uništena tekućina ne može se vratiti.",
-      "Povezivanje",
-      "Može se povezati okomito s kompatibilnim spremnicima. Tekućina koja uđe u ovaj spremnik trajno se uklanja."
+      "Više prostora za tekućine koje pokreću industriju.",
+      "Spremnik za odlaganje, a ne nadogradnja za skladištenje. Ima međuspremnik od 8-kante (8,000 mB) i uništava do 80 mB vlastite pohranjene tekućine po taktu.",
+      "Ovaj posebni spremnik nema put nadogradnje na mjestu i ne može se pridružiti stupcu spremnika.",
+      "Rad",
+      "Spojite cijev za tekućinu ili izravno napunite spremnik. Pri 20 otkucaja u sekundi može uništiti najviše 1,600 mB u sekundi; brži unos može napuniti svoj međuspremnik i vratiti cijev. Prazni spremnik ne može spojiti normalne ili posebne spremnike u zajednički stupac tekućine. Briše samo vlastiti sadržaj, nikada sadržaj susjednog spremnika. Vrijedne tekućine držite na zasebnoj liniji.",
+      "Dobivanje i izrada",
+      "Izradite od normalnog staklenog spremnika BuildCraft, stakla, crne boje i crvene prašine.\n\n<recipes_usages stack=\"irontanks:void_tank\"/>",
+      "Nadogradnje na mjestu",
+      "Za ovaj spremnik ne postoje predmeti za nadogradnju na mjestu.",
+      "Povezani tenkovi",
+      "[Spremnik](buildcraftfactory:block/tank)"
     ],
     "irontanks/block/creative_tank": [
-      "Neograničena opskrba tekućinom za kreativnu gradnju.",
-      "Kada primi jednu vrstu tekućine, kreativni spremnik može je neograničeno isporučivati bez smanjenja zalihe.",
-      "Namijenjen je kreativnom načinu; nije običan spremnik koji se nadograđuje.",
-      "Povezivanje",
-      "Ne povezuje se okomito s drugim spremnicima kako bi se izbjeglo nekontrolirano izjednačavanje neograničenih količina tekućine."
-    ],
-    "irontanks/item/glass_copper_upgrade": [
-      "Povećaj kapacitet bez ručnog presipanja tekućine.",
-      "Nadogradnja pretvara stakleni spremnik u bakreni spremnik izravno u svijetu.",
-      "Upotrijebi predmet za nadogradnju na postojećem spremniku.",
-      "Zadržavanje sadržaja",
-      "Nadogradnja zadržava pohranjenu tekućinu u novom spremniku. Nije potrebno prethodno ga prazniti."
-    ],
-    "irontanks/item/glass_iron_upgrade": [
-      "Povećaj kapacitet bez ručnog presipanja tekućine.",
-      "Nadogradnja pretvara stakleni spremnik u željezni spremnik izravno u svijetu.",
-      "Upotrijebi predmet za nadogradnju na postojećem spremniku.",
-      "Zadržavanje sadržaja",
-      "Nadogradnja zadržava pohranjenu tekućinu u novom spremniku. Nije potrebno prethodno ga prazniti."
-    ],
-    "irontanks/item/copper_iron_upgrade": [
-      "Povećaj kapacitet bez ručnog presipanja tekućine.",
-      "Nadogradnja pretvara bakreni spremnik u željezni spremnik izravno u svijetu.",
-      "Upotrijebi predmet za nadogradnju na postojećem spremniku.",
-      "Zadržavanje sadržaja",
-      "Nadogradnja zadržava pohranjenu tekućinu u novom spremniku. Nije potrebno prethodno ga prazniti."
-    ],
-    "irontanks/item/copper_silver_upgrade": [
-      "Povećaj kapacitet bez ručnog presipanja tekućine.",
-      "Nadogradnja pretvara bakreni spremnik u srebrni spremnik izravno u svijetu.",
-      "Upotrijebi predmet za nadogradnju na postojećem spremniku.",
-      "Zadržavanje sadržaja",
-      "Nadogradnja zadržava pohranjenu tekućinu u novom spremniku. Nije potrebno prethodno ga prazniti."
-    ],
-    "irontanks/item/iron_gold_upgrade": [
-      "Povećaj kapacitet bez ručnog presipanja tekućine.",
-      "Nadogradnja pretvara željezni spremnik u zlatni spremnik izravno u svijetu.",
-      "Upotrijebi predmet za nadogradnju na postojećem spremniku.",
-      "Zadržavanje sadržaja",
-      "Nadogradnja zadržava pohranjenu tekućinu u novom spremniku. Nije potrebno prethodno ga prazniti."
-    ],
-    "irontanks/item/silver_gold_upgrade": [
-      "Povećaj kapacitet bez ručnog presipanja tekućine.",
-      "Nadogradnja pretvara srebrni spremnik u zlatni spremnik izravno u svijetu.",
-      "Upotrijebi predmet za nadogradnju na postojećem spremniku.",
-      "Zadržavanje sadržaja",
-      "Nadogradnja zadržava pohranjenu tekućinu u novom spremniku. Nije potrebno prethodno ga prazniti."
-    ],
-    "irontanks/item/gold_diamond_upgrade": [
-      "Povećaj kapacitet bez ručnog presipanja tekućine.",
-      "Nadogradnja pretvara zlatni spremnik u dijamantni spremnik izravno u svijetu.",
-      "Upotrijebi predmet za nadogradnju na postojećem spremniku.",
-      "Zadržavanje sadržaja",
-      "Nadogradnja zadržava pohranjenu tekućinu u novom spremniku. Nije potrebno prethodno ga prazniti."
-    ],
-    "irontanks/item/diamond_obsidian_upgrade": [
-      "Povećaj kapacitet bez ručnog presipanja tekućine.",
-      "Nadogradnja pretvara dijamantni spremnik u opsidijanski spremnik izravno u svijetu.",
-      "Upotrijebi predmet za nadogradnju na postojećem spremniku.",
-      "Zadržavanje sadržaja",
-      "Nadogradnja zadržava pohranjenu tekućinu u novom spremniku. Nije potrebno prethodno ga prazniti."
-    ],
-    "irontanks/item/diamond_emerald_upgrade": [
-      "Povećaj kapacitet bez ručnog presipanja tekućine.",
-      "Nadogradnja pretvara dijamantni spremnik u smaragdni spremnik izravno u svijetu.",
-      "Upotrijebi predmet za nadogradnju na postojećem spremniku.",
-      "Zadržavanje sadržaja",
-      "Nadogradnja zadržava pohranjenu tekućinu u novom spremniku. Nije potrebno prethodno ga prazniti."
-    ],
-    "irontanks/item/diamond_aluminium_upgrade": [
-      "Povećaj kapacitet bez ručnog presipanja tekućine.",
-      "Nadogradnja pretvara dijamantni spremnik u aluminijski spremnik izravno u svijetu.",
-      "Upotrijebi predmet za nadogradnju na postojećem spremniku.",
-      "Zadržavanje sadržaja",
-      "Nadogradnja zadržava pohranjenu tekućinu u novom spremniku. Nije potrebno prethodno ga prazniti."
-    ],
-    "irontanks/item/emerald_stainlesssteel_upgrade": [
-      "Povećaj kapacitet bez ručnog presipanja tekućine.",
-      "Nadogradnja pretvara smaragdni spremnik u spremnik od nehrđajućeg čelika izravno u svijetu.",
-      "Upotrijebi predmet za nadogradnju na postojećem spremniku.",
-      "Zadržavanje sadržaja",
-      "Nadogradnja zadržava pohranjenu tekućinu u novom spremniku. Nije potrebno prethodno ga prazniti."
-    ],
-    "irontanks/item/aluminium_stainlesssteel_upgrade": [
-      "Povećaj kapacitet bez ručnog presipanja tekućine.",
-      "Nadogradnja pretvara aluminijski spremnik u spremnik od nehrđajućeg čelika izravno u svijetu.",
-      "Upotrijebi predmet za nadogradnju na postojećem spremniku.",
-      "Zadržavanje sadržaja",
-      "Nadogradnja zadržava pohranjenu tekućinu u novom spremniku. Nije potrebno prethodno ga prazniti."
-    ],
-    "irontanks/item/stainlesssteel_titanium_upgrade": [
-      "Povećaj kapacitet bez ručnog presipanja tekućine.",
-      "Nadogradnja pretvara spremnik od nehrđajućeg čelika u titanijski spremnik izravno u svijetu.",
-      "Upotrijebi predmet za nadogradnju na postojećem spremniku.",
-      "Zadržavanje sadržaja",
-      "Nadogradnja zadržava pohranjenu tekućinu u novom spremniku. Nije potrebno prethodno ga prazniti."
-    ],
-    "irontanks/item/titanium_tungstensteel_upgrade": [
-      "Povećaj kapacitet bez ručnog presipanja tekućine.",
-      "Nadogradnja pretvara titanijski spremnik u spremnik od volframova čelika izravno u svijetu.",
-      "Upotrijebi predmet za nadogradnju na postojećem spremniku.",
-      "Zadržavanje sadržaja",
-      "Nadogradnja zadržava pohranjenu tekućinu u novom spremniku. Nije potrebno prethodno ga prazniti."
+      "Više prostora za tekućine koje pokreću industriju.",
+      "Izvor samo za kreativnost s međuspremnikom od 1 (1,000 mB). Općenito opskrbljuje konfiguriranom tekućinom bez trošenja pohranjene količine.",
+      "Ovaj posebni spremnik nema put nadogradnje na mjestu i ne može se pridružiti stupcu spremnika.",
+      "Rad",
+      "Napunite ga tekućinom koju želite dostaviti, a zatim upotrijebite prikladnu cijev za ekstrakciju tekućine ili stroj koji je ispušta. Ponovljena ispuštanja vraćaju tekućinu bez smanjenja pohranjene količine. Kreativni spremnik ne spaja se ni s jednim vertikalnim stupcem spremnika. Količina isporučena po prijenosu i dalje je ograničena zahtjevom za ispuštanje i pohranjenim međuspremnikom; ne prisiljava tekućinu u susjedne strojeve. Ne postoji recept za preživljavanje ili nadogradnja na mjestu za ovaj spremnik.",
+      "Dobivanje i izrada",
+      "Nabavite blok iz kreativnog inventara ili naredbi.",
+      "Nadogradnje na mjestu",
+      "Za ovaj spremnik ne postoje predmeti za nadogradnju na mjestu.",
+      "Povezani tenkovi",
+      "[Spremnik](buildcraftfactory:block/tank)"
     ]
   }
 }

@@ -1,3 +1,3 @@
-# BuildCraft Community Edition: Localizations
+# Localizations
 
-Localizations for Buildcraft Community Edition
+Localizations for BCCE projects

@@ -3,192 +3,173 @@
   "language": "da_dk",
   "pages": {
     "irontanks/block/copper_tank": [
-      "Mere plads til væskerne, der holder industrien i gang.",
-      "En BuildCraft-kompatibel tank med en kapacitet på 27 spande (27.000 mB).",
-      "Brug tankopgraderinger til at bevare den lagrede væske, når du skifter niveau.",
-      "Drift",
-      "Placér kompatible tanke direkte over eller under hinanden for at forbinde dem lodret. BuildCrafts væskerør og maskiner kan føre væske til og fra tanken."
+      "Mere plads til de væsker, der holder industrien i gang.",
+      "Et tidligt metalopbevaringslag med 11 flere spande pr. blok end standardtanken med 16 spand BuildCraft.\n\nKapacitet: 27 spande (27,000 mB) pr. blok.",
+      "Brug en matchende lokal opgradering til at ændre en placeret tank uden at tømme den.",
+      "Betjening",
+      "Placer almindelige tanke med Iron Tanks direkte over eller under hinanden, eller kombiner dem med normale tanke med BuildCraft for at danne en søjle. Den samlede kapacitet er summen af ​​de kompatible tanke. Tilstødende tanke på samme niveau forbliver adskilte. Væsker sætter sig mod bunden og gasser mod toppen. Forskellige væsker blandes ikke. Brug de sædvanlige interaktioner mellem spandene med BuildCraft, væskerør og komparatorudgang. Tanken i sig selv pumper ikke væske ud gennem et rør; brug et passende udsugningsrør eller en anden maskine, der dræner den.",
+      "Opnåelse og fremstilling",
+      "Lav en ny kobbertank ved hjælp af en glastank med BuildCraft som indgangstank.\n\n<recipes_usages stack=\"irontanks:copper_tank\"/>",
+      "Opgraderinger på stedet",
+      "For en placeret tank, hold den matchende opgraderingsgenstand og brug den på kildetanken. Blokken erstattes på plads, delte bloktilstandsegenskaber og den lagrede væske kopieres, og den nye tank balancerer sin kolonne. Én opgraderingsgenstand forbruges ved succes i overlevelse; kreative spillere beholder den. En uoverensstemmende kildetank konverteres ikke. Dette er forskelligt fra at lave en ny tank med en tankgenstand i crafting-gitteret: brug en opgradering på stedet, når det gælder bevarelse af væsken, der allerede er i en placeret blok.\n\n<chapter name=\"Opgrader til denne tank\"/>\n\nOpgradering fra glas til kobbertank: BuildCraft Glastank (16 spande) -> Kobbertank (27 spande).\n\n<recipes_usages stack=\"irontanks:glass_copper_upgrade\"/>\n\n<chapter name=\"Opgradering fra denne tank\"/>\n\nOpgradering fra kobber til jerntank: Kobbertank (27 spande) -> Jerntank (32 spande).\n\n<recipes_usages stack=\"irontanks:copper_iron_upgrade\"/>\n\nOpgradering fra kobber til sølvtank: Kobbertank (27 spande) -> Sølvtank (43 spande).\n\n<recipes_usages stack=\"irontanks:copper_silver_upgrade\"/>",
+      "Relaterede tanke",
+      "[Tank](buildcraftfactory:block/tank)\n\n[Jerntank](irontanks:block/iron_tank)\n\n[Sølvtank](irontanks:block/silver_tank)"
     ],
     "irontanks/block/iron_tank": [
-      "Mere plads til væskerne, der holder industrien i gang.",
-      "En BuildCraft-kompatibel tank med en kapacitet på 32 spande (32.000 mB).",
-      "Brug tankopgraderinger til at bevare den lagrede væske, når du skifter niveau.",
-      "Drift",
-      "Placér kompatible tanke direkte over eller under hinanden for at forbinde dem lodret. BuildCrafts væskerør og maskiner kan føre væske til og fra tanken."
+      "Mere plads til de væsker, der holder industrien i gang.",
+      "Et grundlæggende jernopbevaringslag. Dets to ruter fra glas eller kobber giver et valg af materialer og progression.\n\nKapacitet: 32 spande (32,000 mB) pr. blok.",
+      "Brug en matchende lokal opgradering til at ændre en placeret tank uden at tømme den.",
+      "Betjening",
+      "Placer almindelige Iron Tanks direkte over eller under hinanden, eller kombiner dem med normale BuildCraft tanke for at danne en søjle. Den samlede kapacitet er summen af ​​de kompatible tanke. Tilstødende tanke på samme niveau forbliver adskilte. Væsker sætter sig mod bunden og gasser mod toppen. Forskellige væsker blandes ikke. Brug de sædvanlige BuildCraft spandinteraktioner, væskerør og komparatorudgang. Selve tanken pumper ikke væske ud gennem et rør; brug et passende udtrækningsrør eller en anden maskine, der dræner den. En jerntank under en kobbertank danner en 59-spandsøjle, når begge indeholder kompatibel væske.",
+      "Opnåelse og fremstilling",
+      "Lav en ny jerntank ved hjælp af en kobbertank som indgangstank.\n\nLav en ny Jerntank ved hjælp af en BuildCraft Glastank som inputtank.\n\nEn separat fremstillingsopskrift bruger en Jerntank til at lave en Sølvtank, men der er ingen Jern til Sølv-opgraderingsgenstand på stedet.\n\n<recipes_usages stack=\"irontanks:iron_tank\"/>",
+      "Opgraderinger på stedet",
+      "For en placeret tank, hold den matchende opgraderingsgenstand og brug den på kildetanken. Blokken erstattes på plads, delte bloktilstandsegenskaber og den lagrede væske kopieres, og den nye tank balancerer sin kolonne. Én opgraderingsgenstand forbruges ved succes i overlevelse; kreative spillere beholder den. En uoverensstemmende kildetank konverteres ikke. Dette er forskelligt fra at lave en ny tank med en tankgenstand i crafting-gitteret: brug en opgradering på stedet, når det gælder bevarelse af væsken, der allerede er i en placeret blok.\n\n<chapter name=\"Opgrader til denne tank\"/>\n\nOpgradering fra Glas til Jerntank: BuildCraft Glastank (16 spande) -> Jerntank (32 spande).\n\n<recipes_usages stack=\"irontanks:glass_iron_upgrade\"/>\n\nOpgradering fra kobber til jerntank: Kobbertank (27 spande) -> Jerntank (32 spande).\n\n<recipes_usages stack=\"irontanks:copper_iron_upgrade\"/>\n\n<chapter name=\"Opgradering fra denne tank\"/>\n\nOpgradering fra Jern til Guldtank: Jerntank (32 spande) -> Guldtank (48 spande).\n\n<recipes_usages stack=\"irontanks:iron_gold_upgrade\"/>",
+      "Relaterede tanke",
+      "[Tank](buildcraftfactory:block/tank)\n\n[Kobbertank](irontanks:block/copper_tank)\n\n[Guldtank](irontanks:block/gold_tank)\n\n[Sølvtank](irontanks:block/silver_tank)"
     ],
     "irontanks/block/silver_tank": [
-      "Mere plads til væskerne, der holder industrien i gang.",
-      "En BuildCraft-kompatibel tank med en kapacitet på 43 spande (43.000 mB).",
-      "Brug tankopgraderinger til at bevare den lagrede væske, når du skifter niveau.",
-      "Drift",
-      "Placér kompatible tanke direkte over eller under hinanden for at forbinde dem lodret. BuildCrafts væskerør og maskiner kan føre væske til og fra tanken."
+      "Mere plads til de væsker, der holder industrien i gang.",
+      "Et alternativ med højere kapacitet til jern før guld. Sølvopskrifter kræver en kompatibel sølvbarre leveret af en anden mod.\n\nKapacitet: 43 spande (43,000 mB) pr. blok.",
+      "Brug en matchende lokal opgradering til at ændre en placeret tank uden at tømme den.",
+      "Betjening",
+      "Placer almindelige tanke med Iron Tanks direkte over eller under hinanden, eller kombiner dem med normale tanke med BuildCraft for at danne en søjle. Den samlede kapacitet er summen af ​​de kompatible tanke. Tilstødende tanke på samme niveau forbliver adskilte. Væsker sætter sig mod bunden og gasser mod toppen. Forskellige væsker blandes ikke. Brug de sædvanlige interaktioner mellem spandene med BuildCraft, væskerør og komparatorudgang. Tanken i sig selv pumper ikke væske ud gennem et rør; brug et passende udsugningsrør eller en anden maskine, der dræner den.",
+      "Opnåelse og fremstilling",
+      "Lav en ny sølvtank ved hjælp af en kobbertank som inputtank.\n\nLav en ny sølvtank ved hjælp af en jerntank som inputtank.\n\nJern til sølv er kun tilgængelig som en opskrift til fremstilling. Der er ingen jern til sølv-opgraderingsgenstand på stedet; kobber til sølvtank-opgraderingen er den understøttede rute på stedet.\n\nDet tilsvarende metalmærke skal indeholde en tilgængelig ingrediens i din modpakke for at opskriften kan bruges.\n\n<recipes_usages stack=\"irontanks:silver_tank\"/>",
+      "Opgraderinger på stedet",
+      "For en placeret tank, hold den matchende opgraderingsgenstand og brug den på kildetanken. Blokken erstattes på plads, delte bloktilstandsegenskaber og den lagrede væske kopieres, og den nye tank balancerer sin kolonne. Én opgraderingsgenstand forbruges ved succes i overlevelse; kreative spillere beholder den. En uoverensstemmende kildetank konverteres ikke. Dette er forskelligt fra at lave en ny tank med en tankgenstand i crafting-gitteret: brug en opgradering på stedet, når det gælder bevarelse af væsken, der allerede er i en placeret blok.\n\n<chapter name=\"Opgrader til denne tank\"/>\n\nOpgradering fra kobber til sølvtank: Kobbertank (27 spande) -> Sølvtank (43 spande).\n\n<recipes_usages stack=\"irontanks:copper_silver_upgrade\"/>\n\n<chapter name=\"Opgradering fra denne tank\"/>\n\nSølv til guldtank-opgradering: Sølvtank (43 spande) -> Guldtank (48 spande).\n\n<recipes_usages stack=\"irontanks:silver_gold_upgrade\"/>",
+      "Relaterede tanke",
+      "[Kobbertank](irontanks:block/copper_tank)\n\n[Guldtank](irontanks:block/gold_tank)\n\n[Jerntank](irontanks:block/iron_tank)\n\n[Tank](buildcraftfactory:block/tank)"
     ],
     "irontanks/block/gold_tank": [
-      "Mere plads til væskerne, der holder industrien i gang.",
-      "En BuildCraft-kompatibel tank med en kapacitet på 48 spande (48.000 mB).",
-      "Brug tankopgraderinger til at bevare den lagrede væske, når du skifter niveau.",
-      "Drift",
-      "Placér kompatible tanke direkte over eller under hinanden for at forbinde dem lodret. BuildCrafts væskerør og maskiner kan føre væske til og fra tanken."
+      "Mere plads til de væsker, der holder industrien i gang.",
+      "Det næste lagerniveau efter jern eller sølv, og den almindelige rute til diamant.\n\nKapacitet: 48 spande (48,000 mB) pr. blok.",
+      "Brug en matchende lokal opgradering til at ændre en placeret tank uden at tømme den.",
+      "Betjening",
+      "Placer almindelige tanke med Iron Tanks direkte over eller under hinanden, eller kombiner dem med normale tanke med BuildCraft for at danne en søjle. Den samlede kapacitet er summen af ​​de kompatible tanke. Tilstødende tanke på samme niveau forbliver adskilte. Væsker sætter sig mod bunden og gasser mod toppen. Forskellige væsker blandes ikke. Brug de sædvanlige interaktioner mellem spandene med BuildCraft, væskerør og komparatorudgang. Tanken i sig selv pumper ikke væske ud gennem et rør; brug et passende udsugningsrør eller en anden maskine, der dræner den.",
+      "Opnåelse og fremstilling",
+      "Lav en ny Guldtank ved hjælp af en Jerntank som inputtank.\n\nLav en ny Guldtank ved hjælp af en Sølvtank som inputtank.\n\n<recipes_usages stack=\"irontanks:gold_tank\"/>",
+      "Opgraderinger på stedet",
+      "For en placeret tank, hold den matchende opgraderingsgenstand og brug den på kildetanken. Blokken erstattes på plads, delte bloktilstandsegenskaber og den lagrede væske kopieres, og den nye tank balancerer sin kolonne. Én opgraderingsgenstand forbruges ved succes i overlevelse; kreative spillere beholder den. En uoverensstemmende kildetank konverteres ikke. Dette er forskelligt fra at lave en ny tank med en tankgenstand i crafting-gitteret: brug en opgradering på stedet, når det gælder bevarelse af væsken, der allerede er i en placeret blok.\n\n<chapter name=\"Opgrader til denne tank\"/>\n\nOpgradering fra Jern til Guldtank: Jerntank (32 spande) -> Guldtank (48 spande).\n\n<recipes_usages stack=\"irontanks:iron_gold_upgrade\"/>\n\nSølv til guldtank-opgradering: Sølvtank (43 spande) -> Guldtank (48 spande).\n\n<recipes_usages stack=\"irontanks:silver_gold_upgrade\"/>\n\n<chapter name=\"Opgradering fra denne tank\"/>\n\nOpgradering fra Guld til Diamanttank: Guldtank (48 spande) -> Diamanttank (64 spande).\n\n<recipes_usages stack=\"irontanks:gold_diamond_upgrade\"/>",
+      "Relaterede tanke",
+      "[Jerntank](irontanks:block/iron_tank)\n\n[Sølvtank](irontanks:block/silver_tank)\n\n[Diamanttank](irontanks:block/diamond_tank)\n\n[Tank](buildcraftfactory:block/tank)"
     ],
     "irontanks/block/diamond_tank": [
-      "Mere plads til væskerne, der holder industrien i gang.",
-      "En BuildCraft-kompatibel tank med en kapacitet på 64 spande (64.000 mB).",
-      "Brug tankopgraderinger til at bevare den lagrede væske, når du skifter niveau.",
-      "Drift",
-      "Placér kompatible tanke direkte over eller under hinanden for at forbinde dem lodret. BuildCrafts væskerør og maskiner kan føre væske til og fra tanken."
+      "Mere plads til de væsker, der holder industrien i gang.",
+      "Et 64-spandlagerniveau med tre opgraderingsgrene: eksplosionsmodstand, smaragd eller aluminium.\n\nKapacitet: 64 spande (64,000 mB) pr. blok.",
+      "Brug en matchende lokal opgradering til at ændre en placeret tank uden at tømme den.",
+      "Betjening",
+      "Placer almindelige tanke med Iron Tanks direkte over eller under hinanden, eller kombiner dem med normale tanke med BuildCraft for at danne en søjle. Den samlede kapacitet er summen af ​​de kompatible tanke. Tilstødende tanke på samme niveau forbliver adskilte. Væsker sætter sig mod bunden og gasser mod toppen. Forskellige væsker blandes ikke. Brug de sædvanlige interaktioner mellem spandene med BuildCraft, væskerør og komparatorudgang. Tanken i sig selv pumper ikke væske ud gennem et rør; brug et passende udsugningsrør eller en anden maskine, der dræner den.",
+      "Opnåelse og fremstilling",
+      "Lav en ny Diamanttank ved hjælp af en Guldtank som inputtank.\n\n<recipes_usages stack=\"irontanks:diamond_tank\"/>",
+      "Opgraderinger på stedet",
+      "For en placeret tank, hold den matchende opgraderingsgenstand og brug den på kildetanken. Blokken erstattes på plads, delte bloktilstandsegenskaber og den lagrede væske kopieres, og den nye tank balancerer sin kolonne. Én opgraderingsgenstand forbruges ved succes i overlevelse; kreative spillere beholder den. En uoverensstemmende kildetank konverteres ikke. Dette er forskelligt fra at lave en ny tank med en tankgenstand i crafting-gitteret: brug en opgradering på stedet, når det gælder bevarelse af væsken, der allerede er i en placeret blok.\n\n<chapter name=\"Opgrader til denne tank\"/>\n\nOpgradering fra Guld til Diamanttank: Guldtank (48 spande) -> Diamanttank (64 spande).\n\n<recipes_usages stack=\"irontanks:gold_diamond_upgrade\"/>\n\n<chapter name=\"Opgradering fra denne tank\"/>\n\nOpgradering fra Diamant til Obsidian Tank: Diamant Tank (64 spande) -> Obsidian Tank (64 spande).\n\n<recipes_usages stack=\"irontanks:diamond_obsidian_upgrade\"/>\n\nOpgradering fra Diamant til Smaragd Tank: Diamant Tank (64 spande) -> Smaragd Tank (96 spande).\n\n<recipes_usages stack=\"irontanks:diamond_emerald_upgrade\"/>\n\nOpgradering fra Diamant til Aluminium Tank: Diamant Tank (64 spande) -> Aluminium Tank (96 spande).\n\n<recipes_usages stack=\"irontanks:diamond_aluminium_upgrade\"/>",
+      "Relaterede tanke",
+      "[Guldtank](irontanks:block/gold_tank)\n\n[Obsidiantank](irontanks:block/obsidian_tank)\n\n[Smaragdtank](irontanks:block/emerald_tank)\n\n[Aluminiumtank](irontanks:block/aluminium_tank)\n\n[Tank](buildcraftfactory:block/tank)"
     ],
     "irontanks/block/obsidian_tank": [
-      "Mere plads til væskerne, der holder industrien i gang.",
-      "En BuildCraft-kompatibel tank med en kapacitet på 64 spande (64.000 mB).",
-      "Brug tankopgraderinger til at bevare den lagrede væske, når du skifter niveau.",
-      "Drift",
-      "Placér kompatible tanke direkte over eller under hinanden for at forbinde dem lodret. BuildCrafts væskerør og maskiner kan føre væske til og fra tanken."
+      "Mere plads til de væsker, der holder industrien i gang.",
+      "Et alternativ til diamant med samme kapacitet og meget større sprængningsmodstand. Den bruger den samme væskemekanik som almindelige tanke.\n\nKapacitet: 64 spande (64,000 mB) pr. blok.",
+      "Brug en matchende lokal opgradering til at ændre en placeret tank uden at tømme den.",
+      "Betjening",
+      "Placer almindelige tanke med Iron Tanks direkte over eller under hinanden, eller kombiner dem med normale tanke med BuildCraft for at danne en søjle. Den samlede kapacitet er summen af ​​de kompatible tanke. Tilstødende tanke på samme niveau forbliver adskilte. Væsker sætter sig mod bunden og gasser mod toppen. Forskellige væsker blandes ikke. Brug de sædvanlige interaktioner mellem spandene med BuildCraft, væskerør og komparatorudgang. Tanken i sig selv pumper ikke væske ud gennem et rør; brug et passende udsugningsrør eller en anden maskine, der dræner den.",
+      "Opnåelse og fremstilling",
+      "Lav en ny Obsidian-tank ved hjælp af en Diamant-tank som inputtank.\n\nVælg obsidian for sprængningsmodstand, ikke for yderligere væskekapacitet. Diamant og obsidian rummer hver 64 spande.\n\n<recipes_usages stack=\"irontanks:obsidian_tank\"/>",
+      "Opgraderinger på stedet",
+      "For en placeret tank, hold den matchende opgraderingsgenstand og brug den på kildetanken. Blokken erstattes på plads, delte bloktilstandsegenskaber og den lagrede væske kopieres, og den nye tank balancerer sin kolonne. Én opgraderingsgenstand forbruges ved succes i overlevelse; kreative spillere beholder den. En uoverensstemmende kildetank konverteres ikke. Dette er forskelligt fra at lave en ny tank med en tankgenstand i crafting-gitteret: brug en opgradering på stedet, når det gælder bevarelse af væsken, der allerede er i en placeret blok.\n\n<chapter name=\"Opgrader til denne tank\"/>\n\nOpgradering fra Diamant til Obsidian Tank: Diamant Tank (64 spande) -> Obsidian Tank (64 spande).\n\n<recipes_usages stack=\"irontanks:diamond_obsidian_upgrade\"/>\n\nDer findes ingen yderligere opgradering på stedet for dette niveau.",
+      "Relaterede tanke",
+      "[Diamanttank](irontanks:block/diamond_tank)\n\n[Tank](buildcraftfactory:block/tank)"
     ],
     "irontanks/block/emerald_tank": [
-      "Mere plads til væskerne, der holder industrien i gang.",
-      "En BuildCraft-kompatibel tank med en kapacitet på 96 spande (96.000 mB).",
-      "Brug tankopgraderinger til at bevare den lagrede væske, når du skifter niveau.",
-      "Drift",
-      "Placér kompatible tanke direkte over eller under hinanden for at forbinde dem lodret. BuildCrafts væskerør og maskiner kan føre væske til og fra tanken."
+      "Mere plads til de væsker, der holder industrien i gang.",
+      "Et 96-spand opbevaringsniveau og én rute fra diamant til rustfrit stål.\n\nKapacitet: 96 spande (96,000 mB) pr. blok.",
+      "Brug en matchende lokal opgradering til at ændre en placeret tank uden at tømme den.",
+      "Betjening",
+      "Placer almindelige tanke med Iron Tanks direkte over eller under hinanden, eller kombiner dem med normale tanke med BuildCraft for at danne en søjle. Den samlede kapacitet er summen af ​​de kompatible tanke. Tilstødende tanke på samme niveau forbliver adskilte. Væsker sætter sig mod bunden og gasser mod toppen. Forskellige væsker blandes ikke. Brug de sædvanlige interaktioner mellem spandene med BuildCraft, væskerør og komparatorudgang. Tanken i sig selv pumper ikke væske ud gennem et rør; brug et passende udsugningsrør eller en anden maskine, der dræner den.",
+      "Opnåelse og fremstilling",
+      "Lav en ny Smaragd-tank ved hjælp af en Diamant-tank som inputtank.\n\n<recipes_usages stack=\"irontanks:emerald_tank\"/>",
+      "Opgraderinger på stedet",
+      "For en placeret tank, hold den matchende opgraderingsgenstand og brug den på kildetanken. Blokken erstattes på plads, delte bloktilstandsegenskaber og den lagrede væske kopieres, og den nye tank balancerer sin kolonne. Én opgraderingsgenstand forbruges ved succes i overlevelse; kreative spillere beholder den. En uoverensstemmende kildetank konverteres ikke. Dette er forskelligt fra at lave en ny tank med en tankgenstand i crafting-gitteret: brug en opgradering på stedet, når det gælder bevarelse af væsken, der allerede er i en placeret blok.\n\n<chapter name=\"Opgrader til denne tank\"/>\n\nOpgradering fra Diamant til Smaragd Tank: Diamant Tank (64 spande) -> Smaragd Tank (96 spande).\n\n<recipes_usages stack=\"irontanks:diamond_emerald_upgrade\"/>\n\n<chapter name=\"Opgradering fra denne tank\"/>\n\nOpgradering fra Smaragd til Rustfrit Stål-tank: Smaragd-tank (96 spande) -> Rustfrit Stål-tank (128 spande).\n\n<recipes_usages stack=\"irontanks:emerald_stainlesssteel_upgrade\"/>",
+      "Relaterede tanke",
+      "[Diamanttank](irontanks:block/diamond_tank)\n\n[Tank af rustfrit stål](irontanks:block/stainlesssteel_tank)\n\n[Tank](buildcraftfactory:block/tank)"
     ],
     "irontanks/block/aluminium_tank": [
-      "Mere plads til væskerne, der holder industrien i gang.",
-      "En BuildCraft-kompatibel tank med en kapacitet på 96 spande (96.000 mB).",
-      "Brug tankopgraderinger til at bevare den lagrede væske, når du skifter niveau.",
-      "Drift",
-      "Placér kompatible tanke direkte over eller under hinanden for at forbinde dem lodret. BuildCrafts væskerør og maskiner kan føre væske til og fra tanken."
+      "Mere plads til de væsker, der holder industrien i gang.",
+      "Et alternativ til smaragdgrøn med samme kapacitet. Dens opskrifter kræver en kompatibel aluminiumsbarre.\n\nKapacitet: 96 spande (96,000 mB) pr. blok.",
+      "Brug en matchende lokal opgradering til at ændre en placeret tank uden at tømme den.",
+      "Betjening",
+      "Placer almindelige tanke med Iron Tanks direkte over eller under hinanden, eller kombiner dem med normale tanke med BuildCraft for at danne en søjle. Den samlede kapacitet er summen af ​​de kompatible tanke. Tilstødende tanke på samme niveau forbliver adskilte. Væsker sætter sig mod bunden og gasser mod toppen. Forskellige væsker blandes ikke. Brug de sædvanlige interaktioner mellem spandene med BuildCraft, væskerør og komparatorudgang. Tanken i sig selv pumper ikke væske ud gennem et rør; brug et passende udsugningsrør eller en anden maskine, der dræner den.",
+      "Opnåelse og fremstilling",
+      "Lav en ny aluminiumstank ved hjælp af en diamanttank som inputtank.\n\nDet tilsvarende metalmærke skal indeholde en tilgængelig ingrediens i din modpakke for at opskriften kan bruges.\n\n<recipes_usages stack=\"irontanks:aluminium_tank\"/>",
+      "Opgraderinger på stedet",
+      "For en placeret tank, hold den matchende opgraderingsgenstand og brug den på kildetanken. Blokken erstattes på plads, delte bloktilstandsegenskaber og den lagrede væske kopieres, og den nye tank balancerer sin kolonne. Én opgraderingsgenstand forbruges ved succes i overlevelse; kreative spillere beholder den. En uoverensstemmende kildetank konverteres ikke. Dette er forskelligt fra at lave en ny tank med en tankgenstand i crafting-gitteret: brug en opgradering på stedet, når det gælder bevarelse af væsken, der allerede er i en placeret blok.\n\n<chapter name=\"Opgrader til denne tank\"/>\n\nOpgradering fra Diamant til Aluminium Tank: Diamant Tank (64 spande) -> Aluminium Tank (96 spande).\n\n<recipes_usages stack=\"irontanks:diamond_aluminium_upgrade\"/>\n\n<chapter name=\"Opgradering fra denne tank\"/>\n\nOpgradering fra aluminium til rustfri ståltank: Aluminiumstank (96 spande) -> Rustfri ståltank (128 spande).\n\n<recipes_usages stack=\"irontanks:aluminium_stainlesssteel_upgrade\"/>",
+      "Relaterede tanke",
+      "[Diamanttank](irontanks:block/diamond_tank)\n\n[Tank af rustfrit stål](irontanks:block/stainlesssteel_tank)\n\n[Tank](buildcraftfactory:block/tank)"
     ],
     "irontanks/block/stainlesssteel_tank": [
-      "Mere plads til væskerne, der holder industrien i gang.",
-      "En BuildCraft-kompatibel tank med en kapacitet på 128 spande (128.000 mB).",
-      "Brug tankopgraderinger til at bevare den lagrede væske, når du skifter niveau.",
-      "Drift",
-      "Placér kompatible tanke direkte over eller under hinanden for at forbinde dem lodret. BuildCrafts væskerør og maskiner kan føre væske til og fra tanken."
+      "Mere plads til de væsker, der holder industrien i gang.",
+      "Et 128-spandlag, der kan opnås fra smaragdgrøn eller aluminium og fører til titanium. Dens opskrifter kræver en kompatibel rustfri stålbarre.\n\nKapacitet: 128 spande (128,000 mB) pr. blok.",
+      "Brug en matchende lokal opgradering til at ændre en placeret tank uden at tømme den.",
+      "Betjening",
+      "Placer almindelige tanke med Iron Tanks direkte over eller under hinanden, eller kombiner dem med normale tanke med BuildCraft for at danne en søjle. Den samlede kapacitet er summen af ​​de kompatible tanke. Tilstødende tanke på samme niveau forbliver adskilte. Væsker sætter sig mod bunden og gasser mod toppen. Forskellige væsker blandes ikke. Brug de sædvanlige interaktioner mellem spandene med BuildCraft, væskerør og komparatorudgang. Tanken i sig selv pumper ikke væske ud gennem et rør; brug et passende udsugningsrør eller en anden maskine, der dræner den.",
+      "Opnåelse og fremstilling",
+      "Lav en ny rustfri ståltank ved hjælp af en aluminiumstank som inputtank.\n\nLav en ny rustfri ståltank ved hjælp af en smaragdtank som inputtank.\n\nDet tilsvarende metalmærke skal indeholde en tilgængelig ingrediens i din modpakke for at opskriften kan bruges.\n\n<recipes_usages stack=\"irontanks:stainlesssteel_tank\"/>",
+      "Opgraderinger på stedet",
+      "For en placeret tank, hold den matchende opgraderingsgenstand og brug den på kildetanken. Blokken erstattes på plads, delte bloktilstandsegenskaber og den lagrede væske kopieres, og den nye tank balancerer sin kolonne. Én opgraderingsgenstand forbruges ved succes i overlevelse; kreative spillere beholder den. En uoverensstemmende kildetank konverteres ikke. Dette er forskelligt fra at lave en ny tank med en tankgenstand i crafting-gitteret: brug en opgradering på stedet, når det gælder bevarelse af væsken, der allerede er i en placeret blok.\n\n<chapter name=\"Opgrader til denne tank\"/>\n\nOpgradering fra Smaragd til Rustfrit Stål-tank: Smaragd-tank (96 spande) -> Rustfrit Stål-tank (128 spande).\n\n<recipes_usages stack=\"irontanks:emerald_stainlesssteel_upgrade\"/>\n\nOpgradering fra aluminium til rustfri ståltank: Aluminiumstank (96 spande) -> Rustfri ståltank (128 spande).\n\n<recipes_usages stack=\"irontanks:aluminium_stainlesssteel_upgrade\"/>\n\n<chapter name=\"Opgradering fra denne tank\"/>\n\nOpgradering fra rustfri stål til titaniumtank: Tank af rustfri stål (128 spande) -> Titaniumtank (256 spande).\n\n<recipes_usages stack=\"irontanks:stainlesssteel_titanium_upgrade\"/>",
+      "Relaterede tanke",
+      "[Smaragdtank](irontanks:block/emerald_tank)\n\n[Aluminiumtank](irontanks:block/aluminium_tank)\n\n[Titaniumtank](irontanks:block/titanium_tank)\n\n[Tank](buildcraftfactory:block/tank)"
     ],
     "irontanks/block/titanium_tank": [
-      "Mere plads til væskerne, der holder industrien i gang.",
-      "En BuildCraft-kompatibel tank med en kapacitet på 256 spande (256.000 mB).",
-      "Brug tankopgraderinger til at bevare den lagrede væske, når du skifter niveau.",
-      "Drift",
-      "Placér kompatible tanke direkte over eller under hinanden for at forbinde dem lodret. BuildCrafts væskerør og maskiner kan føre væske til og fra tanken."
+      "Mere plads til de væsker, der holder industrien i gang.",
+      "Et opbevaringsniveau med en spand på 256, der fører til wolframstål. Dens opskrifter kræver en kompatibel titaniumbarre.\n\nKapacitet: 256 spande (256,000 mB) pr. blok.",
+      "Brug en matchende lokal opgradering til at ændre en placeret tank uden at tømme den.",
+      "Betjening",
+      "Placer almindelige tanke med Iron Tanks direkte over eller under hinanden, eller kombiner dem med normale tanke med BuildCraft for at danne en søjle. Den samlede kapacitet er summen af ​​de kompatible tanke. Tilstødende tanke på samme niveau forbliver adskilte. Væsker sætter sig mod bunden og gasser mod toppen. Forskellige væsker blandes ikke. Brug de sædvanlige interaktioner mellem spandene med BuildCraft, væskerør og komparatorudgang. Tanken i sig selv pumper ikke væske ud gennem et rør; brug et passende udsugningsrør eller en anden maskine, der dræner den.",
+      "Opnåelse og fremstilling",
+      "Lav en ny titaniumtank ved hjælp af en tank af rustfri stål som inputtank.\n\nDet tilsvarende metalmærke skal indeholde en tilgængelig ingrediens i din modpakke for at opskriften kan bruges.\n\n<recipes_usages stack=\"irontanks:titanium_tank\"/>",
+      "Opgraderinger på stedet",
+      "For en placeret tank, hold den matchende opgraderingsgenstand og brug den på kildetanken. Blokken erstattes på plads, delte bloktilstandsegenskaber og den lagrede væske kopieres, og den nye tank balancerer sin kolonne. Én opgraderingsgenstand forbruges ved succes i overlevelse; kreative spillere beholder den. En uoverensstemmende kildetank konverteres ikke. Dette er forskelligt fra at lave en ny tank med en tankgenstand i crafting-gitteret: brug en opgradering på stedet, når det gælder bevarelse af væsken, der allerede er i en placeret blok.\n\n<chapter name=\"Opgrader til denne tank\"/>\n\nOpgradering fra rustfri stål til titaniumtank: Tank af rustfri stål (128 spande) -> Titaniumtank (256 spande).\n\n<recipes_usages stack=\"irontanks:stainlesssteel_titanium_upgrade\"/>\n\n<chapter name=\"Opgradering fra denne tank\"/>\n\nOpgradering fra titanium til wolframståltank: Titaniumtank (256 spande) -> Wolframståltank (512 spande).\n\n<recipes_usages stack=\"irontanks:titanium_tungstensteel_upgrade\"/>",
+      "Relaterede tanke",
+      "[Tank af rustfrit stål](irontanks:block/stainlesssteel_tank)\n\n[Wolframståltank](irontanks:block/tungstensteel_tank)\n\n[Tank](buildcraftfactory:block/tank)"
     ],
     "irontanks/block/tungstensteel_tank": [
-      "Mere plads til væskerne, der holder industrien i gang.",
-      "En BuildCraft-kompatibel tank med en kapacitet på 512 spande (512.000 mB).",
-      "Brug tankopgraderinger til at bevare den lagrede væske, når du skifter niveau.",
-      "Drift",
-      "Placér kompatible tanke direkte over eller under hinanden for at forbinde dem lodret. BuildCrafts væskerør og maskiner kan føre væske til og fra tanken."
+      "Mere plads til de væsker, der holder industrien i gang.",
+      "Det største almindelige tankniveau. Dens opskrifter kræver en kompatibel wolframstålbare.\n\nKapacitet: 512 spande (512,000 mB) pr. blok.",
+      "Brug en matchende lokal opgradering til at ændre en placeret tank uden at tømme den.",
+      "Betjening",
+      "Placer almindelige tanke med Iron Tanks direkte over eller under hinanden, eller kombiner dem med normale tanke med BuildCraft for at danne en søjle. Den samlede kapacitet er summen af ​​de kompatible tanke. Tilstødende tanke på samme niveau forbliver adskilte. Væsker sætter sig mod bunden og gasser mod toppen. Forskellige væsker blandes ikke. Brug de sædvanlige interaktioner mellem spandene med BuildCraft, væskerør og komparatorudgang. Tanken i sig selv pumper ikke væske ud gennem et rør; brug et passende udsugningsrør eller en anden maskine, der dræner den.",
+      "Opnåelse og fremstilling",
+      "Lav en ny wolframståltank ved hjælp af en titantank som inputtank.\n\nDet tilsvarende metalmærke skal indeholde en tilgængelig ingrediens i din modpakke for at opskriften kan bruges.\n\n<recipes_usages stack=\"irontanks:tungstensteel_tank\"/>",
+      "Opgraderinger på stedet",
+      "For en placeret tank, hold den matchende opgraderingsgenstand og brug den på kildetanken. Blokken erstattes på plads, delte bloktilstandsegenskaber og den lagrede væske kopieres, og den nye tank balancerer sin kolonne. Én opgraderingsgenstand forbruges ved succes i overlevelse; kreative spillere beholder den. En uoverensstemmende kildetank konverteres ikke. Dette er forskelligt fra at lave en ny tank med en tankgenstand i crafting-gitteret: brug en opgradering på stedet, når det gælder bevarelse af væsken, der allerede er i en placeret blok.\n\n<chapter name=\"Opgrader til denne tank\"/>\n\nOpgradering fra titanium til wolframståltank: Titaniumtank (256 spande) -> Wolframståltank (512 spande).\n\n<recipes_usages stack=\"irontanks:titanium_tungstensteel_upgrade\"/>\n\nDer findes ingen yderligere opgradering på stedet for dette niveau.",
+      "Relaterede tanke",
+      "[Titaniumtank](irontanks:block/titanium_tank)\n\n[Tank](buildcraftfactory:block/tank)"
     ],
     "irontanks/block/void_tank": [
-      "En tank, der fjerner overskydende væske fra dit system.",
-      "Bortskaffelsestanken ødelægger op til 80 mB væske pr. tick.",
-      "Brug den kun til væsker, du vil af med — indholdet kan ikke gendannes.",
-      "Brug",
-      "Denne tank kan forbindes lodret med kompatible tanke. Den ødelægger væske, som når ind i den. Tilslut den derfor ikke til opbevaring af værdifulde væsker."
+      "Mere plads til de væsker, der holder industrien i gang.",
+      "En bortskaffelsestank, ikke en opbevaringsopgradering. Den har en 8-spand (8,000 mB) buffer og ødelægger op til 80 mB af sin egen lagrede væske pr. tick.",
+      "Denne specielle tank har ingen lokal opgraderingssti og kan ikke forbindes med en tanksøjle.",
+      "Betjening",
+      "Tilslut et væskerør, eller fyld tanken direkte. Ved 20 ticks per sekund kan den ødelægge højst 1,600 mB per sekund; et hurtigere input kan fylde dens buffer og danne buffer i røret. Tomtanken kan ikke forbinde normale eller specielle tanke med en delt væskesøjle. Den sletter kun sit eget indhold, aldrig indholdet af en tilstødende tank. Opbevar værdifulde væsker på en separat linje.",
+      "Opnåelse og fremstilling",
+      "Fremstil fra en normal BuildCraft glastank, glas, sort farvestof og rødstensstøv.\n\n<recipes_usages stack=\"irontanks:void_tank\"/>",
+      "Opgraderinger på stedet",
+      "Der findes ingen opgraderingsgenstande på stedet for denne tank.",
+      "Relaterede tanke",
+      "[Tank](buildcraftfactory:block/tank)"
     ],
     "irontanks/block/creative_tank": [
-      "Ubegrænset væske til byggeri og test i kreativ tilstand.",
-      "Vælg en væske ved at fylde tanken én gang. Derefter kan du hente ubegrænsede mængder uden at sænke væskeniveauet.",
-      "Brug",
-      "Den kreative tank kan ikke forbindes lodret med andre tanke. Brug væskerør til at føre væsken videre til dine maskiner."
-    ],
-    "irontanks/item/glass_copper_upgrade": [
-      "Opgrader tanken uden at tømme den først.",
-      "Ombygger BuildCraft-glastank til Kobbertank uden at miste indholdet.",
-      "Brug opgraderingen på den pågældende tank.",
-      "Bevaring af væske",
-      "Opgraderingen udskifter tanken, men bevarer væsken i den. Du behøver ikke tømme tanken først."
-    ],
-    "irontanks/item/glass_iron_upgrade": [
-      "Opgrader tanken uden at tømme den først.",
-      "Ombygger BuildCraft-glastank til Jerntank uden at miste indholdet.",
-      "Brug opgraderingen på den pågældende tank.",
-      "Bevaring af væske",
-      "Opgraderingen udskifter tanken, men bevarer væsken i den. Du behøver ikke tømme tanken først."
-    ],
-    "irontanks/item/copper_iron_upgrade": [
-      "Opgrader tanken uden at tømme den først.",
-      "Ombygger Kobbertank til Jerntank uden at miste indholdet.",
-      "Brug opgraderingen på den pågældende tank.",
-      "Bevaring af væske",
-      "Opgraderingen udskifter tanken, men bevarer væsken i den. Du behøver ikke tømme tanken først."
-    ],
-    "irontanks/item/copper_silver_upgrade": [
-      "Opgrader tanken uden at tømme den først.",
-      "Ombygger Kobbertank til Sølvtank uden at miste indholdet.",
-      "Brug opgraderingen på den pågældende tank.",
-      "Bevaring af væske",
-      "Opgraderingen udskifter tanken, men bevarer væsken i den. Du behøver ikke tømme tanken først."
-    ],
-    "irontanks/item/iron_gold_upgrade": [
-      "Opgrader tanken uden at tømme den først.",
-      "Ombygger Jerntank til Guldtank uden at miste indholdet.",
-      "Brug opgraderingen på den pågældende tank.",
-      "Bevaring af væske",
-      "Opgraderingen udskifter tanken, men bevarer væsken i den. Du behøver ikke tømme tanken først."
-    ],
-    "irontanks/item/silver_gold_upgrade": [
-      "Opgrader tanken uden at tømme den først.",
-      "Ombygger Sølvtank til Guldtank uden at miste indholdet.",
-      "Brug opgraderingen på den pågældende tank.",
-      "Bevaring af væske",
-      "Opgraderingen udskifter tanken, men bevarer væsken i den. Du behøver ikke tømme tanken først."
-    ],
-    "irontanks/item/gold_diamond_upgrade": [
-      "Opgrader tanken uden at tømme den først.",
-      "Ombygger Guldtank til Diamanttank uden at miste indholdet.",
-      "Brug opgraderingen på den pågældende tank.",
-      "Bevaring af væske",
-      "Opgraderingen udskifter tanken, men bevarer væsken i den. Du behøver ikke tømme tanken først."
-    ],
-    "irontanks/item/diamond_obsidian_upgrade": [
-      "Opgrader tanken uden at tømme den først.",
-      "Ombygger Diamanttank til Obsidiantank uden at miste indholdet.",
-      "Brug opgraderingen på den pågældende tank.",
-      "Bevaring af væske",
-      "Opgraderingen udskifter tanken, men bevarer væsken i den. Du behøver ikke tømme tanken først."
-    ],
-    "irontanks/item/diamond_emerald_upgrade": [
-      "Opgrader tanken uden at tømme den først.",
-      "Ombygger Diamanttank til Smaragdtank uden at miste indholdet.",
-      "Brug opgraderingen på den pågældende tank.",
-      "Bevaring af væske",
-      "Opgraderingen udskifter tanken, men bevarer væsken i den. Du behøver ikke tømme tanken først."
-    ],
-    "irontanks/item/diamond_aluminium_upgrade": [
-      "Opgrader tanken uden at tømme den først.",
-      "Ombygger Diamanttank til Aluminiumtank uden at miste indholdet.",
-      "Brug opgraderingen på den pågældende tank.",
-      "Bevaring af væske",
-      "Opgraderingen udskifter tanken, men bevarer væsken i den. Du behøver ikke tømme tanken først."
-    ],
-    "irontanks/item/emerald_stainlesssteel_upgrade": [
-      "Opgrader tanken uden at tømme den først.",
-      "Ombygger Smaragdtank til Tank af rustfrit stål uden at miste indholdet.",
-      "Brug opgraderingen på den pågældende tank.",
-      "Bevaring af væske",
-      "Opgraderingen udskifter tanken, men bevarer væsken i den. Du behøver ikke tømme tanken først."
-    ],
-    "irontanks/item/aluminium_stainlesssteel_upgrade": [
-      "Opgrader tanken uden at tømme den først.",
-      "Ombygger Aluminiumtank til Tank af rustfrit stål uden at miste indholdet.",
-      "Brug opgraderingen på den pågældende tank.",
-      "Bevaring af væske",
-      "Opgraderingen udskifter tanken, men bevarer væsken i den. Du behøver ikke tømme tanken først."
-    ],
-    "irontanks/item/stainlesssteel_titanium_upgrade": [
-      "Opgrader tanken uden at tømme den først.",
-      "Ombygger Tank af rustfrit stål til Titaniumtank uden at miste indholdet.",
-      "Brug opgraderingen på den pågældende tank.",
-      "Bevaring af væske",
-      "Opgraderingen udskifter tanken, men bevarer væsken i den. Du behøver ikke tømme tanken først."
-    ],
-    "irontanks/item/titanium_tungstensteel_upgrade": [
-      "Opgrader tanken uden at tømme den først.",
-      "Ombygger Titaniumtank til Wolframståltank uden at miste indholdet.",
-      "Brug opgraderingen på den pågældende tank.",
-      "Bevaring af væske",
-      "Opgraderingen udskifter tanken, men bevarer væsken i den. Du behøver ikke tømme tanken først."
+      "Mere plads til de væsker, der holder industrien i gang.",
+      "En kilde kun til kreativitet med en 1-spand (1,000 mB) buffer. Den leverer den konfigurerede væske gentagne gange uden at forbruge den lagrede mængde.",
+      "Denne specielle tank har ingen lokal opgraderingssti og kan ikke forbindes med en tanksøjle.",
+      "Betjening",
+      "Fyld den med den væske, du vil tilføre, og brug derefter et passende væskeudtrækningsrør eller en maskine, der dræner den. Gentagne dræn returnerer væsken uden at reducere den lagrede mængde. Den Kreative Tank forbinder sig ikke med nogen lodret tanksøjle. Mængden, der leveres pr. overførsel, er stadig begrænset af drænanmodningen og den lagrede buffer; den tvinger ikke væske ind i tilstødende maskiner. Der er ingen overlevelseshåndværksopskrift eller lokal opgradering til denne tank.",
+      "Opnåelse og fremstilling",
+      "Hent blokken fra det kreative inventar eller kommandoer.",
+      "Opgraderinger på stedet",
+      "Der findes ingen opgraderingsgenstande på stedet for denne tank.",
+      "Relaterede tanke",
+      "[Tank](buildcraftfactory:block/tank)"
     ]
   }
 }

@@ -3,193 +3,173 @@
   "language": "it_it",
   "pages": {
     "irontanks/block/copper_tank": [
-      "Più spazio per conservare i fluidi della tua fabbrica.",
-      "Un serbatoio compatibile con BuildCraft che può contenere 27 secchi (27.000 mB).",
-      "I potenziamenti aumentano la capacità del serbatoio senza perderne il contenuto.",
+      "Più spazio per i fluidi che mantengono in funzione l'industria.",
+      "Un livello di stoccaggio in metallo iniziale, con 11 secchi in più per blocco rispetto al serbatoio standard da 16 secchi BuildCraft.\n\nCapacità: 27 secchi (27,000 mB) per blocco.",
+      "Utilizza un potenziamento in loco compatibile per sostituire un serbatoio posizionato senza svuotarlo.",
       "Funzionamento",
-      "I serbatoi possono essere impilati verticalmente per formare una colonna. I tubi e le macchine di BuildCraft possono immettere ed estrarre fluidi normalmente."
+      "Posiziona i normali serbatoi Iron Tanks uno sopra l'altro o uno sotto l'altro, oppure combinali con normali serbatoi BuildCraft, per formare una colonna. La capacità totale è la somma dei serbatoi compatibili. I serbatoi adiacenti sullo stesso livello rimangono separati. I liquidi si depositano sul fondo e i gas sulla parte superiore. Fluidi diversi non si mescolano. Utilizza le normali interazioni con i secchi BuildCraft, i tubi per fluidi e l'uscita del comparatore. Il serbatoio stesso non pompa fluidi attraverso un tubo; utilizza un tubo di estrazione adatto o un'altra macchina che lo dreni.",
+      "Ottenimento e creazione",
+      "Crea un nuovo serbatoio di rame utilizzando un serbatoio di vetro BuildCraft come serbatoio di input.\n\n<recipes_usages stack=\"irontanks:copper_tank\"/>",
+      "Aggiornamenti sul posto",
+      "Per un serbatoio posizionato, tieni in mano l'oggetto di aggiornamento corrispondente e usalo sul serbatoio di origine. Il blocco viene sostituito sul posto, le proprietà di stato del blocco condivise e il fluido immagazzinato vengono copiati e il nuovo serbatoio bilancia la sua colonna. Un oggetto di potenziamento viene consumato in caso di successo nella modalità sopravvivenza; i giocatori creativi lo conservano. Un serbatoio sorgente non corrispondente non viene convertito. Questo è diverso dalla creazione di un nuovo serbatoio con un oggetto serbatoio nella griglia di creazione: utilizzare un potenziamento sul posto quando è importante preservare il liquido già presente in un blocco posizionato.\n\n<chapter name=\"Potenzia in questo serbatoio\"/>\n\nAggiornamento da serbatoio di vetro a serbatoio di rame: BuildCraft Serbatoio di vetro (16 secchi) -> Serbatoio di rame (27 secchi).\n\n<recipes_usages stack=\"irontanks:glass_copper_upgrade\"/>\n\n<chapter name=\"Aggiornamento da questo serbatoio\"/>\n\nAggiornamento da serbatoio di rame a serbatoio di ferro: Serbatoio di rame (27 secchi) -> Serbatoio di ferro (32 secchi).\n\n<recipes_usages stack=\"irontanks:copper_iron_upgrade\"/>\n\nAggiornamento da serbatoio di rame a serbatoio d'argento: Serbatoio di rame (27 secchi) -> Serbatoio d'argento (43 secchi).\n\n<recipes_usages stack=\"irontanks:copper_silver_upgrade\"/>",
+      "Serbatoi correlati",
+      "[Serbatoio](buildcraftfactory:block/tank)\n\n[Serbatoio di ferro](irontanks:block/iron_tank)\n\n[Serbatoio d’argento](irontanks:block/silver_tank)"
     ],
     "irontanks/block/iron_tank": [
-      "Più spazio per conservare i fluidi della tua fabbrica.",
-      "Un serbatoio compatibile con BuildCraft che può contenere 32 secchi (32.000 mB).",
-      "I potenziamenti aumentano la capacità del serbatoio senza perderne il contenuto.",
+      "Più spazio per i fluidi che mantengono in funzione l'industria.",
+      "Un livello base di stoccaggio del ferro. I suoi due percorsi, da vetro o rame, offrono una scelta di materiali e progressione.\n\nCapacità: 32 secchi (32,000 mB) per blocco.",
+      "Utilizza un potenziamento in loco compatibile per sostituire un serbatoio posizionato senza svuotarlo.",
       "Funzionamento",
-      "I serbatoi possono essere impilati verticalmente per formare una colonna. I tubi e le macchine di BuildCraft possono immettere ed estrarre fluidi normalmente."
+      "Posiziona i normali serbatoi Iron Tanks uno sopra o sotto l'altro, oppure combinali con normali serbatoi BuildCraft, per formare una colonna. La capacità totale è la somma dei serbatoi compatibili. I serbatoi adiacenti sullo stesso livello rimangono separati. I liquidi si depositano sul fondo e i gas sulla parte superiore. Fluidi diversi non si mescolano. Utilizza le normali interazioni tra secchi BuildCraft, tubi per fluidi e l'uscita del comparatore. Il serbatoio stesso non pompa fluido attraverso un tubo; utilizza un tubo di estrazione adatto o un'altra macchina che lo dreni. Un serbatoio di ferro sotto un serbatoio di rame forma una colonna di 59 secchi quando entrambi contengono fluido compatibile.",
+      "Ottenimento e creazione",
+      "Crea un nuovo serbatoio di ferro utilizzando un serbatoio di rame come serbatoio di input.\n\nCrea un nuovo carro armato di ferro usando un carro armato di vetro BuildCraft come materiale di partenza.\n\nEsiste una ricetta di creazione separata che utilizza un carro armato di ferro per creare un carro armato d'argento, ma non esiste un oggetto per l'upgrade immediato da ferro ad argento.\n\n<recipes_usages stack=\"irontanks:iron_tank\"/>",
+      "Aggiornamenti sul posto",
+      "Per un serbatoio posizionato, tieni in mano l'oggetto di aggiornamento corrispondente e usalo sul serbatoio di origine. Il blocco viene sostituito sul posto, le proprietà di stato del blocco condivise e il fluido immagazzinato vengono copiati e il nuovo serbatoio bilancia la sua colonna. Un oggetto di potenziamento viene consumato in caso di successo nella modalità sopravvivenza; i giocatori creativi lo conservano. Un serbatoio sorgente non corrispondente non viene convertito. Questo è diverso dalla creazione di un nuovo serbatoio con un oggetto serbatoio nella griglia di creazione: utilizzare un potenziamento sul posto quando è importante preservare il liquido già presente in un blocco posizionato.\n\n<chapter name=\"Potenzia in questo serbatoio\"/>\n\nUpgrade da carro armato di vetro a carro armato di ferro: BuildCraft Carro armato di vetro (16 secchi) -> Carro armato di ferro (32 secchi).\n\n<recipes_usages stack=\"irontanks:glass_iron_upgrade\"/>\n\nAggiornamento da serbatoio di rame a serbatoio di ferro: Serbatoio di rame (27 secchi) -> Serbatoio di ferro (32 secchi).\n\n<recipes_usages stack=\"irontanks:copper_iron_upgrade\"/>\n\n<chapter name=\"Aggiornamento da questo serbatoio\"/>\n\nUpgrade da carro armato di ferro a carro armato d'oro: Carro armato di ferro (32 secchi) -> Carro armato d'oro (48 secchi).\n\n<recipes_usages stack=\"irontanks:iron_gold_upgrade\"/>",
+      "Serbatoi correlati",
+      "[Serbatoio](buildcraftfactory:block/tank)\n\n[Serbatoio di rame](irontanks:block/copper_tank)\n\n[Serbatoio d’oro](irontanks:block/gold_tank)\n\n[Serbatoio d’argento](irontanks:block/silver_tank)"
     ],
     "irontanks/block/silver_tank": [
-      "Più spazio per conservare i fluidi della tua fabbrica.",
-      "Un serbatoio compatibile con BuildCraft che può contenere 43 secchi (43.000 mB).",
-      "I potenziamenti aumentano la capacità del serbatoio senza perderne il contenuto.",
+      "Più spazio per i fluidi che mantengono in funzione l'industria.",
+      "Un'alternativa con maggiore capacità al ferro prima dell'oro. Le ricette per l'argento richiedono un lingotto d'argento compatibile fornito da un'altra mod.\n\nCapacità: 43 secchi (43,000 mB) per blocco.",
+      "Utilizza un potenziamento in loco compatibile per sostituire un serbatoio posizionato senza svuotarlo.",
       "Funzionamento",
-      "I serbatoi possono essere impilati verticalmente per formare una colonna. I tubi e le macchine di BuildCraft possono immettere ed estrarre fluidi normalmente."
+      "Posiziona i normali serbatoi Iron Tanks uno sopra l'altro o uno sotto l'altro, oppure combinali con normali serbatoi BuildCraft, per formare una colonna. La capacità totale è la somma dei serbatoi compatibili. I serbatoi adiacenti sullo stesso livello rimangono separati. I liquidi si depositano sul fondo e i gas sulla parte superiore. Fluidi diversi non si mescolano. Utilizza le normali interazioni con i secchi BuildCraft, i tubi per fluidi e l'uscita del comparatore. Il serbatoio stesso non pompa fluidi attraverso un tubo; utilizza un tubo di estrazione adatto o un'altra macchina che lo dreni.",
+      "Ottenimento e creazione",
+      "Crea un nuovo serbatoio d'argento usando un serbatoio di rame come serbatoio di input.\n\nCrea un nuovo serbatoio d'argento usando un serbatoio di ferro come serbatoio di input.\n\nLa conversione da ferro ad argento è disponibile solo come ricetta di creazione. Non esiste un oggetto di potenziamento in loco per convertire ferro in argento; il potenziamento per serbatoi da rame ad argento è il metodo di conversione in loco supportato.\n\nIl tag del metallo corrispondente deve contenere un ingrediente disponibile nel tuo modpack affinché la ricetta sia utilizzabile.\n\n<recipes_usages stack=\"irontanks:silver_tank\"/>",
+      "Aggiornamenti sul posto",
+      "Per un serbatoio posizionato, tieni in mano l'oggetto di aggiornamento corrispondente e usalo sul serbatoio di origine. Il blocco viene sostituito sul posto, le proprietà di stato del blocco condivise e il fluido immagazzinato vengono copiati e il nuovo serbatoio bilancia la sua colonna. Un oggetto di potenziamento viene consumato in caso di successo nella modalità sopravvivenza; i giocatori creativi lo conservano. Un serbatoio sorgente non corrispondente non viene convertito. Questo è diverso dalla creazione di un nuovo serbatoio con un oggetto serbatoio nella griglia di creazione: utilizzare un potenziamento sul posto quando è importante preservare il liquido già presente in un blocco posizionato.\n\n<chapter name=\"Potenzia in questo serbatoio\"/>\n\nAggiornamento da serbatoio di rame a serbatoio d'argento: Serbatoio di rame (27 secchi) -> Serbatoio d'argento (43 secchi).\n\n<recipes_usages stack=\"irontanks:copper_silver_upgrade\"/>\n\n<chapter name=\"Aggiornamento da questo serbatoio\"/>\n\nPotenziamento da serbatoio argento a serbatoio oro: Serbatoio argento (43 secchi) -> Serbatoio oro (48 secchi).\n\n<recipes_usages stack=\"irontanks:silver_gold_upgrade\"/>",
+      "Serbatoi correlati",
+      "[Serbatoio di rame](irontanks:block/copper_tank)\n\n[Serbatoio d’oro](irontanks:block/gold_tank)\n\n[Serbatoio di ferro](irontanks:block/iron_tank)\n\n[Serbatoio](buildcraftfactory:block/tank)"
     ],
     "irontanks/block/gold_tank": [
-      "Più spazio per conservare i fluidi della tua fabbrica.",
-      "Un serbatoio compatibile con BuildCraft che può contenere 48 secchi (48.000 mB).",
-      "I potenziamenti aumentano la capacità del serbatoio senza perderne il contenuto.",
+      "Più spazio per i fluidi che mantengono in funzione l'industria.",
+      "Il livello di stoccaggio successivo a ferro o argento, e il percorso comune per ottenere il diamante.\n\nCapacità: 48 secchi (48,000 mB) per blocco.",
+      "Utilizza un potenziamento in loco compatibile per sostituire un serbatoio posizionato senza svuotarlo.",
       "Funzionamento",
-      "I serbatoi possono essere impilati verticalmente per formare una colonna. I tubi e le macchine di BuildCraft possono immettere ed estrarre fluidi normalmente."
+      "Posiziona i normali serbatoi Iron Tanks uno sopra l'altro o uno sotto l'altro, oppure combinali con normali serbatoi BuildCraft, per formare una colonna. La capacità totale è la somma dei serbatoi compatibili. I serbatoi adiacenti sullo stesso livello rimangono separati. I liquidi si depositano sul fondo e i gas sulla parte superiore. Fluidi diversi non si mescolano. Utilizza le normali interazioni con i secchi BuildCraft, i tubi per fluidi e l'uscita del comparatore. Il serbatoio stesso non pompa fluidi attraverso un tubo; utilizza un tubo di estrazione adatto o un'altra macchina che lo dreni.",
+      "Ottenimento e creazione",
+      "Crea un nuovo serbatoio oro utilizzando un serbatoio ferro come serbatoio di input.\n\nCrea un nuovo serbatoio oro utilizzando un serbatoio argento come serbatoio di input.\n\n<recipes_usages stack=\"irontanks:gold_tank\"/>",
+      "Aggiornamenti sul posto",
+      "Per un serbatoio posizionato, tieni in mano l'oggetto di aggiornamento corrispondente e usalo sul serbatoio di origine. Il blocco viene sostituito sul posto, le proprietà di stato del blocco condivise e il fluido immagazzinato vengono copiati e il nuovo serbatoio bilancia la sua colonna. Un oggetto di potenziamento viene consumato in caso di successo nella modalità sopravvivenza; i giocatori creativi lo conservano. Un serbatoio sorgente non corrispondente non viene convertito. Questo è diverso dalla creazione di un nuovo serbatoio con un oggetto serbatoio nella griglia di creazione: utilizzare un potenziamento sul posto quando è importante preservare il liquido già presente in un blocco posizionato.\n\n<chapter name=\"Potenzia in questo serbatoio\"/>\n\nUpgrade da carro armato di ferro a carro armato d'oro: Carro armato di ferro (32 secchi) -> Carro armato d'oro (48 secchi).\n\n<recipes_usages stack=\"irontanks:iron_gold_upgrade\"/>\n\nPotenziamento da serbatoio argento a serbatoio oro: Serbatoio argento (43 secchi) -> Serbatoio oro (48 secchi).\n\n<recipes_usages stack=\"irontanks:silver_gold_upgrade\"/>\n\n<chapter name=\"Aggiornamento da questo serbatoio\"/>\n\nPotenziamento da serbatoio oro a serbatoio diamante: Serbatoio oro (48 secchi) -> Serbatoio diamante (64 secchi).\n\n<recipes_usages stack=\"irontanks:gold_diamond_upgrade\"/>",
+      "Serbatoi correlati",
+      "[Serbatoio di ferro](irontanks:block/iron_tank)\n\n[Serbatoio d’argento](irontanks:block/silver_tank)\n\n[Serbatoio di diamante](irontanks:block/diamond_tank)\n\n[Serbatoio](buildcraftfactory:block/tank)"
     ],
     "irontanks/block/diamond_tank": [
-      "Più spazio per conservare i fluidi della tua fabbrica.",
-      "Un serbatoio compatibile con BuildCraft che può contenere 64 secchi (64.000 mB).",
-      "I potenziamenti aumentano la capacità del serbatoio senza perderne il contenuto.",
+      "Più spazio per i fluidi che mantengono in funzione l'industria.",
+      "Un livello di stoccaggio da 64 secchi con tre rami di potenziamento: resistenza alle esplosioni, smeraldo o alluminio.\n\nCapacità: 64 secchi (64,000 mB) per blocco.",
+      "Utilizza un potenziamento in loco compatibile per sostituire un serbatoio posizionato senza svuotarlo.",
       "Funzionamento",
-      "I serbatoi possono essere impilati verticalmente per formare una colonna. I tubi e le macchine di BuildCraft possono immettere ed estrarre fluidi normalmente."
+      "Posiziona i normali serbatoi Iron Tanks uno sopra l'altro o uno sotto l'altro, oppure combinali con normali serbatoi BuildCraft, per formare una colonna. La capacità totale è la somma dei serbatoi compatibili. I serbatoi adiacenti sullo stesso livello rimangono separati. I liquidi si depositano sul fondo e i gas sulla parte superiore. Fluidi diversi non si mescolano. Utilizza le normali interazioni con i secchi BuildCraft, i tubi per fluidi e l'uscita del comparatore. Il serbatoio stesso non pompa fluidi attraverso un tubo; utilizza un tubo di estrazione adatto o un'altra macchina che lo dreni.",
+      "Ottenimento e creazione",
+      "Crea un nuovo carro armato di diamante utilizzando un carro armato d'oro come serbatoio di partenza.\n\n<recipes_usages stack=\"irontanks:diamond_tank\"/>",
+      "Aggiornamenti sul posto",
+      "Per un serbatoio posizionato, tieni in mano l'oggetto di aggiornamento corrispondente e usalo sul serbatoio di origine. Il blocco viene sostituito sul posto, le proprietà di stato del blocco condivise e il fluido immagazzinato vengono copiati e il nuovo serbatoio bilancia la sua colonna. Un oggetto di potenziamento viene consumato in caso di successo nella modalità sopravvivenza; i giocatori creativi lo conservano. Un serbatoio sorgente non corrispondente non viene convertito. Questo è diverso dalla creazione di un nuovo serbatoio con un oggetto serbatoio nella griglia di creazione: utilizzare un potenziamento sul posto quando è importante preservare il liquido già presente in un blocco posizionato.\n\n<chapter name=\"Potenzia in questo serbatoio\"/>\n\nPotenziamento da serbatoio oro a serbatoio diamante: Serbatoio oro (48 secchi) -> Serbatoio diamante (64 secchi).\n\n<recipes_usages stack=\"irontanks:gold_diamond_upgrade\"/>\n\n<chapter name=\"Aggiornamento da questo serbatoio\"/>\n\nAggiornamento da serbatoio di diamante a serbatoio di ossidiana: Serbatoio di diamante (64 secchi) -> Serbatoio di ossidiana (64 secchi).\n\n<recipes_usages stack=\"irontanks:diamond_obsidian_upgrade\"/>\n\nAggiornamento da serbatoio di diamante a serbatoio di smeraldo: Serbatoio di diamante (64 secchi) -> Serbatoio di smeraldo (96 secchi).\n\n<recipes_usages stack=\"irontanks:diamond_emerald_upgrade\"/>\n\nAggiornamento da serbatoio di diamante a serbatoio di alluminio: Serbatoio di diamante (64 secchi) -> Serbatoio di alluminio (96 secchi).\n\n<recipes_usages stack=\"irontanks:diamond_aluminium_upgrade\"/>",
+      "Serbatoi correlati",
+      "[Serbatoio d’oro](irontanks:block/gold_tank)\n\n[Serbatoio di ossidiana](irontanks:block/obsidian_tank)\n\n[Serbatoio di smeraldo](irontanks:block/emerald_tank)\n\n[Serbatoio di alluminio](irontanks:block/aluminium_tank)\n\n[Serbatoio](buildcraftfactory:block/tank)"
     ],
     "irontanks/block/obsidian_tank": [
-      "Più spazio per conservare i fluidi della tua fabbrica.",
-      "Un serbatoio compatibile con BuildCraft che può contenere 64 secchi (64.000 mB).",
-      "Questo serbatoio non ha ulteriori potenziamenti disponibili.",
+      "Più spazio per i fluidi che mantengono in funzione l'industria.",
+      "Un'alternativa al serbatoio di diamante con la stessa capacità e una resistenza alle esplosioni molto maggiore. Utilizza la stessa meccanica dei fluidi dei serbatoi ordinari.\n\nCapacità: 64 secchi (64,000 mB) per blocco.",
+      "Utilizza un potenziamento in loco compatibile per sostituire un serbatoio posizionato senza svuotarlo.",
       "Funzionamento",
-      "I serbatoi possono essere impilati verticalmente per formare una colonna. I tubi e le macchine di BuildCraft possono immettere ed estrarre fluidi normalmente."
+      "Posiziona i normali serbatoi Iron Tanks uno sopra l'altro o uno sotto l'altro, oppure combinali con normali serbatoi BuildCraft, per formare una colonna. La capacità totale è la somma dei serbatoi compatibili. I serbatoi adiacenti sullo stesso livello rimangono separati. I liquidi si depositano sul fondo e i gas sulla parte superiore. Fluidi diversi non si mescolano. Utilizza le normali interazioni con i secchi BuildCraft, i tubi per fluidi e l'uscita del comparatore. Il serbatoio stesso non pompa fluidi attraverso un tubo; utilizza un tubo di estrazione adatto o un'altra macchina che lo dreni.",
+      "Ottenimento e creazione",
+      "Crea un nuovo serbatoio di ossidiana utilizzando un serbatoio di diamante come serbatoio di partenza.\n\nScegli l'ossidiana per la resistenza alle esplosioni, non per la maggiore capacità di fluido. Sia il diamante che l'ossidiana hanno una capacità di 64 secchi.\n\n<recipes_usages stack=\"irontanks:obsidian_tank\"/>",
+      "Aggiornamenti sul posto",
+      "Per un serbatoio posizionato, tieni in mano l'oggetto di aggiornamento corrispondente e usalo sul serbatoio di origine. Il blocco viene sostituito sul posto, le proprietà di stato del blocco condivise e il fluido immagazzinato vengono copiati e il nuovo serbatoio bilancia la sua colonna. Un oggetto di potenziamento viene consumato in caso di successo nella modalità sopravvivenza; i giocatori creativi lo conservano. Un serbatoio sorgente non corrispondente non viene convertito. Questo è diverso dalla creazione di un nuovo serbatoio con un oggetto serbatoio nella griglia di creazione: utilizzare un potenziamento sul posto quando è importante preservare il liquido già presente in un blocco posizionato.\n\n<chapter name=\"Potenzia in questo serbatoio\"/>\n\nAggiornamento da serbatoio di diamante a serbatoio di ossidiana: Serbatoio di diamante (64 secchi) -> Serbatoio di ossidiana (64 secchi).\n\n<recipes_usages stack=\"irontanks:diamond_obsidian_upgrade\"/>\n\nNon esistono ulteriori potenziamenti in loco per questo livello.",
+      "Serbatoi correlati",
+      "[Serbatoio di diamante](irontanks:block/diamond_tank)\n\n[Serbatoio](buildcraftfactory:block/tank)"
     ],
     "irontanks/block/emerald_tank": [
-      "Più spazio per conservare i fluidi della tua fabbrica.",
-      "Un serbatoio compatibile con BuildCraft che può contenere 96 secchi (96.000 mB).",
-      "I potenziamenti aumentano la capacità del serbatoio senza perderne il contenuto.",
+      "Più spazio per i fluidi che mantengono in funzione l'industria.",
+      "Un livello di stoccaggio da 96 secchi e un percorso da diamante ad acciaio inossidabile.\n\nCapacità: 96 secchi (96,000 mB) per blocco.",
+      "Utilizza un potenziamento in loco compatibile per sostituire un serbatoio posizionato senza svuotarlo.",
       "Funzionamento",
-      "I serbatoi possono essere impilati verticalmente per formare una colonna. I tubi e le macchine di BuildCraft possono immettere ed estrarre fluidi normalmente."
+      "Posiziona i normali serbatoi Iron Tanks uno sopra l'altro o uno sotto l'altro, oppure combinali con normali serbatoi BuildCraft, per formare una colonna. La capacità totale è la somma dei serbatoi compatibili. I serbatoi adiacenti sullo stesso livello rimangono separati. I liquidi si depositano sul fondo e i gas sulla parte superiore. Fluidi diversi non si mescolano. Utilizza le normali interazioni con i secchi BuildCraft, i tubi per fluidi e l'uscita del comparatore. Il serbatoio stesso non pompa fluidi attraverso un tubo; utilizza un tubo di estrazione adatto o un'altra macchina che lo dreni.",
+      "Ottenimento e creazione",
+      "Crea un nuovo serbatoio di smeraldo utilizzando un serbatoio di diamante come serbatoio di partenza.\n\n<recipes_usages stack=\"irontanks:emerald_tank\"/>",
+      "Aggiornamenti sul posto",
+      "Per un serbatoio posizionato, tieni in mano l'oggetto di aggiornamento corrispondente e usalo sul serbatoio di origine. Il blocco viene sostituito sul posto, le proprietà di stato del blocco condivise e il fluido immagazzinato vengono copiati e il nuovo serbatoio bilancia la sua colonna. Un oggetto di potenziamento viene consumato in caso di successo nella modalità sopravvivenza; i giocatori creativi lo conservano. Un serbatoio sorgente non corrispondente non viene convertito. Questo è diverso dalla creazione di un nuovo serbatoio con un oggetto serbatoio nella griglia di creazione: utilizzare un potenziamento sul posto quando è importante preservare il liquido già presente in un blocco posizionato.\n\n<chapter name=\"Potenzia in questo serbatoio\"/>\n\nAggiornamento da serbatoio di diamante a serbatoio di smeraldo: Serbatoio di diamante (64 secchi) -> Serbatoio di smeraldo (96 secchi).\n\n<recipes_usages stack=\"irontanks:diamond_emerald_upgrade\"/>\n\n<chapter name=\"Aggiornamento da questo serbatoio\"/>\n\nPotenziamento da serbatoio di smeraldo a serbatoio di acciaio inossidabile: Serbatoio di smeraldo (96 secchi) -> Serbatoio di acciaio inossidabile (128 secchi).\n\n<recipes_usages stack=\"irontanks:emerald_stainlesssteel_upgrade\"/>",
+      "Serbatoi correlati",
+      "[Serbatoio di diamante](irontanks:block/diamond_tank)\n\n[Serbatoio di acciaio inossidabile](irontanks:block/stainlesssteel_tank)\n\n[Serbatoio](buildcraftfactory:block/tank)"
     ],
     "irontanks/block/aluminium_tank": [
-      "Più spazio per conservare i fluidi della tua fabbrica.",
-      "Un serbatoio compatibile con BuildCraft che può contenere 96 secchi (96.000 mB).",
-      "I potenziamenti aumentano la capacità del serbatoio senza perderne il contenuto.",
+      "Più spazio per i fluidi che mantengono in funzione l'industria.",
+      "Un'alternativa allo smeraldo con la stessa capacità. Le sue ricette richiedono un lingotto di alluminio compatibile.\n\nCapacità: 96 secchi (96,000 mB) per blocco.",
+      "Utilizza un potenziamento in loco compatibile per sostituire un serbatoio posizionato senza svuotarlo.",
       "Funzionamento",
-      "I serbatoi possono essere impilati verticalmente per formare una colonna. I tubi e le macchine di BuildCraft possono immettere ed estrarre fluidi normalmente."
+      "Posiziona i normali serbatoi Iron Tanks uno sopra l'altro o uno sotto l'altro, oppure combinali con normali serbatoi BuildCraft, per formare una colonna. La capacità totale è la somma dei serbatoi compatibili. I serbatoi adiacenti sullo stesso livello rimangono separati. I liquidi si depositano sul fondo e i gas sulla parte superiore. Fluidi diversi non si mescolano. Utilizza le normali interazioni con i secchi BuildCraft, i tubi per fluidi e l'uscita del comparatore. Il serbatoio stesso non pompa fluidi attraverso un tubo; utilizza un tubo di estrazione adatto o un'altra macchina che lo dreni.",
+      "Ottenimento e creazione",
+      "Crea un nuovo serbatoio in alluminio utilizzando un serbatoio in diamante come serbatoio di partenza.\n\nIl tag del metallo corrispondente deve contenere un ingrediente disponibile nel tuo modpack affinché la ricetta sia utilizzabile.\n\n<recipes_usages stack=\"irontanks:aluminium_tank\"/>",
+      "Aggiornamenti sul posto",
+      "Per un serbatoio posizionato, tieni in mano l'oggetto di aggiornamento corrispondente e usalo sul serbatoio di origine. Il blocco viene sostituito sul posto, le proprietà di stato del blocco condivise e il fluido immagazzinato vengono copiati e il nuovo serbatoio bilancia la sua colonna. Un oggetto di potenziamento viene consumato in caso di successo nella modalità sopravvivenza; i giocatori creativi lo conservano. Un serbatoio sorgente non corrispondente non viene convertito. Questo è diverso dalla creazione di un nuovo serbatoio con un oggetto serbatoio nella griglia di creazione: utilizzare un potenziamento sul posto quando è importante preservare il liquido già presente in un blocco posizionato.\n\n<chapter name=\"Potenzia in questo serbatoio\"/>\n\nAggiornamento da serbatoio di diamante a serbatoio di alluminio: Serbatoio di diamante (64 secchi) -> Serbatoio di alluminio (96 secchi).\n\n<recipes_usages stack=\"irontanks:diamond_aluminium_upgrade\"/>\n\n<chapter name=\"Aggiornamento da questo serbatoio\"/>\n\nPotenziamento da serbatoio in alluminio a serbatoio in acciaio inossidabile: Serbatoio in alluminio (96 secchi) -> Serbatoio in acciaio inossidabile (128 secchi).\n\n<recipes_usages stack=\"irontanks:aluminium_stainlesssteel_upgrade\"/>",
+      "Serbatoi correlati",
+      "[Serbatoio di diamante](irontanks:block/diamond_tank)\n\n[Serbatoio di acciaio inossidabile](irontanks:block/stainlesssteel_tank)\n\n[Serbatoio](buildcraftfactory:block/tank)"
     ],
     "irontanks/block/stainlesssteel_tank": [
-      "Più spazio per conservare i fluidi della tua fabbrica.",
-      "Un serbatoio compatibile con BuildCraft che può contenere 128 secchi (128.000 mB).",
-      "I potenziamenti aumentano la capacità del serbatoio senza perderne il contenuto.",
+      "Più spazio per i fluidi che mantengono in funzione l'industria.",
+      "Un livello da 128 secchi che può essere ottenuto da smeraldo o alluminio e porta al titanio. Le sue ricette richiedono un lingotto di acciaio inossidabile compatibile.\n\nCapacità: 128 secchi (128,000 mB) per blocco.",
+      "Utilizza un potenziamento in loco compatibile per sostituire un serbatoio posizionato senza svuotarlo.",
       "Funzionamento",
-      "I serbatoi possono essere impilati verticalmente per formare una colonna. I tubi e le macchine di BuildCraft possono immettere ed estrarre fluidi normalmente."
+      "Posiziona i normali serbatoi Iron Tanks uno sopra l'altro o uno sotto l'altro, oppure combinali con normali serbatoi BuildCraft, per formare una colonna. La capacità totale è la somma dei serbatoi compatibili. I serbatoi adiacenti sullo stesso livello rimangono separati. I liquidi si depositano sul fondo e i gas sulla parte superiore. Fluidi diversi non si mescolano. Utilizza le normali interazioni con i secchi BuildCraft, i tubi per fluidi e l'uscita del comparatore. Il serbatoio stesso non pompa fluidi attraverso un tubo; utilizza un tubo di estrazione adatto o un'altra macchina che lo dreni.",
+      "Ottenimento e creazione",
+      "Crea un nuovo serbatoio in acciaio inossidabile utilizzando un serbatoio in alluminio come serbatoio di partenza.\n\nCrea un nuovo serbatoio in acciaio inossidabile utilizzando un serbatoio in smeraldo come serbatoio di partenza.\n\nIl tag del metallo corrispondente deve contenere un ingrediente disponibile nel tuo modpack affinché la ricetta sia utilizzabile.\n\n<recipes_usages stack=\"irontanks:stainlesssteel_tank\"/>",
+      "Aggiornamenti sul posto",
+      "Per un serbatoio posizionato, tieni in mano l'oggetto di aggiornamento corrispondente e usalo sul serbatoio di origine. Il blocco viene sostituito sul posto, le proprietà di stato del blocco condivise e il fluido immagazzinato vengono copiati e il nuovo serbatoio bilancia la sua colonna. Un oggetto di potenziamento viene consumato in caso di successo nella modalità sopravvivenza; i giocatori creativi lo conservano. Un serbatoio sorgente non corrispondente non viene convertito. Questo è diverso dalla creazione di un nuovo serbatoio con un oggetto serbatoio nella griglia di creazione: utilizzare un potenziamento sul posto quando è importante preservare il liquido già presente in un blocco posizionato.\n\n<chapter name=\"Potenzia in questo serbatoio\"/>\n\nPotenziamento da serbatoio di smeraldo a serbatoio di acciaio inossidabile: Serbatoio di smeraldo (96 secchi) -> Serbatoio di acciaio inossidabile (128 secchi).\n\n<recipes_usages stack=\"irontanks:emerald_stainlesssteel_upgrade\"/>\n\nPotenziamento da serbatoio in alluminio a serbatoio in acciaio inossidabile: Serbatoio in alluminio (96 secchi) -> Serbatoio in acciaio inossidabile (128 secchi).\n\n<recipes_usages stack=\"irontanks:aluminium_stainlesssteel_upgrade\"/>\n\n<chapter name=\"Aggiornamento da questo serbatoio\"/>\n\nAggiornamento del serbatoio da acciaio inossidabile a titanio: Serbatoio in acciaio inossidabile (128 secchi) -> Serbatoio in titanio (256 secchi).\n\n<recipes_usages stack=\"irontanks:stainlesssteel_titanium_upgrade\"/>",
+      "Serbatoi correlati",
+      "[Serbatoio di smeraldo](irontanks:block/emerald_tank)\n\n[Serbatoio di alluminio](irontanks:block/aluminium_tank)\n\n[Serbatoio di titanio](irontanks:block/titanium_tank)\n\n[Serbatoio](buildcraftfactory:block/tank)"
     ],
     "irontanks/block/titanium_tank": [
-      "Più spazio per conservare i fluidi della tua fabbrica.",
-      "Un serbatoio compatibile con BuildCraft che può contenere 256 secchi (256.000 mB).",
-      "I potenziamenti aumentano la capacità del serbatoio senza perderne il contenuto.",
+      "Più spazio per i fluidi che mantengono in funzione l'industria.",
+      "Un livello di stoccaggio da 256 secchi che permette di ottenere acciaio al tungsteno. Le sue ricette richiedono un lingotto di titanio compatibile.\n\nCapacità: 256 secchi (256,000 mB) per blocco.",
+      "Utilizza un potenziamento in loco compatibile per sostituire un serbatoio posizionato senza svuotarlo.",
       "Funzionamento",
-      "I serbatoi possono essere impilati verticalmente per formare una colonna. I tubi e le macchine di BuildCraft possono immettere ed estrarre fluidi normalmente."
+      "Posiziona i normali serbatoi Iron Tanks uno sopra l'altro o uno sotto l'altro, oppure combinali con normali serbatoi BuildCraft, per formare una colonna. La capacità totale è la somma dei serbatoi compatibili. I serbatoi adiacenti sullo stesso livello rimangono separati. I liquidi si depositano sul fondo e i gas sulla parte superiore. Fluidi diversi non si mescolano. Utilizza le normali interazioni con i secchi BuildCraft, i tubi per fluidi e l'uscita del comparatore. Il serbatoio stesso non pompa fluidi attraverso un tubo; utilizza un tubo di estrazione adatto o un'altra macchina che lo dreni.",
+      "Ottenimento e creazione",
+      "Crea un nuovo serbatoio in titanio utilizzando un serbatoio in acciaio inossidabile come serbatoio di partenza.\n\nIl tag del metallo corrispondente deve contenere un ingrediente disponibile nel tuo modpack affinché la ricetta sia utilizzabile.\n\n<recipes_usages stack=\"irontanks:titanium_tank\"/>",
+      "Aggiornamenti sul posto",
+      "Per un serbatoio posizionato, tieni in mano l'oggetto di aggiornamento corrispondente e usalo sul serbatoio di origine. Il blocco viene sostituito sul posto, le proprietà di stato del blocco condivise e il fluido immagazzinato vengono copiati e il nuovo serbatoio bilancia la sua colonna. Un oggetto di potenziamento viene consumato in caso di successo nella modalità sopravvivenza; i giocatori creativi lo conservano. Un serbatoio sorgente non corrispondente non viene convertito. Questo è diverso dalla creazione di un nuovo serbatoio con un oggetto serbatoio nella griglia di creazione: utilizzare un potenziamento sul posto quando è importante preservare il liquido già presente in un blocco posizionato.\n\n<chapter name=\"Potenzia in questo serbatoio\"/>\n\nAggiornamento del serbatoio da acciaio inossidabile a titanio: Serbatoio in acciaio inossidabile (128 secchi) -> Serbatoio in titanio (256 secchi).\n\n<recipes_usages stack=\"irontanks:stainlesssteel_titanium_upgrade\"/>\n\n<chapter name=\"Aggiornamento da questo serbatoio\"/>\n\nAggiornamento del serbatoio da titanio a acciaio al tungsteno: Serbatoio in titanio (256 secchi) -> Serbatoio in acciaio al tungsteno (512 secchi).\n\n<recipes_usages stack=\"irontanks:titanium_tungstensteel_upgrade\"/>",
+      "Serbatoi correlati",
+      "[Serbatoio di acciaio inossidabile](irontanks:block/stainlesssteel_tank)\n\n[Serbatoio di acciaio al tungsteno](irontanks:block/tungstensteel_tank)\n\n[Serbatoio](buildcraftfactory:block/tank)"
     ],
     "irontanks/block/tungstensteel_tank": [
-      "Più spazio per conservare i fluidi della tua fabbrica.",
-      "Un serbatoio compatibile con BuildCraft che può contenere 512 secchi (512.000 mB).",
-      "Questo serbatoio non ha ulteriori potenziamenti disponibili.",
+      "Più spazio per i fluidi che mantengono in funzione l'industria.",
+      "Il livello di serbatoio ordinario più grande. Le sue ricette richiedono un lingotto di acciaio al tungsteno compatibile.\n\nCapacità: 512 secchi (512,000 mB) per blocco.",
+      "Utilizza un potenziamento in loco compatibile per sostituire un serbatoio posizionato senza svuotarlo.",
       "Funzionamento",
-      "I serbatoi possono essere impilati verticalmente per formare una colonna. I tubi e le macchine di BuildCraft possono immettere ed estrarre fluidi normalmente."
+      "Posiziona i normali serbatoi Iron Tanks uno sopra l'altro o uno sotto l'altro, oppure combinali con normali serbatoi BuildCraft, per formare una colonna. La capacità totale è la somma dei serbatoi compatibili. I serbatoi adiacenti sullo stesso livello rimangono separati. I liquidi si depositano sul fondo e i gas sulla parte superiore. Fluidi diversi non si mescolano. Utilizza le normali interazioni con i secchi BuildCraft, i tubi per fluidi e l'uscita del comparatore. Il serbatoio stesso non pompa fluidi attraverso un tubo; utilizza un tubo di estrazione adatto o un'altra macchina che lo dreni.",
+      "Ottenimento e creazione",
+      "Crea un nuovo serbatoio in acciaio al tungsteno utilizzando un serbatoio in titanio come serbatoio di input.\n\nIl tag del metallo corrispondente deve contenere un ingrediente disponibile nel tuo modpack affinché la ricetta sia utilizzabile.\n\n<recipes_usages stack=\"irontanks:tungstensteel_tank\"/>",
+      "Aggiornamenti sul posto",
+      "Per un serbatoio posizionato, tieni in mano l'oggetto di aggiornamento corrispondente e usalo sul serbatoio di origine. Il blocco viene sostituito sul posto, le proprietà di stato del blocco condivise e il fluido immagazzinato vengono copiati e il nuovo serbatoio bilancia la sua colonna. Un oggetto di potenziamento viene consumato in caso di successo nella modalità sopravvivenza; i giocatori creativi lo conservano. Un serbatoio sorgente non corrispondente non viene convertito. Questo è diverso dalla creazione di un nuovo serbatoio con un oggetto serbatoio nella griglia di creazione: utilizzare un potenziamento sul posto quando è importante preservare il liquido già presente in un blocco posizionato.\n\n<chapter name=\"Potenzia in questo serbatoio\"/>\n\nAggiornamento del serbatoio da titanio a acciaio al tungsteno: Serbatoio in titanio (256 secchi) -> Serbatoio in acciaio al tungsteno (512 secchi).\n\n<recipes_usages stack=\"irontanks:titanium_tungstensteel_upgrade\"/>\n\nNon esistono ulteriori potenziamenti in loco per questo livello.",
+      "Serbatoi correlati",
+      "[Serbatoio di titanio](irontanks:block/titanium_tank)\n\n[Serbatoio](buildcraftfactory:block/tank)"
     ],
     "irontanks/block/void_tank": [
-      "Un modo semplice per eliminare i fluidi in eccesso.",
-      "Un serbatoio compatto di smaltimento che distrugge continuamente fino a 80 mB di fluido immagazzinato per tick.",
-      "Questo serbatoio smaltisce i fluidi anziché conservarli a lungo termine.",
+      "Più spazio per i fluidi che mantengono in funzione l'industria.",
+      "Si tratta di un serbatoio di smaltimento, non di un potenziamento per lo stoccaggio. Ha un buffer di 8-bucket (8,000 mB) e distrugge fino a 80 mB del fluido immagazzinato per tick.",
+      "Questo serbatoio speciale non ha un percorso di potenziamento in loco e non può unirsi a una colonna di serbatoi.",
       "Funzionamento",
-      "Può collegarsi verticalmente ai serbatoi compatibili. Il fluido che entra in questo serbatoio viene eliminato definitivamente."
+      "Collega un tubo per fluidi o riempi direttamente il serbatoio. A 20 tick al secondo può distruggere al massimo 1,600 mB al secondo; un input più veloce potrebbe riempire il suo buffer e intasare il tubo. Il Serbatoio del Vuoto non può essere collegato a serbatoi normali o speciali in una colonna di fluidi condivisa. Elimina solo il proprio contenuto, mai quello di un serbatoio adiacente. Conserva i fluidi di valore su una linea separata.",
+      "Ottenimento e creazione",
+      "Creabile da un normale serbatoio di vetro BuildCraft, vetro, colorante nero e polvere di redstone.\n\n<recipes_usages stack=\"irontanks:void_tank\"/>",
+      "Aggiornamenti sul posto",
+      "Non esistono oggetti di potenziamento in loco per questo serbatoio.",
+      "Serbatoi correlati",
+      "[Serbatoio](buildcraftfactory:block/tank)"
     ],
     "irontanks/block/creative_tank": [
-      "Una fonte inesauribile di fluidi per la modalità Creativa.",
-      "Un serbatoio-sorgente per la modalità Creativa. Dopo aver inserito un tipo di fluido, può erogarlo senza ridurre la quantità immagazzinata.",
-      "Una volta scelto un fluido, puoi estrarlo senza esaurire la scorta.",
+      "Più spazio per i fluidi che mantengono in funzione l'industria.",
+      "Una fonte utilizzabile solo in modalità creativa con un buffer da 1 secchi (1,000 mB). Fornisce ripetutamente il fluido configurato senza consumare la quantità immagazzinata.",
+      "Questo serbatoio speciale non ha un percorso di potenziamento in loco e non può unirsi a una colonna di serbatoi.",
       "Funzionamento",
-      "Il serbatoio creativo non si collega verticalmente ad altri serbatoi, per evitare di distribuire fluido infinito attraverso una colonna."
-    ],
-    "irontanks/item/glass_copper_upgrade": [
-      "Aumenta la capacità, non il lavoro manuale.",
-      "Trasforma direttamente un serbatoio di vetro in un serbatoio di rame.",
-      "Usa l’oggetto di potenziamento sul serbatoio corrispondente.",
-      "Conservazione del fluido",
-      "Usa il potenziamento sul serbatoio adatto: la capacità aumenta e il fluido già presente viene conservato."
-    ],
-    "irontanks/item/glass_iron_upgrade": [
-      "Aumenta la capacità, non il lavoro manuale.",
-      "Trasforma direttamente un serbatoio di vetro in un serbatoio di ferro.",
-      "Usa l’oggetto di potenziamento sul serbatoio corrispondente.",
-      "Conservazione del fluido",
-      "Usa il potenziamento sul serbatoio adatto: la capacità aumenta e il fluido già presente viene conservato."
-    ],
-    "irontanks/item/copper_iron_upgrade": [
-      "Aumenta la capacità, non il lavoro manuale.",
-      "Trasforma direttamente un serbatoio di rame in un serbatoio di ferro.",
-      "Usa l’oggetto di potenziamento sul serbatoio corrispondente.",
-      "Conservazione del fluido",
-      "Usa il potenziamento sul serbatoio adatto: la capacità aumenta e il fluido già presente viene conservato."
-    ],
-    "irontanks/item/copper_silver_upgrade": [
-      "Aumenta la capacità, non il lavoro manuale.",
-      "Trasforma direttamente un serbatoio di rame in un serbatoio di argento.",
-      "Usa l’oggetto di potenziamento sul serbatoio corrispondente.",
-      "Conservazione del fluido",
-      "Usa il potenziamento sul serbatoio adatto: la capacità aumenta e il fluido già presente viene conservato."
-    ],
-    "irontanks/item/iron_gold_upgrade": [
-      "Aumenta la capacità, non il lavoro manuale.",
-      "Trasforma direttamente un serbatoio di ferro in un serbatoio di oro.",
-      "Usa l’oggetto di potenziamento sul serbatoio corrispondente.",
-      "Conservazione del fluido",
-      "Usa il potenziamento sul serbatoio adatto: la capacità aumenta e il fluido già presente viene conservato."
-    ],
-    "irontanks/item/silver_gold_upgrade": [
-      "Aumenta la capacità, non il lavoro manuale.",
-      "Trasforma direttamente un serbatoio di argento in un serbatoio di oro.",
-      "Usa l’oggetto di potenziamento sul serbatoio corrispondente.",
-      "Conservazione del fluido",
-      "Usa il potenziamento sul serbatoio adatto: la capacità aumenta e il fluido già presente viene conservato."
-    ],
-    "irontanks/item/gold_diamond_upgrade": [
-      "Aumenta la capacità, non il lavoro manuale.",
-      "Trasforma direttamente un serbatoio di oro in un serbatoio di diamante.",
-      "Usa l’oggetto di potenziamento sul serbatoio corrispondente.",
-      "Conservazione del fluido",
-      "Usa il potenziamento sul serbatoio adatto: la capacità aumenta e il fluido già presente viene conservato."
-    ],
-    "irontanks/item/diamond_obsidian_upgrade": [
-      "Cambia il materiale del serbatoio senza perdere il fluido.",
-      "Trasforma direttamente un serbatoio di diamante in un serbatoio di ossidiana.",
-      "Usa l’oggetto di potenziamento sul serbatoio corrispondente.",
-      "Conservazione del fluido",
-      "Usa il potenziamento sul serbatoio adatto: il materiale cambia e il fluido già presente viene conservato."
-    ],
-    "irontanks/item/diamond_emerald_upgrade": [
-      "Aumenta la capacità, non il lavoro manuale.",
-      "Trasforma direttamente un serbatoio di diamante in un serbatoio di smeraldo.",
-      "Usa l’oggetto di potenziamento sul serbatoio corrispondente.",
-      "Conservazione del fluido",
-      "Usa il potenziamento sul serbatoio adatto: la capacità aumenta e il fluido già presente viene conservato."
-    ],
-    "irontanks/item/diamond_aluminium_upgrade": [
-      "Aumenta la capacità, non il lavoro manuale.",
-      "Trasforma direttamente un serbatoio di diamante in un serbatoio di alluminio.",
-      "Usa l’oggetto di potenziamento sul serbatoio corrispondente.",
-      "Conservazione del fluido",
-      "Usa il potenziamento sul serbatoio adatto: la capacità aumenta e il fluido già presente viene conservato."
-    ],
-    "irontanks/item/emerald_stainlesssteel_upgrade": [
-      "Aumenta la capacità, non il lavoro manuale.",
-      "Trasforma direttamente un serbatoio di smeraldo in un serbatoio di acciaio inossidabile.",
-      "Usa l’oggetto di potenziamento sul serbatoio corrispondente.",
-      "Conservazione del fluido",
-      "Usa il potenziamento sul serbatoio adatto: la capacità aumenta e il fluido già presente viene conservato."
-    ],
-    "irontanks/item/aluminium_stainlesssteel_upgrade": [
-      "Aumenta la capacità, non il lavoro manuale.",
-      "Trasforma direttamente un serbatoio di alluminio in un serbatoio di acciaio inossidabile.",
-      "Usa l’oggetto di potenziamento sul serbatoio corrispondente.",
-      "Conservazione del fluido",
-      "Usa il potenziamento sul serbatoio adatto: la capacità aumenta e il fluido già presente viene conservato."
-    ],
-    "irontanks/item/stainlesssteel_titanium_upgrade": [
-      "Aumenta la capacità, non il lavoro manuale.",
-      "Trasforma direttamente un serbatoio di acciaio inossidabile in un serbatoio di titanio.",
-      "Usa l’oggetto di potenziamento sul serbatoio corrispondente.",
-      "Conservazione del fluido",
-      "Usa il potenziamento sul serbatoio adatto: la capacità aumenta e il fluido già presente viene conservato."
-    ],
-    "irontanks/item/titanium_tungstensteel_upgrade": [
-      "Aumenta la capacità, non il lavoro manuale.",
-      "Trasforma direttamente un serbatoio di titanio in un serbatoio di acciaio al tungsteno.",
-      "Usa l’oggetto di potenziamento sul serbatoio corrispondente.",
-      "Conservazione del fluido",
-      "Usa il potenziamento sul serbatoio adatto: la capacità aumenta e il fluido già presente viene conservato."
+      "Riempietelo con il fluido che desiderate fornire, quindi utilizzate un tubo di estrazione fluido adatto o una macchina che lo svuoti. Gli svuotamenti ripetuti restituiscono il fluido senza ridurne la quantità immagazzinata. Il Serbatoio Creativo non si unisce a nessuna colonna di serbatoi verticali. La quantità erogata per trasferimento è comunque limitata dalla richiesta di svuotamento e dal buffer immagazzinato; non forza il fluido nelle macchine adiacenti. Non esiste una ricetta di creazione in modalità sopravvivenza né un potenziamento in loco per questo serbatoio.",
+      "Ottenimento e creazione",
+      "Ottieni il blocco dall'inventario creativo o tramite i comandi.",
+      "Aggiornamenti sul posto",
+      "Non esistono oggetti di potenziamento in loco per questo serbatoio.",
+      "Serbatoi correlati",
+      "[Serbatoio](buildcraftfactory:block/tank)"
     ]
   }
 }

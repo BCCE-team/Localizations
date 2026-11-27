@@ -3,193 +3,173 @@
   "language": "tr_tr",
   "pages": {
     "irontanks/block/copper_tank": [
-      "Cam tanktan sonraki ilk ciddi kapasite artışı.",
-      "BuildCraft ile uyumlu bir sıvı tankıdır. Tek blokta 27 kova (27.000 mB) depolar.",
-      "Cam tankı Bakır Tanka yükseltebilir; ardından Demir veya Gümüş Tanka geçebilirsin.",
-      "Kullanım",
-      "Uyumlu tankları üst üste koyarak dikey olarak bağlayabilirsin. Sıvıları kovayla veya BuildCraft sıvı borularıyla doldurup boşaltabilirsin."
+      "Endüstriyi hareket halinde tutan sıvılar için daha fazla alan.",
+      "Standart 16 kova BuildCraft tanktan blok başına 11 daha fazla kova içeren erken bir metal depolama kademesi.\n\nKapasite: Blok başına 27 kova (27,000 mB).",
+      "Yerleştirilmiş bir tankı boşaltmadan değiştirmek için uygun bir yerinde yükseltme kullanın.",
+      "Çalıştırma",
+      "Sıradan Iron Tanks tankları doğrudan üst üste veya alt alta yerleştirin veya normal BuildCraft tanklarla birleştirerek bir sütun oluşturun. Toplam kapasite, uyumlu tankların toplamıdır. Aynı seviyedeki bitişik tanklar ayrı kalır. Sıvılar dibe, gazlar üste doğru çöker. Farklı sıvılar karışmaz. Normal BuildCraft kova etkileşimlerini, sıvı borularını ve karşılaştırıcı çıkışını kullanın. Tankın kendisi bir boru aracılığıyla sıvıyı dışarı pompalamaz; uygun bir tahliye borusu veya sıvıyı boşaltan başka bir makine kullanın.",
+      "Elde Etme ve Üretme",
+      "Giriş tankı olarak bir BuildCraft Cam Tank kullanarak yeni bir Bakır Tank üretin.\n\n<recipes_usages stack=\"irontanks:copper_tank\"/>",
+      "Yerinde Yükseltmeler",
+      "Yerleştirilmiş bir tank için, uygun yükseltme öğesini elinizde tutun ve kaynak tank üzerinde kullanın. Blok yerinde değiştirilir, paylaşılan blok durumu özellikleri ve depolanan sıvı kopyalanır ve yeni tank sütununu dengeler. Hayatta kalma modunda başarılı olursa bir yükseltme öğesi tüketilir; yaratıcı moddaki oyuncular onu saklar. Uyumsuz bir kaynak tank dönüştürülmez. Bu, üretim ızgarasında bir tank öğesiyle yeni bir tank üretmekten farklıdır: Yerleştirilmiş bir blokta zaten bulunan sıvıyı korumak önemli olduğunda yerinde yükseltme kullanın.\n\n<chapter name=\"Bu tanka yükseltme\"/>\n\nCam Tanktan Bakır Tanka Yükseltme: BuildCraft Cam Tank (16 kova) -> Bakır Tank (27 kova).\n\n<recipes_usages stack=\"irontanks:glass_copper_upgrade\"/>\n\n<chapter name=\"Bu tanktan yükseltme\"/>\n\nBakır Tanktan Demir Tanka Yükseltme: Bakır Tank (27 kova) -> Demir Tank (32 kova).\n\n<recipes_usages stack=\"irontanks:copper_iron_upgrade\"/>\n\nBakır Tanktan Gümüş Tanka Yükseltme: Bakır Tank (27 kova) -> Gümüş Tank (43 kova).\n\n<recipes_usages stack=\"irontanks:copper_silver_upgrade\"/>",
+      "İlgili tanklar",
+      "[Depo](buildcraftfactory:block/tank)\n\n[Demir Tank](irontanks:block/iron_tank)\n\n[Gümüş Tank](irontanks:block/silver_tank)"
     ],
     "irontanks/block/iron_tank": [
-      "Biraz daha yer, biraz daha az telaş.",
-      "BuildCraft ile uyumlu bir sıvı tankıdır. Tek blokta 32 kova (32.000 mB) depolar.",
-      "Cam veya Bakır Tanktan yükseltilebilir. Bir sonraki adım Altın Tanktır.",
-      "Kullanım",
-      "Uyumlu tankları üst üste koyarak dikey olarak bağlayabilirsin. Sıvıları kovayla veya BuildCraft sıvı borularıyla doldurup boşaltabilirsin."
+      "Endüstriyi hareket halinde tutan sıvılar için daha fazla alan.",
+      "Temel bir demir depolama katmanı. Cam veya bakırdan gelen iki rotası, malzeme ve ilerleme seçeneği sunar.\n\nKapasite: Blok başına 32 kova (32,000 mB).",
+      "Yerleştirilmiş bir tankı boşaltmadan değiştirmek için uygun bir yerinde yükseltme kullanın.",
+      "Çalıştırma",
+      "Sıradan Iron Tanks tankları doğrudan üst üste veya alt alta yerleştirin veya bunları normal BuildCraft tanklarla birleştirerek bir sütun oluşturun. Toplam kapasite, uyumlu tankların toplamıdır. Aynı seviyedeki bitişik tanklar ayrı kalır. Sıvılar dibe, gazlar üste doğru çöker. Farklı sıvılar karışmaz. Normal BuildCraft kova etkileşimlerini, sıvı borularını ve karşılaştırıcı çıkışını kullanın. Tankın kendisi bir boru aracılığıyla sıvıyı dışarı pompalamaz; uygun bir tahliye borusu veya sıvıyı boşaltan başka bir makine kullanın. Bir Demir Tank, bir Bakır Tankın altına yerleştirildiğinde, her ikisi de uyumlu sıvı içerdiğinde bir 59 kova sütunu oluşturur.",
+      "Elde Etme ve Üretme",
+      "Giriş tankı olarak bir Bakır Tank kullanarak yeni bir Demir Tank üretin.\n\nGiriş tankı olarak BuildCraft Cam Tank kullanarak yeni bir Demir Tank üretin.\n\nAyrı bir üretim tarifi, Gümüş Tank yapmak için Demir Tank kullanır, ancak Demir'den Gümüş'e yerinde yükseltme öğesi yoktur.\n\n<recipes_usages stack=\"irontanks:iron_tank\"/>",
+      "Yerinde Yükseltmeler",
+      "Yerleştirilmiş bir tank için, uygun yükseltme öğesini elinizde tutun ve kaynak tank üzerinde kullanın. Blok yerinde değiştirilir, paylaşılan blok durumu özellikleri ve depolanan sıvı kopyalanır ve yeni tank sütununu dengeler. Hayatta kalma modunda başarılı olursa bir yükseltme öğesi tüketilir; yaratıcı moddaki oyuncular onu saklar. Uyumsuz bir kaynak tank dönüştürülmez. Bu, üretim ızgarasında bir tank öğesiyle yeni bir tank üretmekten farklıdır: Yerleştirilmiş bir blokta zaten bulunan sıvıyı korumak önemli olduğunda yerinde yükseltme kullanın.\n\n<chapter name=\"Bu tanka yükseltme\"/>\n\nCam Tanktan Demir Tanka Yükseltme: BuildCraft Cam Tank (16 kova) -> Demir Tank (32 kova).\n\n<recipes_usages stack=\"irontanks:glass_iron_upgrade\"/>\n\nBakır Tanktan Demir Tanka Yükseltme: Bakır Tank (27 kova) -> Demir Tank (32 kova).\n\n<recipes_usages stack=\"irontanks:copper_iron_upgrade\"/>\n\n<chapter name=\"Bu tanktan yükseltme\"/>\n\nDemir Tanktan Altın Tanka Yükseltme: Demir Tank (32 kova) -> Altın Tank (48 kova).\n\n<recipes_usages stack=\"irontanks:iron_gold_upgrade\"/>",
+      "İlgili tanklar",
+      "[Depo](buildcraftfactory:block/tank)\n\n[Bakır Tank](irontanks:block/copper_tank)\n\n[Altın Tank](irontanks:block/gold_tank)\n\n[Gümüş Tank](irontanks:block/silver_tank)"
     ],
     "irontanks/block/silver_tank": [
-      "Bakırdan sonra alternatif bir yükseltme yolu.",
-      "BuildCraft ile uyumlu bir sıvı tankıdır. Tek blokta 43 kova (43.000 mB) depolar.",
-      "Bakır Tanktan yükseltilir; daha sonra Altın Tanka dönüştürülebilir.",
-      "Kullanım",
-      "Uyumlu tankları üst üste koyarak dikey olarak bağlayabilirsin. Sıvıları kovayla veya BuildCraft sıvı borularıyla doldurup boşaltabilirsin."
+      "Endüstriyi hareket halinde tutan sıvılar için daha fazla alan.",
+      "Altından önce demire göre daha yüksek kapasiteli bir alternatif. Gümüş tarifleri, başka bir mod tarafından sağlanan uyumlu bir gümüş külçesi gerektirir.\n\nKapasite: Blok başına 43 kova (43,000 mB).",
+      "Yerleştirilmiş bir tankı boşaltmadan değiştirmek için uygun bir yerinde yükseltme kullanın.",
+      "Çalıştırma",
+      "Sıradan Iron Tanks tankları doğrudan üst üste veya alt alta yerleştirin veya normal BuildCraft tanklarla birleştirerek bir sütun oluşturun. Toplam kapasite, uyumlu tankların toplamıdır. Aynı seviyedeki bitişik tanklar ayrı kalır. Sıvılar dibe, gazlar üste doğru çöker. Farklı sıvılar karışmaz. Normal BuildCraft kova etkileşimlerini, sıvı borularını ve karşılaştırıcı çıkışını kullanın. Tankın kendisi bir boru aracılığıyla sıvıyı dışarı pompalamaz; uygun bir tahliye borusu veya sıvıyı boşaltan başka bir makine kullanın.",
+      "Elde Etme ve Üretme",
+      "Bakır Tankı giriş tankı olarak kullanarak yeni bir Gümüş Tank üretin.\n\nDemir Tankı giriş tankı olarak kullanarak yeni bir Gümüş Tank üretin.\n\nDemirden Gümüşe dönüşüm yalnızca bir üretim tarifi olarak mevcuttur. Demirden Gümüşe yerinde yükseltme öğesi yoktur; Bakırdan Gümüşe Tank Yükseltmesi desteklenen yerinde yükseltme yoludur.\n\nTarifin kullanılabilmesi için ilgili metal etiketinin mod paketinizde mevcut bir bileşen içermesi gerekir.\n\n<recipes_usages stack=\"irontanks:silver_tank\"/>",
+      "Yerinde Yükseltmeler",
+      "Yerleştirilmiş bir tank için, uygun yükseltme öğesini elinizde tutun ve kaynak tank üzerinde kullanın. Blok yerinde değiştirilir, paylaşılan blok durumu özellikleri ve depolanan sıvı kopyalanır ve yeni tank sütununu dengeler. Hayatta kalma modunda başarılı olursa bir yükseltme öğesi tüketilir; yaratıcı moddaki oyuncular onu saklar. Uyumsuz bir kaynak tank dönüştürülmez. Bu, üretim ızgarasında bir tank öğesiyle yeni bir tank üretmekten farklıdır: Yerleştirilmiş bir blokta zaten bulunan sıvıyı korumak önemli olduğunda yerinde yükseltme kullanın.\n\n<chapter name=\"Bu tanka yükseltme\"/>\n\nBakır Tanktan Gümüş Tanka Yükseltme: Bakır Tank (27 kova) -> Gümüş Tank (43 kova).\n\n<recipes_usages stack=\"irontanks:copper_silver_upgrade\"/>\n\n<chapter name=\"Bu tanktan yükseltme\"/>\n\nGümüşten Altına Tank Yükseltmesi: Gümüş Tank (43 kova) -> Altın Tank (48 kova).\n\n<recipes_usages stack=\"irontanks:silver_gold_upgrade\"/>",
+      "İlgili tanklar",
+      "[Bakır Tank](irontanks:block/copper_tank)\n\n[Altın Tank](irontanks:block/gold_tank)\n\n[Demir Tank](irontanks:block/iron_tank)\n\n[Depo](buildcraftfactory:block/tank)"
     ],
     "irontanks/block/gold_tank": [
-      "Büyüyen sıvı ağları için daha geniş depolama.",
-      "BuildCraft ile uyumlu bir sıvı tankıdır. Tek blokta 48 kova (48.000 mB) depolar.",
-      "Demir ya da Gümüş Tanktan yükseltilir. Sonraki seviye Elmas Tanktır.",
-      "Kullanım",
-      "Uyumlu tankları üst üste koyarak dikey olarak bağlayabilirsin. Sıvıları kovayla veya BuildCraft sıvı borularıyla doldurup boşaltabilirsin."
+      "Endüstriyi hareket halinde tutan sıvılar için daha fazla alan.",
+      "Demir veya gümüşten sonraki bir sonraki depolama kademesi ve elmasa giden yaygın yol.\n\nKapasite: Blok başına 48 kova (48,000 mB).",
+      "Yerleştirilmiş bir tankı boşaltmadan değiştirmek için uygun bir yerinde yükseltme kullanın.",
+      "Çalıştırma",
+      "Sıradan Iron Tanks tankları doğrudan üst üste veya alt alta yerleştirin veya normal BuildCraft tanklarla birleştirerek bir sütun oluşturun. Toplam kapasite, uyumlu tankların toplamıdır. Aynı seviyedeki bitişik tanklar ayrı kalır. Sıvılar dibe, gazlar üste doğru çöker. Farklı sıvılar karışmaz. Normal BuildCraft kova etkileşimlerini, sıvı borularını ve karşılaştırıcı çıkışını kullanın. Tankın kendisi bir boru aracılığıyla sıvıyı dışarı pompalamaz; uygun bir tahliye borusu veya sıvıyı boşaltan başka bir makine kullanın.",
+      "Elde Etme ve Üretme",
+      "Giriş tankı olarak bir Demir Tank kullanarak yeni bir Altın Tank üretin.\n\nGiriş tankı olarak bir Gümüş Tank kullanarak yeni bir Altın Tank üretin.\n\n<recipes_usages stack=\"irontanks:gold_tank\"/>",
+      "Yerinde Yükseltmeler",
+      "Yerleştirilmiş bir tank için, uygun yükseltme öğesini elinizde tutun ve kaynak tank üzerinde kullanın. Blok yerinde değiştirilir, paylaşılan blok durumu özellikleri ve depolanan sıvı kopyalanır ve yeni tank sütununu dengeler. Hayatta kalma modunda başarılı olursa bir yükseltme öğesi tüketilir; yaratıcı moddaki oyuncular onu saklar. Uyumsuz bir kaynak tank dönüştürülmez. Bu, üretim ızgarasında bir tank öğesiyle yeni bir tank üretmekten farklıdır: Yerleştirilmiş bir blokta zaten bulunan sıvıyı korumak önemli olduğunda yerinde yükseltme kullanın.\n\n<chapter name=\"Bu tanka yükseltme\"/>\n\nDemir Tanktan Altın Tanka Yükseltme: Demir Tank (32 kova) -> Altın Tank (48 kova).\n\n<recipes_usages stack=\"irontanks:iron_gold_upgrade\"/>\n\nGümüşten Altına Tank Yükseltmesi: Gümüş Tank (43 kova) -> Altın Tank (48 kova).\n\n<recipes_usages stack=\"irontanks:silver_gold_upgrade\"/>\n\n<chapter name=\"Bu tanktan yükseltme\"/>\n\nAltından Elmasa Tank Yükseltmesi: Altın Tank (48 kova) -> Elmas Tank (64 kova).\n\n<recipes_usages stack=\"irontanks:gold_diamond_upgrade\"/>",
+      "İlgili tanklar",
+      "[Demir Tank](irontanks:block/iron_tank)\n\n[Gümüş Tank](irontanks:block/silver_tank)\n\n[Elmas Tank](irontanks:block/diamond_tank)\n\n[Depo](buildcraftfactory:block/tank)"
     ],
     "irontanks/block/diamond_tank": [
-      "Bir sonraki büyük yükseltme için sağlam bir temel.",
-      "BuildCraft ile uyumlu bir sıvı tankıdır. Tek blokta 64 kova (64.000 mB) depolar.",
-      "Altın Tanktan yükseltilir. Obsidyen, Zümrüt veya Alüminyum Tank yolunu seçebilirsin.",
-      "Kullanım",
-      "Uyumlu tankları üst üste koyarak dikey olarak bağlayabilirsin. Sıvıları kovayla veya BuildCraft sıvı borularıyla doldurup boşaltabilirsin."
+      "Endüstriyi hareket halinde tutan sıvılar için daha fazla alan.",
+      "Üç yükseltme dalına sahip 64 kovalı depolama katmanı: patlama direnci, zümrüt veya alüminyum.\n\nKapasite: Blok başına 64 kova (64,000 mB).",
+      "Yerleştirilmiş bir tankı boşaltmadan değiştirmek için uygun bir yerinde yükseltme kullanın.",
+      "Çalıştırma",
+      "Sıradan Iron Tanks tankları doğrudan üst üste veya alt alta yerleştirin veya normal BuildCraft tanklarla birleştirerek bir sütun oluşturun. Toplam kapasite, uyumlu tankların toplamıdır. Aynı seviyedeki bitişik tanklar ayrı kalır. Sıvılar dibe, gazlar üste doğru çöker. Farklı sıvılar karışmaz. Normal BuildCraft kova etkileşimlerini, sıvı borularını ve karşılaştırıcı çıkışını kullanın. Tankın kendisi bir boru aracılığıyla sıvıyı dışarı pompalamaz; uygun bir tahliye borusu veya sıvıyı boşaltan başka bir makine kullanın.",
+      "Elde Etme ve Üretme",
+      "Giriş tankı olarak bir Altın Tank kullanarak yeni bir Elmas Tank üretin.\n\n<recipes_usages stack=\"irontanks:diamond_tank\"/>",
+      "Yerinde Yükseltmeler",
+      "Yerleştirilmiş bir tank için, uygun yükseltme öğesini elinizde tutun ve kaynak tank üzerinde kullanın. Blok yerinde değiştirilir, paylaşılan blok durumu özellikleri ve depolanan sıvı kopyalanır ve yeni tank sütununu dengeler. Hayatta kalma modunda başarılı olursa bir yükseltme öğesi tüketilir; yaratıcı moddaki oyuncular onu saklar. Uyumsuz bir kaynak tank dönüştürülmez. Bu, üretim ızgarasında bir tank öğesiyle yeni bir tank üretmekten farklıdır: Yerleştirilmiş bir blokta zaten bulunan sıvıyı korumak önemli olduğunda yerinde yükseltme kullanın.\n\n<chapter name=\"Bu tanka yükseltme\"/>\n\nAltından Elmasa Tank Yükseltmesi: Altın Tank (48 kova) -> Elmas Tank (64 kova).\n\n<recipes_usages stack=\"irontanks:gold_diamond_upgrade\"/>\n\n<chapter name=\"Bu tanktan yükseltme\"/>\n\nElmas Tanktan Obsidyene Yükseltme: Elmas Tank (64 kova) -> Obsidyen Tank (64 kova).\n\n<recipes_usages stack=\"irontanks:diamond_obsidian_upgrade\"/>\n\nElmas Tanktan Zümrüde Yükseltme: Elmas Tank (64 kova) -> Zümrüde Tank (96 kova).\n\n<recipes_usages stack=\"irontanks:diamond_emerald_upgrade\"/>\n\nElmas Tanktan Alüminyum Tanka Yükseltme: Elmas Tank (64 kova) -> Alüminyum Tank (96 kova).\n\n<recipes_usages stack=\"irontanks:diamond_aluminium_upgrade\"/>",
+      "İlgili tanklar",
+      "[Altın Tank](irontanks:block/gold_tank)\n\n[Obsidyen Tank](irontanks:block/obsidian_tank)\n\n[Zümrüt Tank](irontanks:block/emerald_tank)\n\n[Alüminyum Tank](irontanks:block/aluminium_tank)\n\n[Depo](buildcraftfactory:block/tank)"
     ],
     "irontanks/block/obsidian_tank": [
-      "Daha çok hacim değil, daha çok dayanıklılık.",
-      "BuildCraft ile uyumlu bir sıvı tankıdır. Tek blokta 64 kova (64.000 mB) depolar.",
-      "Elmas Tankla aynı miktarda sıvı tutar; farkı patlamalara karşı çok daha dayanıklı olmasıdır.",
-      "Kullanım",
-      "Dikey tank bağlantılarını ve sıvı borularını normal tanklar gibi kullanır. Asıl avantajı, patlamalara karşı yüksek direncidir."
+      "Endüstriyi hareket halinde tutan sıvılar için daha fazla alan.",
+      "Aynı kapasiteye ve çok daha yüksek patlama direncine sahip elmasa alternatif. Sıradan tanklarla aynı akışkan mekaniğini kullanır.\n\nKapasite: Blok başına 64 kova (64,000 mB).",
+      "Yerleştirilmiş bir tankı boşaltmadan değiştirmek için uygun bir yerinde yükseltme kullanın.",
+      "Çalıştırma",
+      "Sıradan Iron Tanks tankları doğrudan üst üste veya alt alta yerleştirin veya normal BuildCraft tanklarla birleştirerek bir sütun oluşturun. Toplam kapasite, uyumlu tankların toplamıdır. Aynı seviyedeki bitişik tanklar ayrı kalır. Sıvılar dibe, gazlar üste doğru çöker. Farklı sıvılar karışmaz. Normal BuildCraft kova etkileşimlerini, sıvı borularını ve karşılaştırıcı çıkışını kullanın. Tankın kendisi bir boru aracılığıyla sıvıyı dışarı pompalamaz; uygun bir tahliye borusu veya sıvıyı boşaltan başka bir makine kullanın.",
+      "Elde Etme ve Üretme",
+      "Giriş tankı olarak Elmas Tank kullanarak yeni bir Obsidyen Tank üretin.\n\nEk sıvı kapasitesi için değil, patlama direnci için obsidyen seçin. Elmas ve obsidyen her biri 64 kova tutar.\n\n<recipes_usages stack=\"irontanks:obsidian_tank\"/>",
+      "Yerinde Yükseltmeler",
+      "Yerleştirilmiş bir tank için, uygun yükseltme öğesini elinizde tutun ve kaynak tank üzerinde kullanın. Blok yerinde değiştirilir, paylaşılan blok durumu özellikleri ve depolanan sıvı kopyalanır ve yeni tank sütununu dengeler. Hayatta kalma modunda başarılı olursa bir yükseltme öğesi tüketilir; yaratıcı moddaki oyuncular onu saklar. Uyumsuz bir kaynak tank dönüştürülmez. Bu, üretim ızgarasında bir tank öğesiyle yeni bir tank üretmekten farklıdır: Yerleştirilmiş bir blokta zaten bulunan sıvıyı korumak önemli olduğunda yerinde yükseltme kullanın.\n\n<chapter name=\"Bu tanka yükseltme\"/>\n\nElmas Tanktan Obsidyene Yükseltme: Elmas Tank (64 kova) -> Obsidyen Tank (64 kova).\n\n<recipes_usages stack=\"irontanks:diamond_obsidian_upgrade\"/>\n\nBu kademe için başka bir yerinde yükseltme mevcut değildir.",
+      "İlgili tanklar",
+      "[Elmas Tank](irontanks:block/diamond_tank)\n\n[Depo](buildcraftfactory:block/tank)"
     ],
     "irontanks/block/emerald_tank": [
-      "Büyük miktarda sıvı biriktirmenin zamanı geldi.",
-      "BuildCraft ile uyumlu bir sıvı tankıdır. Tek blokta 96 kova (96.000 mB) depolar.",
-      "Elmas Tanktan yükseltilir. Buradan Paslanmaz Çelik Tanka geçebilirsin.",
-      "Kullanım",
-      "Uyumlu tankları üst üste koyarak dikey olarak bağlayabilirsin. Sıvıları kovayla veya BuildCraft sıvı borularıyla doldurup boşaltabilirsin."
+      "Endüstriyi hareket halinde tutan sıvılar için daha fazla alan.",
+      "96 kova depolama kademesi ve elmastan paslanmaz çeliğe bir yol.\n\nKapasite: Blok başına 96 kova (96,000 mB).",
+      "Yerleştirilmiş bir tankı boşaltmadan değiştirmek için uygun bir yerinde yükseltme kullanın.",
+      "Çalıştırma",
+      "Sıradan Iron Tanks tankları doğrudan üst üste veya alt alta yerleştirin veya normal BuildCraft tanklarla birleştirerek bir sütun oluşturun. Toplam kapasite, uyumlu tankların toplamıdır. Aynı seviyedeki bitişik tanklar ayrı kalır. Sıvılar dibe, gazlar üste doğru çöker. Farklı sıvılar karışmaz. Normal BuildCraft kova etkileşimlerini, sıvı borularını ve karşılaştırıcı çıkışını kullanın. Tankın kendisi bir boru aracılığıyla sıvıyı dışarı pompalamaz; uygun bir tahliye borusu veya sıvıyı boşaltan başka bir makine kullanın.",
+      "Elde Etme ve Üretme",
+      "Giriş tankı olarak Elmas Tank kullanarak yeni bir Zümrüt Tank üretin.\n\n<recipes_usages stack=\"irontanks:emerald_tank\"/>",
+      "Yerinde Yükseltmeler",
+      "Yerleştirilmiş bir tank için, uygun yükseltme öğesini elinizde tutun ve kaynak tank üzerinde kullanın. Blok yerinde değiştirilir, paylaşılan blok durumu özellikleri ve depolanan sıvı kopyalanır ve yeni tank sütununu dengeler. Hayatta kalma modunda başarılı olursa bir yükseltme öğesi tüketilir; yaratıcı moddaki oyuncular onu saklar. Uyumsuz bir kaynak tank dönüştürülmez. Bu, üretim ızgarasında bir tank öğesiyle yeni bir tank üretmekten farklıdır: Yerleştirilmiş bir blokta zaten bulunan sıvıyı korumak önemli olduğunda yerinde yükseltme kullanın.\n\n<chapter name=\"Bu tanka yükseltme\"/>\n\nElmas Tanktan Zümrüde Yükseltme: Elmas Tank (64 kova) -> Zümrüde Tank (96 kova).\n\n<recipes_usages stack=\"irontanks:diamond_emerald_upgrade\"/>\n\n<chapter name=\"Bu tanktan yükseltme\"/>\n\nZümrütten Paslanmaz Çeliğe Tank Yükseltmesi: Zümrüt Tank (96 kova) -> Paslanmaz Çelik Tank (128 kova).\n\n<recipes_usages stack=\"irontanks:emerald_stainlesssteel_upgrade\"/>",
+      "İlgili tanklar",
+      "[Elmas Tank](irontanks:block/diamond_tank)\n\n[Paslanmaz Çelik Tank](irontanks:block/stainlesssteel_tank)\n\n[Depo](buildcraftfactory:block/tank)"
     ],
     "irontanks/block/aluminium_tank": [
-      "Elmas tanktan sonra farklı bir yükseltme yolu.",
-      "BuildCraft ile uyumlu bir sıvı tankıdır. Tek blokta 96 kova (96.000 mB) depolar.",
-      "Elmas Tanktan yükseltilir. Sonraki seviye Paslanmaz Çelik Tanktır.",
-      "Kullanım",
-      "Uyumlu tankları üst üste koyarak dikey olarak bağlayabilirsin. Sıvıları kovayla veya BuildCraft sıvı borularıyla doldurup boşaltabilirsin."
+      "Endüstriyi hareket halinde tutan sıvılar için daha fazla alan.",
+      "Aynı kapasiteye sahip zümrüde alternatif. Tarifleri uyumlu bir alüminyum külçe gerektirir.\n\nKapasite: Blok başına 96 kova (96,000 mB).",
+      "Yerleştirilmiş bir tankı boşaltmadan değiştirmek için uygun bir yerinde yükseltme kullanın.",
+      "Çalıştırma",
+      "Sıradan Iron Tanks tankları doğrudan üst üste veya alt alta yerleştirin veya normal BuildCraft tanklarla birleştirerek bir sütun oluşturun. Toplam kapasite, uyumlu tankların toplamıdır. Aynı seviyedeki bitişik tanklar ayrı kalır. Sıvılar dibe, gazlar üste doğru çöker. Farklı sıvılar karışmaz. Normal BuildCraft kova etkileşimlerini, sıvı borularını ve karşılaştırıcı çıkışını kullanın. Tankın kendisi bir boru aracılığıyla sıvıyı dışarı pompalamaz; uygun bir tahliye borusu veya sıvıyı boşaltan başka bir makine kullanın.",
+      "Elde Etme ve Üretme",
+      "Giriş tankı olarak Elmas Tank kullanarak yeni bir Alüminyum Tank üretin.\n\nTarifin kullanılabilmesi için ilgili metal etiketinin mod paketinizde mevcut bir bileşen içermesi gerekir.\n\n<recipes_usages stack=\"irontanks:aluminium_tank\"/>",
+      "Yerinde Yükseltmeler",
+      "Yerleştirilmiş bir tank için, uygun yükseltme öğesini elinizde tutun ve kaynak tank üzerinde kullanın. Blok yerinde değiştirilir, paylaşılan blok durumu özellikleri ve depolanan sıvı kopyalanır ve yeni tank sütununu dengeler. Hayatta kalma modunda başarılı olursa bir yükseltme öğesi tüketilir; yaratıcı moddaki oyuncular onu saklar. Uyumsuz bir kaynak tank dönüştürülmez. Bu, üretim ızgarasında bir tank öğesiyle yeni bir tank üretmekten farklıdır: Yerleştirilmiş bir blokta zaten bulunan sıvıyı korumak önemli olduğunda yerinde yükseltme kullanın.\n\n<chapter name=\"Bu tanka yükseltme\"/>\n\nElmas Tanktan Alüminyum Tanka Yükseltme: Elmas Tank (64 kova) -> Alüminyum Tank (96 kova).\n\n<recipes_usages stack=\"irontanks:diamond_aluminium_upgrade\"/>\n\n<chapter name=\"Bu tanktan yükseltme\"/>\n\nAlüminyumdan Paslanmaz Çelik Tanka Yükseltme: Alüminyum Tank (96 kova) -> Paslanmaz Çelik Tank (128 kova).\n\n<recipes_usages stack=\"irontanks:aluminium_stainlesssteel_upgrade\"/>",
+      "İlgili tanklar",
+      "[Elmas Tank](irontanks:block/diamond_tank)\n\n[Paslanmaz Çelik Tank](irontanks:block/stainlesssteel_tank)\n\n[Depo](buildcraftfactory:block/tank)"
     ],
     "irontanks/block/stainlesssteel_tank": [
-      "Orta ölçekli depolar artık yetmiyorsa...",
-      "BuildCraft ile uyumlu bir sıvı tankıdır. Tek blokta 128 kova (128.000 mB) depolar.",
-      "Zümrüt veya Alüminyum Tanktan yükseltilir; Titanyum Tanka devam edebilirsin.",
-      "Kullanım",
-      "Uyumlu tankları üst üste koyarak dikey olarak bağlayabilirsin. Sıvıları kovayla veya BuildCraft sıvı borularıyla doldurup boşaltabilirsin."
+      "Endüstriyi hareket halinde tutan sıvılar için daha fazla alan.",
+      "Zümrüt veya alüminyumdan elde edilebilen ve titanyuma götüren 128 kovalık bir kademe. Tarifleri uyumlu bir paslanmaz çelik külçe gerektirir.\n\nKapasite: Blok başına 128 kova (128,000 mB).",
+      "Yerleştirilmiş bir tankı boşaltmadan değiştirmek için uygun bir yerinde yükseltme kullanın.",
+      "Çalıştırma",
+      "Sıradan Iron Tanks tankları doğrudan üst üste veya alt alta yerleştirin veya normal BuildCraft tanklarla birleştirerek bir sütun oluşturun. Toplam kapasite, uyumlu tankların toplamıdır. Aynı seviyedeki bitişik tanklar ayrı kalır. Sıvılar dibe, gazlar üste doğru çöker. Farklı sıvılar karışmaz. Normal BuildCraft kova etkileşimlerini, sıvı borularını ve karşılaştırıcı çıkışını kullanın. Tankın kendisi bir boru aracılığıyla sıvıyı dışarı pompalamaz; uygun bir tahliye borusu veya sıvıyı boşaltan başka bir makine kullanın.",
+      "Elde Etme ve Üretme",
+      "Giriş tankı olarak Alüminyum Tank kullanarak yeni bir Paslanmaz Çelik Tank üretin.\n\nGiriş tankı olarak Zümrüt Tank kullanarak yeni bir Paslanmaz Çelik Tank üretin.\n\nTarifin kullanılabilmesi için ilgili metal etiketinin mod paketinizde mevcut bir bileşen içermesi gerekir.\n\n<recipes_usages stack=\"irontanks:stainlesssteel_tank\"/>",
+      "Yerinde Yükseltmeler",
+      "Yerleştirilmiş bir tank için, uygun yükseltme öğesini elinizde tutun ve kaynak tank üzerinde kullanın. Blok yerinde değiştirilir, paylaşılan blok durumu özellikleri ve depolanan sıvı kopyalanır ve yeni tank sütununu dengeler. Hayatta kalma modunda başarılı olursa bir yükseltme öğesi tüketilir; yaratıcı moddaki oyuncular onu saklar. Uyumsuz bir kaynak tank dönüştürülmez. Bu, üretim ızgarasında bir tank öğesiyle yeni bir tank üretmekten farklıdır: Yerleştirilmiş bir blokta zaten bulunan sıvıyı korumak önemli olduğunda yerinde yükseltme kullanın.\n\n<chapter name=\"Bu tanka yükseltme\"/>\n\nZümrütten Paslanmaz Çeliğe Tank Yükseltmesi: Zümrüt Tank (96 kova) -> Paslanmaz Çelik Tank (128 kova).\n\n<recipes_usages stack=\"irontanks:emerald_stainlesssteel_upgrade\"/>\n\nAlüminyumdan Paslanmaz Çelik Tanka Yükseltme: Alüminyum Tank (96 kova) -> Paslanmaz Çelik Tank (128 kova).\n\n<recipes_usages stack=\"irontanks:aluminium_stainlesssteel_upgrade\"/>\n\n<chapter name=\"Bu tanktan yükseltme\"/>\n\nPaslanmaz Çelikten Titanyum Tanka Yükseltme: Paslanmaz Çelik Tank (128 kova) -> Titanyum Tank (256 kova).\n\n<recipes_usages stack=\"irontanks:stainlesssteel_titanium_upgrade\"/>",
+      "İlgili tanklar",
+      "[Zümrüt Tank](irontanks:block/emerald_tank)\n\n[Alüminyum Tank](irontanks:block/aluminium_tank)\n\n[Titanyum Tank](irontanks:block/titanium_tank)\n\n[Depo](buildcraftfactory:block/tank)"
     ],
     "irontanks/block/titanium_tank": [
-      "Geniş üretim hatları için yüksek kapasite.",
-      "BuildCraft ile uyumlu bir sıvı tankıdır. Tek blokta 256 kova (256.000 mB) depolar.",
-      "Paslanmaz Çelik Tanktan yükseltilir. Daha fazla alan için Tungsten Çeliği Tankına geç.",
-      "Kullanım",
-      "Uyumlu tankları üst üste koyarak dikey olarak bağlayabilirsin. Sıvıları kovayla veya BuildCraft sıvı borularıyla doldurup boşaltabilirsin."
+      "Endüstriyi hareket halinde tutan sıvılar için daha fazla alan.",
+      "Tungsten çeliğine götüren 256 kovalık bir depolama katmanı. Tarifleri uyumlu bir titanyum külçesi gerektirir.\n\nKapasite: Blok başına 256 kova (256,000 mB).",
+      "Yerleştirilmiş bir tankı boşaltmadan değiştirmek için uygun bir yerinde yükseltme kullanın.",
+      "Çalıştırma",
+      "Sıradan Iron Tanks tankları doğrudan üst üste veya alt alta yerleştirin veya normal BuildCraft tanklarla birleştirerek bir sütun oluşturun. Toplam kapasite, uyumlu tankların toplamıdır. Aynı seviyedeki bitişik tanklar ayrı kalır. Sıvılar dibe, gazlar üste doğru çöker. Farklı sıvılar karışmaz. Normal BuildCraft kova etkileşimlerini, sıvı borularını ve karşılaştırıcı çıkışını kullanın. Tankın kendisi bir boru aracılığıyla sıvıyı dışarı pompalamaz; uygun bir tahliye borusu veya sıvıyı boşaltan başka bir makine kullanın.",
+      "Elde Etme ve Üretme",
+      "Giriş tankı olarak Paslanmaz Çelik Tank kullanarak yeni bir Titanyum Tank üretin.\n\nTarifin kullanılabilmesi için ilgili metal etiketinin mod paketinizde mevcut bir bileşen içermesi gerekir.\n\n<recipes_usages stack=\"irontanks:titanium_tank\"/>",
+      "Yerinde Yükseltmeler",
+      "Yerleştirilmiş bir tank için, uygun yükseltme öğesini elinizde tutun ve kaynak tank üzerinde kullanın. Blok yerinde değiştirilir, paylaşılan blok durumu özellikleri ve depolanan sıvı kopyalanır ve yeni tank sütununu dengeler. Hayatta kalma modunda başarılı olursa bir yükseltme öğesi tüketilir; yaratıcı moddaki oyuncular onu saklar. Uyumsuz bir kaynak tank dönüştürülmez. Bu, üretim ızgarasında bir tank öğesiyle yeni bir tank üretmekten farklıdır: Yerleştirilmiş bir blokta zaten bulunan sıvıyı korumak önemli olduğunda yerinde yükseltme kullanın.\n\n<chapter name=\"Bu tanka yükseltme\"/>\n\nPaslanmaz Çelikten Titanyum Tanka Yükseltme: Paslanmaz Çelik Tank (128 kova) -> Titanyum Tank (256 kova).\n\n<recipes_usages stack=\"irontanks:stainlesssteel_titanium_upgrade\"/>\n\n<chapter name=\"Bu tanktan yükseltme\"/>\n\nTitanyumdan Tungsten Çeliğine Tanka Yükseltme: Titanyum Tank (256 kova) -> Tungsten Çelik Tank (512 kova).\n\n<recipes_usages stack=\"irontanks:titanium_tungstensteel_upgrade\"/>",
+      "İlgili tanklar",
+      "[Paslanmaz Çelik Tank](irontanks:block/stainlesssteel_tank)\n\n[Tungsten Çeliği Tankı](irontanks:block/tungstensteel_tank)\n\n[Depo](buildcraftfactory:block/tank)"
     ],
     "irontanks/block/tungstensteel_tank": [
-      "Normal tanklar arasında en yüksek kapasite.",
-      "BuildCraft ile uyumlu bir sıvı tankıdır. Tek blokta 512 kova (512.000 mB) depolar.",
-      "Titanyum Tanktan yükseltilir. Tek blokta 512 kovalık depolama sağlar.",
-      "Kullanım",
-      "Uyumlu tankları üst üste koyarak dikey olarak bağlayabilirsin. Sıvıları kovayla veya BuildCraft sıvı borularıyla doldurup boşaltabilirsin."
+      "Endüstriyi hareket halinde tutan sıvılar için daha fazla alan.",
+      "En büyük sıradan tank kademesi. Tarifleri uyumlu bir tungsten çelik külçesi gerektirir.\n\nKapasite: Blok başına 512 kova (512,000 mB).",
+      "Yerleştirilmiş bir tankı boşaltmadan değiştirmek için uygun bir yerinde yükseltme kullanın.",
+      "Çalıştırma",
+      "Sıradan Iron Tanks tankları doğrudan üst üste veya alt alta yerleştirin veya normal BuildCraft tanklarla birleştirerek bir sütun oluşturun. Toplam kapasite, uyumlu tankların toplamıdır. Aynı seviyedeki bitişik tanklar ayrı kalır. Sıvılar dibe, gazlar üste doğru çöker. Farklı sıvılar karışmaz. Normal BuildCraft kova etkileşimlerini, sıvı borularını ve karşılaştırıcı çıkışını kullanın. Tankın kendisi bir boru aracılığıyla sıvıyı dışarı pompalamaz; uygun bir tahliye borusu veya sıvıyı boşaltan başka bir makine kullanın.",
+      "Elde Etme ve Üretme",
+      "Giriş tankı olarak bir Titanyum Tank kullanarak yeni bir Tungsten Çelik Tank üretin.\n\nTarifin kullanılabilmesi için ilgili metal etiketinin mod paketinizde mevcut bir bileşen içermesi gerekir.\n\n<recipes_usages stack=\"irontanks:tungstensteel_tank\"/>",
+      "Yerinde Yükseltmeler",
+      "Yerleştirilmiş bir tank için, uygun yükseltme öğesini elinizde tutun ve kaynak tank üzerinde kullanın. Blok yerinde değiştirilir, paylaşılan blok durumu özellikleri ve depolanan sıvı kopyalanır ve yeni tank sütununu dengeler. Hayatta kalma modunda başarılı olursa bir yükseltme öğesi tüketilir; yaratıcı moddaki oyuncular onu saklar. Uyumsuz bir kaynak tank dönüştürülmez. Bu, üretim ızgarasında bir tank öğesiyle yeni bir tank üretmekten farklıdır: Yerleştirilmiş bir blokta zaten bulunan sıvıyı korumak önemli olduğunda yerinde yükseltme kullanın.\n\n<chapter name=\"Bu tanka yükseltme\"/>\n\nTitanyumdan Tungsten Çeliğine Tanka Yükseltme: Titanyum Tank (256 kova) -> Tungsten Çelik Tank (512 kova).\n\n<recipes_usages stack=\"irontanks:titanium_tungstensteel_upgrade\"/>\n\nBu kademe için başka bir yerinde yükseltme mevcut değildir.",
+      "İlgili tanklar",
+      "[Titanyum Tank](irontanks:block/titanium_tank)\n\n[Depo](buildcraftfactory:block/tank)"
     ],
     "irontanks/block/void_tank": [
-      "Fazla sıvıdan kurtulmanın yolu; geri dönüşü yok.",
-      "İçindeki sıvıyı her oyun tikinde en fazla 80 mB hızla yok eder.",
-      "Bu tank bir atık imha aracıdır. Saklamak istediğin sıvıları buna gönderme.",
-      "Sıvı imhası",
-      "Uyumlu tanklara dikey olarak bağlanabilir ve borulardan sıvı kabul eder. İçerideki sıvı zamanla kalıcı olarak silinir."
+      "Endüstriyi hareket halinde tutan sıvılar için daha fazla alan.",
+      "Bir atık tankı, depolama yükseltmesi değil. 8 kova (8,000 mB) tamponuna sahiptir ve her tikte kendi depoladığı sıvının 80 mB'sine kadarını imha eder.",
+      "Bu özel tankın yerinde yükseltme yolu yoktur ve bir tank sütununa katılamaz.",
+      "Çalıştırma",
+      "Bir sıvı borusu bağlayın veya tankı doğrudan doldurun. Saniyede 20 tik hızında en fazla saniyede 1,600 mB yok edebilir; daha hızlı bir giriş tamponunu doldurabilir ve boruyu tıkayabilir. Boşluk Tankı, normal veya özel tankları ortak bir sıvı sütununa katamaz. Sadece kendi içeriğini siler, asla bitişik bir tankın içeriğini silmez. Değerli sıvıları ayrı bir hatta tutun.",
+      "Elde Etme ve Üretme",
+      "Normal bir BuildCraft cam tank, cam, siyah boya ve kızıltaş tozundan üretilir.\n\n<recipes_usages stack=\"irontanks:void_tank\"/>",
+      "Yerinde Yükseltmeler",
+      "Bu tank için yerinde yükseltme öğesi bulunmamaktadır.",
+      "İlgili tanklar",
+      "[Depo](buildcraftfactory:block/tank)"
     ],
     "irontanks/block/creative_tank": [
-      "Deneme düzenekleri için tükenmeyen sıvı kaynağı.",
-      "Yaratıcı moda özel tank. Önce istediğin sıvıyla doldur; ardından çekilen sıvı depodaki miktarı azaltmaz.",
-      "Normal tankların aksine diğer tanklarla dikey olarak birleşmez.",
-      "Sınırsız kaynak",
-      "Sıvı boruları veya başka sistemler bu tanktan sıvı çekebilir. Her çekişte sıvı verir, ancak içindeki miktar azalmaz."
-    ],
-    "irontanks/item/glass_copper_upgrade": [
-      "Tankı kırmadan yükselt!",
-      "BuildCraft Cam Tankını yerinde Bakır Tanka dönüştürür.",
-      "Yeni tank 27 kova kapasitelidir. Yükseltmeyi uygun tank bloğuna uygula.",
-      "Sıvıyı korur",
-      "Tank yerinde değiştirilir ve içindeki sıvı yeni tanka aktarılır. Önce boşaltmana ya da boruları sökmene gerek yok."
-    ],
-    "irontanks/item/glass_iron_upgrade": [
-      "Tankı kırmadan yükselt!",
-      "BuildCraft Cam Tankını yerinde Demir Tanka dönüştürür.",
-      "Yeni tank 32 kova kapasitelidir. Yükseltmeyi uygun tank bloğuna uygula.",
-      "Sıvıyı korur",
-      "Tank yerinde değiştirilir ve içindeki sıvı yeni tanka aktarılır. Önce boşaltmana ya da boruları sökmene gerek yok."
-    ],
-    "irontanks/item/copper_iron_upgrade": [
-      "Tankı kırmadan yükselt!",
-      "Bakır Tankı yerinde Demir Tanka dönüştürür.",
-      "Yeni tank 32 kova kapasitelidir. Yükseltmeyi uygun tank bloğuna uygula.",
-      "Sıvıyı korur",
-      "Tank yerinde değiştirilir ve içindeki sıvı yeni tanka aktarılır. Önce boşaltmana ya da boruları sökmene gerek yok."
-    ],
-    "irontanks/item/copper_silver_upgrade": [
-      "Tankı kırmadan yükselt!",
-      "Bakır Tankı yerinde Gümüş Tanka dönüştürür.",
-      "Yeni tank 43 kova kapasitelidir. Yükseltmeyi uygun tank bloğuna uygula.",
-      "Sıvıyı korur",
-      "Tank yerinde değiştirilir ve içindeki sıvı yeni tanka aktarılır. Önce boşaltmana ya da boruları sökmene gerek yok."
-    ],
-    "irontanks/item/iron_gold_upgrade": [
-      "Tankı kırmadan yükselt!",
-      "Demir Tankı yerinde Altın Tanka dönüştürür.",
-      "Yeni tank 48 kova kapasitelidir. Yükseltmeyi uygun tank bloğuna uygula.",
-      "Sıvıyı korur",
-      "Tank yerinde değiştirilir ve içindeki sıvı yeni tanka aktarılır. Önce boşaltmana ya da boruları sökmene gerek yok."
-    ],
-    "irontanks/item/silver_gold_upgrade": [
-      "Tankı kırmadan yükselt!",
-      "Gümüş Tankı yerinde Altın Tanka dönüştürür.",
-      "Yeni tank 48 kova kapasitelidir. Yükseltmeyi uygun tank bloğuna uygula.",
-      "Sıvıyı korur",
-      "Tank yerinde değiştirilir ve içindeki sıvı yeni tanka aktarılır. Önce boşaltmana ya da boruları sökmene gerek yok."
-    ],
-    "irontanks/item/gold_diamond_upgrade": [
-      "Tankı kırmadan yükselt!",
-      "Altın Tankı yerinde Elmas Tanka dönüştürür.",
-      "Yeni tank 64 kova kapasitelidir. Yükseltmeyi uygun tank bloğuna uygula.",
-      "Sıvıyı korur",
-      "Tank yerinde değiştirilir ve içindeki sıvı yeni tanka aktarılır. Önce boşaltmana ya da boruları sökmene gerek yok."
-    ],
-    "irontanks/item/diamond_obsidian_upgrade": [
-      "Aynı kapasite, daha sağlam bir tank.",
-      "Elmas Tankı yerinde Obsidyen Tanka dönüştürür.",
-      "Her iki tank da 64 kova depolar. Obsidyen sürümünün avantajı patlama direncidir.",
-      "Sıvıyı korur",
-      "Tank yerinde değiştirilir ve içindeki sıvı yeni tanka aktarılır. Önce boşaltmana ya da boruları sökmene gerek yok."
-    ],
-    "irontanks/item/diamond_emerald_upgrade": [
-      "Tankı kırmadan yükselt!",
-      "Elmas Tankı yerinde Zümrüt Tanka dönüştürür.",
-      "Yeni tank 96 kova kapasitelidir. Yükseltmeyi uygun tank bloğuna uygula.",
-      "Sıvıyı korur",
-      "Tank yerinde değiştirilir ve içindeki sıvı yeni tanka aktarılır. Önce boşaltmana ya da boruları sökmene gerek yok."
-    ],
-    "irontanks/item/diamond_aluminium_upgrade": [
-      "Tankı kırmadan yükselt!",
-      "Elmas Tankı yerinde Alüminyum Tanka dönüştürür.",
-      "Yeni tank 96 kova kapasitelidir. Yükseltmeyi uygun tank bloğuna uygula.",
-      "Sıvıyı korur",
-      "Tank yerinde değiştirilir ve içindeki sıvı yeni tanka aktarılır. Önce boşaltmana ya da boruları sökmene gerek yok."
-    ],
-    "irontanks/item/emerald_stainlesssteel_upgrade": [
-      "Tankı kırmadan yükselt!",
-      "Zümrüt Tankı yerinde Paslanmaz Çelik Tanka dönüştürür.",
-      "Yeni tank 128 kova kapasitelidir. Yükseltmeyi uygun tank bloğuna uygula.",
-      "Sıvıyı korur",
-      "Tank yerinde değiştirilir ve içindeki sıvı yeni tanka aktarılır. Önce boşaltmana ya da boruları sökmene gerek yok."
-    ],
-    "irontanks/item/aluminium_stainlesssteel_upgrade": [
-      "Tankı kırmadan yükselt!",
-      "Alüminyum Tankı yerinde Paslanmaz Çelik Tanka dönüştürür.",
-      "Yeni tank 128 kova kapasitelidir. Yükseltmeyi uygun tank bloğuna uygula.",
-      "Sıvıyı korur",
-      "Tank yerinde değiştirilir ve içindeki sıvı yeni tanka aktarılır. Önce boşaltmana ya da boruları sökmene gerek yok."
-    ],
-    "irontanks/item/stainlesssteel_titanium_upgrade": [
-      "Tankı kırmadan yükselt!",
-      "Paslanmaz Çelik Tankı yerinde Titanyum Tanka dönüştürür.",
-      "Yeni tank 256 kova kapasitelidir. Yükseltmeyi uygun tank bloğuna uygula.",
-      "Sıvıyı korur",
-      "Tank yerinde değiştirilir ve içindeki sıvı yeni tanka aktarılır. Önce boşaltmana ya da boruları sökmene gerek yok."
-    ],
-    "irontanks/item/titanium_tungstensteel_upgrade": [
-      "Tankı kırmadan yükselt!",
-      "Titanyum Tankı yerinde Tungsten Çeliği Tankına dönüştürür.",
-      "Yeni tank 512 kova kapasitelidir. Yükseltmeyi uygun tank bloğuna uygula.",
-      "Sıvıyı korur",
-      "Tank yerinde değiştirilir ve içindeki sıvı yeni tanka aktarılır. Önce boşaltmana ya da boruları sökmene gerek yok."
+      "Endüstriyi hareket halinde tutan sıvılar için daha fazla alan.",
+      "Yalnızca yaratıcı modda kullanılabilen, 1 kova (1,000 mB) tamponlu bir kaynak. Depolanan miktarı tüketmeden yapılandırılmış sıvıyı tekrar tekrar sağlar.",
+      "Bu özel tankın yerinde yükseltme yolu yoktur ve bir tank sütununa katılamaz.",
+      "Çalıştırma",
+      "İçini beslemek istediğiniz sıvıyla doldurun, ardından uygun bir sıvı çekme borusu veya boşaltan bir makine kullanın. Tekrarlanan boşaltmalar, depolanan miktarı azaltmadan sıvıyı geri getirir. Yaratıcı Tank, herhangi bir dikey tank sütununa katılamaz. Aktarım başına teslim edilen miktar, boşaltma isteği ve depolanan tamponla sınırlıdır; bitişik makinelere sıvı itmez. Bu tank için hayatta kalma modunda üretim tarifi veya yerinde yükseltme yoktur.",
+      "Elde Etme ve Üretme",
+      "Bloğu yaratıcı envanterden veya komutlardan edinin.",
+      "Yerinde Yükseltmeler",
+      "Bu tank için yerinde yükseltme öğesi bulunmamaktadır.",
+      "İlgili tanklar",
+      "[Depo](buildcraftfactory:block/tank)"
     ]
   }
 }

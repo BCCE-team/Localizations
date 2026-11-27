@@ -24,12 +24,6 @@
         "en_us"
       ]
     },
-    "es_ar": {
-      "name": "Español (Argentina)",
-      "fallback": [
-        "en_us"
-      ]
-    },
     "es_es": {
       "name": "Español (España)",
       "fallback": [
@@ -42,18 +36,6 @@
         "en_us"
       ]
     },
-    "es_uy": {
-      "name": "Español (Uruguay)",
-      "fallback": [
-        "en_us"
-      ]
-    },
-    "es_ve": {
-      "name": "Español (Venezuela)",
-      "fallback": [
-        "en_us"
-      ]
-    },
     "et_ee": {
       "name": "Eesti",
       "fallback": [
@@ -62,12 +44,6 @@
     },
     "fi_fi": {
       "name": "Suomi",
-      "fallback": [
-        "en_us"
-      ]
-    },
-    "fr_ca": {
-      "name": "Français (Canada)",
       "fallback": [
         "en_us"
       ]
@@ -138,12 +114,6 @@
         "en_us"
       ]
     },
-    "pt_pt": {
-      "name": "Português (Portugal)",
-      "fallback": [
-        "en_us"
-      ]
-    },
     "ru_ru": {
       "name": "Русский",
       "fallback": [
@@ -189,6 +159,11 @@
   },
   "aliases": {
     "en_gb": "en_us",
-    "ru_ua": "ru_ru"
+    "ru_ua": "ru_ru",
+    "es_ar": "es_mx",
+    "es_uy": "es_mx",
+    "es_ve": "es_mx",
+    "fr_ca": "fr_fr",
+    "pt_pt": "pt_br"
   }
 }

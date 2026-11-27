@@ -3,193 +3,173 @@
   "language": "et_ee",
   "pages": {
     "irontanks/block/copper_tank": [
-      "Suuremad paagid mahutavad rohkem vedelikku, nii et automaatsed tootmisliinid ei jää tühjade mahutite taha seisma.",
-      "See BuildCraftiga ühilduv paak mahutab 27 ämbrit (27 000 mB) vedelikku.",
-      "Paagi uuendamisel säilib selles olev vedelik.",
-      "Tööpõhimõte",
-      "Paiguta ühilduvad paagid otse üksteise kohale, et moodustada vertikaalne paagirida. BuildCrafti torud ja masinad saavad paakidega vedelikke vahetada."
+      "Rohkem ruumi vedelikele, mis hoiavad tööstust liikumas.",
+      "Varajane metallist hoiustamise aste, kus 11 ämbrit rohkem ploki kohta kui tavalisel 16-ämbriga BuildCraft paagil.\n\nMahutavus: 27 ämbrit (27,000 mB) ploki kohta.",
+      "Kasutage sobivat kohapealset täiendust, et muuta paigutatud paaki ilma seda tühjendamata.",
+      "Kasutamine",
+      "Aseta tavalised Iron Tanks paagid otse üksteise peale või alla või kombineeri need tavaliste BuildCraft paakidega, et moodustada sammas. Kogumaht on ühilduvate paakide summa. Samal tasandil asuvad kõrvutiasetsevad paagid jäävad eraldi. Vedelikud settivad alla ja gaasid ülespoole. Erinevad vedelikud ei segune. Kasuta tavalisi BuildCraft ämbrite vastastikmõjusid, vedelikutorusid ja võrdlusseadme väljundit. Paak ise ei pumpa vedelikku toru kaudu välja; kasuta sobivat väljatõmbetoru või muud masinat, mis selle tühjendab.",
+      "Hankimine ja meisterdamine",
+      "Meisterda uus vaskpaak, kasutades sisendpaagina BuildCraft klaaspaaki.\n\n<recipes_usages stack=\"irontanks:copper_tank\"/>",
+      "Kohapealsed uuendused",
+      "Paigutatud tanki puhul hoia vastavat uuendusesemet ja kasuta seda lähtetankil. Plokk asendatakse oma kohale, jagatud ploki oleku omadused ja salvestatud vedelik kopeeritakse ning uus tank tasakaalustab oma veeru. Üks uuendusese tarbitakse ellujäämise õnnestumisel; loomingulised mängijad jätavad selle endale. Sobimatut lähtetanki ei konverteerita. See erineb uue tanki meisterdamisest, mille paagiese on meisterdamisruudustikus: kasuta kohapealset uuendust, kui paigutatud plokis oleva vedeliku säilitamine on oluline.\n\n<chapter name=\"Uuenda sellesse tanki\"/>\n\nKlaasist vasktanki uuendus: BuildCraft Klaastank (16 ämbrit) -> Vasktank (27 ämbrit).\n\n<recipes_usages stack=\"irontanks:glass_copper_upgrade\"/>\n\n<chapter name=\"Täienda seda tanki\"/>\n\nVasest rauaks tanki uuendus: Vasktank (27 ämbrit) -> Raudtank (32 ämbrit).\n\n<recipes_usages stack=\"irontanks:copper_iron_upgrade\"/>\n\nVasest hõbedaks tanki uuendus: Vasktank (27 ämbrit) -> Hõbetank (43 ämbrit).\n\n<recipes_usages stack=\"irontanks:copper_silver_upgrade\"/>",
+      "Seotud tankid",
+      "[Paak](buildcraftfactory:block/tank)\n\n[Raudpaak](irontanks:block/iron_tank)\n\n[Hõbepaak](irontanks:block/silver_tank)"
     ],
     "irontanks/block/iron_tank": [
-      "Suuremad paagid mahutavad rohkem vedelikku, nii et automaatsed tootmisliinid ei jää tühjade mahutite taha seisma.",
-      "See BuildCraftiga ühilduv paak mahutab 32 ämbrit (32 000 mB) vedelikku.",
-      "Paagi uuendamisel säilib selles olev vedelik.",
-      "Tööpõhimõte",
-      "Paiguta ühilduvad paagid otse üksteise kohale, et moodustada vertikaalne paagirida. BuildCrafti torud ja masinad saavad paakidega vedelikke vahetada."
+      "Rohkem ruumi vedelikele, mis hoiavad tööstust liikumas.",
+      "Lihtne rauamahutite kiht. Selle kaks teed klaasist või vasest pakuvad materjalide ja edasiliikumise valikut.\n\nMahutavus: 32 ämbrit (32,000 mB) ploki kohta.",
+      "Kasutage sobivat kohapealset täiendust, et muuta paigutatud paaki ilma seda tühjendamata.",
+      "Kasutamine",
+      "Asetage tavalised Iron Tanks otse üksteise peale või alla või kombineerige need tavaliste BuildCraft mahutitega, et moodustada sammas. Kogumaht on ühilduvate mahutite summa. Samal tasandil asuvad kõrvutiasetsevad mahutid jäävad eraldi. Vedelikud settivad alla ja gaasid ülespoole. Erinevad vedelikud ei segune. Kasutage tavalisi BuildCraft ämbri interaktsioone, vedelikutorusid ja võrdlusväljundit. Paak ise ei pumpa vedelikku toru kaudu välja; kasutage sobivat väljatõmbetoru või muud masinat, mis selle tühjendab. Vaskpaagi all olev rauamahuti moodustab 59 ämbriga samba, kui mõlemad sisaldavad ühilduvat vedelikku.",
+      "Hankimine ja meisterdamine",
+      "Ehitage uus rauamahuti, kasutades sisendpaagina vaskpaaki.\n\nMeisterda uus Raudtank, kasutades sisendtankina BuildCraft Klaastanki.\n\nEraldi meisterdamisretsept kasutab hõbedatanki valmistamiseks Raudtanki, kuid kohapealset rauast hõbedaks muutmise eset pole.\n\n<recipes_usages stack=\"irontanks:iron_tank\"/>",
+      "Kohapealsed uuendused",
+      "Paigutatud tanki puhul hoia vastavat uuendusesemet ja kasuta seda lähtetankil. Plokk asendatakse oma kohale, jagatud ploki oleku omadused ja salvestatud vedelik kopeeritakse ning uus tank tasakaalustab oma veeru. Üks uuendusese tarbitakse ellujäämise õnnestumisel; loomingulised mängijad jätavad selle endale. Sobimatut lähtetanki ei konverteerita. See erineb uue tanki meisterdamisest, mille paagiese on meisterdamisruudustikus: kasuta kohapealset uuendust, kui paigutatud plokis oleva vedeliku säilitamine on oluline.\n\n<chapter name=\"Uuenda sellesse tanki\"/>\n\nKlaasist rauaks muutmise tanki uuendus: BuildCraft Klaastank (16 ämbrit) -> Raudtank (32 ämbrit).\n\n<recipes_usages stack=\"irontanks:glass_iron_upgrade\"/>\n\nVasest rauaks tanki uuendus: Vasktank (27 ämbrit) -> Raudtank (32 ämbrit).\n\n<recipes_usages stack=\"irontanks:copper_iron_upgrade\"/>\n\n<chapter name=\"Täienda seda tanki\"/>\n\nRaudast kullaks muutmise tanki uuendus: Raudtank (32 ämbrit) -> Kuldtank (48 ämbrit).\n\n<recipes_usages stack=\"irontanks:iron_gold_upgrade\"/>",
+      "Seotud tankid",
+      "[Paak](buildcraftfactory:block/tank)\n\n[Vaskpaak](irontanks:block/copper_tank)\n\n[Kuldpaak](irontanks:block/gold_tank)\n\n[Hõbepaak](irontanks:block/silver_tank)"
     ],
     "irontanks/block/silver_tank": [
-      "Suuremad paagid mahutavad rohkem vedelikku, nii et automaatsed tootmisliinid ei jää tühjade mahutite taha seisma.",
-      "See BuildCraftiga ühilduv paak mahutab 43 ämbrit (43 000 mB) vedelikku.",
-      "Paagi uuendamisel säilib selles olev vedelik.",
-      "Tööpõhimõte",
-      "Paiguta ühilduvad paagid otse üksteise kohale, et moodustada vertikaalne paagirida. BuildCrafti torud ja masinad saavad paakidega vedelikke vahetada."
+      "Rohkem ruumi vedelikele, mis hoiavad tööstust liikumas.",
+      "Suurema mahutavusega alternatiiv rauale enne kulda. Hõbeda retseptide jaoks on vaja ühilduvat hõbedast valuplokki, mille pakub teine ​​mod.\n\nMahutavus: 43 ämbrit (43,000 mB) ploki kohta.",
+      "Kasutage sobivat kohapealset täiendust, et muuta paigutatud paaki ilma seda tühjendamata.",
+      "Kasutamine",
+      "Aseta tavalised Iron Tanks paagid otse üksteise peale või alla või kombineeri need tavaliste BuildCraft paakidega, et moodustada sammas. Kogumaht on ühilduvate paakide summa. Samal tasandil asuvad kõrvutiasetsevad paagid jäävad eraldi. Vedelikud settivad alla ja gaasid ülespoole. Erinevad vedelikud ei segune. Kasuta tavalisi BuildCraft ämbrite vastastikmõjusid, vedelikutorusid ja võrdlusseadme väljundit. Paak ise ei pumpa vedelikku toru kaudu välja; kasuta sobivat väljatõmbetoru või muud masinat, mis selle tühjendab.",
+      "Hankimine ja meisterdamine",
+      "Meisterda uus hõbetank, kasutades sisendtankina vasktanki.\n\nMeisterda uus hõbetank, kasutades sisendtankina raudtanki.\n\nRaudast hõbedaks muutmine on saadaval ainult meisterdamisretseptina. Rauast hõbedaks muutmiseks kohapealset uuendusesemet pole; toetatud on vasest hõbedaks muutmise kohapealne tee.\n\nRetsepti kasutamiseks peab vastav metallisilt sisaldama teie modipakis saadaolevat koostisosa.\n\n<recipes_usages stack=\"irontanks:silver_tank\"/>",
+      "Kohapealsed uuendused",
+      "Paigutatud tanki puhul hoia vastavat uuendusesemet ja kasuta seda lähtetankil. Plokk asendatakse oma kohale, jagatud ploki oleku omadused ja salvestatud vedelik kopeeritakse ning uus tank tasakaalustab oma veeru. Üks uuendusese tarbitakse ellujäämise õnnestumisel; loomingulised mängijad jätavad selle endale. Sobimatut lähtetanki ei konverteerita. See erineb uue tanki meisterdamisest, mille paagiese on meisterdamisruudustikus: kasuta kohapealset uuendust, kui paigutatud plokis oleva vedeliku säilitamine on oluline.\n\n<chapter name=\"Uuenda sellesse tanki\"/>\n\nVasest hõbedaks tanki uuendus: Vasktank (27 ämbrit) -> Hõbetank (43 ämbrit).\n\n<recipes_usages stack=\"irontanks:copper_silver_upgrade\"/>\n\n<chapter name=\"Täienda seda tanki\"/>\n\nHõbedast kullaks muutmise tanki uuendus: hõbetank (43 ämbrit) -> kuldtank (48 ämbrit).\n\n<recipes_usages stack=\"irontanks:silver_gold_upgrade\"/>",
+      "Seotud tankid",
+      "[Vaskpaak](irontanks:block/copper_tank)\n\n[Kuldpaak](irontanks:block/gold_tank)\n\n[Raudpaak](irontanks:block/iron_tank)\n\n[Paak](buildcraftfactory:block/tank)"
     ],
     "irontanks/block/gold_tank": [
-      "Suuremad paagid mahutavad rohkem vedelikku, nii et automaatsed tootmisliinid ei jää tühjade mahutite taha seisma.",
-      "See BuildCraftiga ühilduv paak mahutab 48 ämbrit (48 000 mB) vedelikku.",
-      "Paagi uuendamisel säilib selles olev vedelik.",
-      "Tööpõhimõte",
-      "Paiguta ühilduvad paagid otse üksteise kohale, et moodustada vertikaalne paagirida. BuildCrafti torud ja masinad saavad paakidega vedelikke vahetada."
+      "Rohkem ruumi vedelikele, mis hoiavad tööstust liikumas.",
+      "Järgmine hoiutasand pärast rauda või hõbedat ja tavaline tee teemantide juurde.\n\nMahutavus: 48 ämbrit (48,000 mB) ploki kohta.",
+      "Kasutage sobivat kohapealset täiendust, et muuta paigutatud paaki ilma seda tühjendamata.",
+      "Kasutamine",
+      "Aseta tavalised Iron Tanks paagid otse üksteise peale või alla või kombineeri need tavaliste BuildCraft paakidega, et moodustada sammas. Kogumaht on ühilduvate paakide summa. Samal tasandil asuvad kõrvutiasetsevad paagid jäävad eraldi. Vedelikud settivad alla ja gaasid ülespoole. Erinevad vedelikud ei segune. Kasuta tavalisi BuildCraft ämbrite vastastikmõjusid, vedelikutorusid ja võrdlusseadme väljundit. Paak ise ei pumpa vedelikku toru kaudu välja; kasuta sobivat väljatõmbetoru või muud masinat, mis selle tühjendab.",
+      "Hankimine ja meisterdamine",
+      "Meisterda uus Kuldne Tank, kasutades sisendtankina Raudset Tanki.\n\nMeisterda uus Kuldne Tank, kasutades sisendtankina Hõbedast Tanki.\n\n<recipes_usages stack=\"irontanks:gold_tank\"/>",
+      "Kohapealsed uuendused",
+      "Paigutatud tanki puhul hoia vastavat uuendusesemet ja kasuta seda lähtetankil. Plokk asendatakse oma kohale, jagatud ploki oleku omadused ja salvestatud vedelik kopeeritakse ning uus tank tasakaalustab oma veeru. Üks uuendusese tarbitakse ellujäämise õnnestumisel; loomingulised mängijad jätavad selle endale. Sobimatut lähtetanki ei konverteerita. See erineb uue tanki meisterdamisest, mille paagiese on meisterdamisruudustikus: kasuta kohapealset uuendust, kui paigutatud plokis oleva vedeliku säilitamine on oluline.\n\n<chapter name=\"Uuenda sellesse tanki\"/>\n\nRaudast kullaks muutmise tanki uuendus: Raudtank (32 ämbrit) -> Kuldtank (48 ämbrit).\n\n<recipes_usages stack=\"irontanks:iron_gold_upgrade\"/>\n\nHõbedast kullaks muutmise tanki uuendus: hõbetank (43 ämbrit) -> kuldtank (48 ämbrit).\n\n<recipes_usages stack=\"irontanks:silver_gold_upgrade\"/>\n\n<chapter name=\"Täienda seda tanki\"/>\n\nKullast Teemanti Tankiks Täiendus: Kuldne Tank (48 ämbrit) -> Teemant Tank (64 ämbrit).\n\n<recipes_usages stack=\"irontanks:gold_diamond_upgrade\"/>",
+      "Seotud tankid",
+      "[Raudpaak](irontanks:block/iron_tank)\n\n[Hõbepaak](irontanks:block/silver_tank)\n\n[Teemantpaak](irontanks:block/diamond_tank)\n\n[Paak](buildcraftfactory:block/tank)"
     ],
     "irontanks/block/diamond_tank": [
-      "Suuremad paagid mahutavad rohkem vedelikku, nii et automaatsed tootmisliinid ei jää tühjade mahutite taha seisma.",
-      "See BuildCraftiga ühilduv paak mahutab 64 ämbrit (64 000 mB) vedelikku.",
-      "Paagi uuendamisel säilib selles olev vedelik.",
-      "Tööpõhimõte",
-      "Paiguta ühilduvad paagid otse üksteise kohale, et moodustada vertikaalne paagirida. BuildCrafti torud ja masinad saavad paakidega vedelikke vahetada."
+      "Rohkem ruumi vedelikele, mis hoiavad tööstust liikumas.",
+      "64-ämbriga hoiutasand kolme täiendusharuga: plahvatuskindel, smaragdroheline või alumiiniumroheline.\n\nMahutavus: 64 ämbrit (64,000 mB) ploki kohta.",
+      "Kasutage sobivat kohapealset täiendust, et muuta paigutatud paaki ilma seda tühjendamata.",
+      "Kasutamine",
+      "Aseta tavalised Iron Tanks paagid otse üksteise peale või alla või kombineeri need tavaliste BuildCraft paakidega, et moodustada sammas. Kogumaht on ühilduvate paakide summa. Samal tasandil asuvad kõrvutiasetsevad paagid jäävad eraldi. Vedelikud settivad alla ja gaasid ülespoole. Erinevad vedelikud ei segune. Kasuta tavalisi BuildCraft ämbrite vastastikmõjusid, vedelikutorusid ja võrdlusseadme väljundit. Paak ise ei pumpa vedelikku toru kaudu välja; kasuta sobivat väljatõmbetoru või muud masinat, mis selle tühjendab.",
+      "Hankimine ja meisterdamine",
+      "Meisterda uus Teemant Tank, kasutades sisendtankina Kuldset Tanki.\n\n<recipes_usages stack=\"irontanks:diamond_tank\"/>",
+      "Kohapealsed uuendused",
+      "Paigutatud tanki puhul hoia vastavat uuendusesemet ja kasuta seda lähtetankil. Plokk asendatakse oma kohale, jagatud ploki oleku omadused ja salvestatud vedelik kopeeritakse ning uus tank tasakaalustab oma veeru. Üks uuendusese tarbitakse ellujäämise õnnestumisel; loomingulised mängijad jätavad selle endale. Sobimatut lähtetanki ei konverteerita. See erineb uue tanki meisterdamisest, mille paagiese on meisterdamisruudustikus: kasuta kohapealset uuendust, kui paigutatud plokis oleva vedeliku säilitamine on oluline.\n\n<chapter name=\"Uuenda sellesse tanki\"/>\n\nKullast Teemanti Tankiks Täiendus: Kuldne Tank (48 ämbrit) -> Teemant Tank (64 ämbrit).\n\n<recipes_usages stack=\"irontanks:gold_diamond_upgrade\"/>\n\n<chapter name=\"Täienda seda tanki\"/>\n\nTeemanttanki uuendamine obsidiaaniks: Teemanttank (64 ämbrit) -> Obsidiaanitank (64 ämbrit).\n\n<recipes_usages stack=\"irontanks:diamond_obsidian_upgrade\"/>\n\nTeemanttanki uuendamine smaragditankiks: Teemanttank (64 ämbrit) -> Smaragditank (96 ämbrit).\n\n<recipes_usages stack=\"irontanks:diamond_emerald_upgrade\"/>\n\nTeemanttanki uuendamine alumiiniumtankiks: Teemanttank (64 ämbrit) -> Alumiiniumtank (96 ämbrit).\n\n<recipes_usages stack=\"irontanks:diamond_aluminium_upgrade\"/>",
+      "Seotud tankid",
+      "[Kuldpaak](irontanks:block/gold_tank)\n\n[Obsidiaanpaak](irontanks:block/obsidian_tank)\n\n[Smaragdpaak](irontanks:block/emerald_tank)\n\n[Alumiiniumpaak](irontanks:block/aluminium_tank)\n\n[Paak](buildcraftfactory:block/tank)"
     ],
     "irontanks/block/obsidian_tank": [
-      "Suuremad paagid mahutavad rohkem vedelikku, nii et automaatsed tootmisliinid ei jää tühjade mahutite taha seisma.",
-      "See BuildCraftiga ühilduv paak mahutab 64 ämbrit (64 000 mB) vedelikku.",
-      "Paagi uuendamisel säilib selles olev vedelik.",
-      "Tööpõhimõte",
-      "Paiguta ühilduvad paagid otse üksteise kohale, et moodustada vertikaalne paagirida. BuildCrafti torud ja masinad saavad paakidega vedelikke vahetada."
+      "Rohkem ruumi vedelikele, mis hoiavad tööstust liikumas.",
+      "Teemanttanki alternatiiv sama mahutavuse ja palju suurema plahvatuskindlusega. See kasutab samu vedelikumehaanikat kui tavalised tankid.\n\nMahutavus: 64 ämbrit (64,000 mB) ploki kohta.",
+      "Kasutage sobivat kohapealset täiendust, et muuta paigutatud paaki ilma seda tühjendamata.",
+      "Kasutamine",
+      "Aseta tavalised Iron Tanks paagid otse üksteise peale või alla või kombineeri need tavaliste BuildCraft paakidega, et moodustada sammas. Kogumaht on ühilduvate paakide summa. Samal tasandil asuvad kõrvutiasetsevad paagid jäävad eraldi. Vedelikud settivad alla ja gaasid ülespoole. Erinevad vedelikud ei segune. Kasuta tavalisi BuildCraft ämbrite vastastikmõjusid, vedelikutorusid ja võrdlusseadme väljundit. Paak ise ei pumpa vedelikku toru kaudu välja; kasuta sobivat väljatõmbetoru või muud masinat, mis selle tühjendab.",
+      "Hankimine ja meisterdamine",
+      "Ehita uus Obsidiaani paak, kasutades sisendpaagina Teemantpaaki.\n\nVali obsidiaan plahvatuskindluse, mitte täiendava vedeliku mahutavuse tagamiseks. Nii teemant kui ka obsidiaan mahutavad kumbki 64 ämbrit.\n\n<recipes_usages stack=\"irontanks:obsidian_tank\"/>",
+      "Kohapealsed uuendused",
+      "Paigutatud tanki puhul hoia vastavat uuendusesemet ja kasuta seda lähtetankil. Plokk asendatakse oma kohale, jagatud ploki oleku omadused ja salvestatud vedelik kopeeritakse ning uus tank tasakaalustab oma veeru. Üks uuendusese tarbitakse ellujäämise õnnestumisel; loomingulised mängijad jätavad selle endale. Sobimatut lähtetanki ei konverteerita. See erineb uue tanki meisterdamisest, mille paagiese on meisterdamisruudustikus: kasuta kohapealset uuendust, kui paigutatud plokis oleva vedeliku säilitamine on oluline.\n\n<chapter name=\"Uuenda sellesse tanki\"/>\n\nTeemanttanki uuendamine obsidiaaniks: Teemanttank (64 ämbrit) -> Obsidiaanitank (64 ämbrit).\n\n<recipes_usages stack=\"irontanks:diamond_obsidian_upgrade\"/>\n\nSellel tasemel pole edasisi kohapealseid täiendusi.",
+      "Seotud tankid",
+      "[Teemantpaak](irontanks:block/diamond_tank)\n\n[Paak](buildcraftfactory:block/tank)"
     ],
     "irontanks/block/emerald_tank": [
-      "Suuremad paagid mahutavad rohkem vedelikku, nii et automaatsed tootmisliinid ei jää tühjade mahutite taha seisma.",
-      "See BuildCraftiga ühilduv paak mahutab 96 ämbrit (96 000 mB) vedelikku.",
-      "Paagi uuendamisel säilib selles olev vedelik.",
-      "Tööpõhimõte",
-      "Paiguta ühilduvad paagid otse üksteise kohale, et moodustada vertikaalne paagirida. BuildCrafti torud ja masinad saavad paakidega vedelikke vahetada."
+      "Rohkem ruumi vedelikele, mis hoiavad tööstust liikumas.",
+      "96 ämbriga hoiutasand ja üks tee teemandist roostevaba teraseni.\n\nMahutavus: 96 ämbrit (96,000 mB) ploki kohta.",
+      "Kasutage sobivat kohapealset täiendust, et muuta paigutatud paaki ilma seda tühjendamata.",
+      "Kasutamine",
+      "Aseta tavalised Iron Tanks paagid otse üksteise peale või alla või kombineeri need tavaliste BuildCraft paakidega, et moodustada sammas. Kogumaht on ühilduvate paakide summa. Samal tasandil asuvad kõrvutiasetsevad paagid jäävad eraldi. Vedelikud settivad alla ja gaasid ülespoole. Erinevad vedelikud ei segune. Kasuta tavalisi BuildCraft ämbrite vastastikmõjusid, vedelikutorusid ja võrdlusseadme väljundit. Paak ise ei pumpa vedelikku toru kaudu välja; kasuta sobivat väljatõmbetoru või muud masinat, mis selle tühjendab.",
+      "Hankimine ja meisterdamine",
+      "Ehita uus Smaragdpaak, kasutades sisendpaagina Teemantpaaki.\n\n<recipes_usages stack=\"irontanks:emerald_tank\"/>",
+      "Kohapealsed uuendused",
+      "Paigutatud tanki puhul hoia vastavat uuendusesemet ja kasuta seda lähtetankil. Plokk asendatakse oma kohale, jagatud ploki oleku omadused ja salvestatud vedelik kopeeritakse ning uus tank tasakaalustab oma veeru. Üks uuendusese tarbitakse ellujäämise õnnestumisel; loomingulised mängijad jätavad selle endale. Sobimatut lähtetanki ei konverteerita. See erineb uue tanki meisterdamisest, mille paagiese on meisterdamisruudustikus: kasuta kohapealset uuendust, kui paigutatud plokis oleva vedeliku säilitamine on oluline.\n\n<chapter name=\"Uuenda sellesse tanki\"/>\n\nTeemanttanki uuendamine smaragditankiks: Teemanttank (64 ämbrit) -> Smaragditank (96 ämbrit).\n\n<recipes_usages stack=\"irontanks:diamond_emerald_upgrade\"/>\n\n<chapter name=\"Täienda seda tanki\"/>\n\nSmaragdist roostevabast terasest paagi täiendus: Smaragdpaak (96 ämbrit) -> Roostevabast terasest paak (128 ämbrit).\n\n<recipes_usages stack=\"irontanks:emerald_stainlesssteel_upgrade\"/>",
+      "Seotud tankid",
+      "[Teemantpaak](irontanks:block/diamond_tank)\n\n[Roostevabast terasest paak](irontanks:block/stainlesssteel_tank)\n\n[Paak](buildcraftfactory:block/tank)"
     ],
     "irontanks/block/aluminium_tank": [
-      "Suuremad paagid mahutavad rohkem vedelikku, nii et automaatsed tootmisliinid ei jää tühjade mahutite taha seisma.",
-      "See BuildCraftiga ühilduv paak mahutab 96 ämbrit (96 000 mB) vedelikku.",
-      "Paagi uuendamisel säilib selles olev vedelik.",
-      "Tööpõhimõte",
-      "Paiguta ühilduvad paagid otse üksteise kohale, et moodustada vertikaalne paagirida. BuildCrafti torud ja masinad saavad paakidega vedelikke vahetada."
+      "Rohkem ruumi vedelikele, mis hoiavad tööstust liikumas.",
+      "Sama mahutavusega alternatiiv Smaragdile. Selle retseptid nõuavad ühilduvat alumiiniumvaluplokki.\n\nMahutavus: 96 ämbrit (96,000 mB) ploki kohta.",
+      "Kasutage sobivat kohapealset täiendust, et muuta paigutatud paaki ilma seda tühjendamata.",
+      "Kasutamine",
+      "Aseta tavalised Iron Tanks paagid otse üksteise peale või alla või kombineeri need tavaliste BuildCraft paakidega, et moodustada sammas. Kogumaht on ühilduvate paakide summa. Samal tasandil asuvad kõrvutiasetsevad paagid jäävad eraldi. Vedelikud settivad alla ja gaasid ülespoole. Erinevad vedelikud ei segune. Kasuta tavalisi BuildCraft ämbrite vastastikmõjusid, vedelikutorusid ja võrdlusseadme väljundit. Paak ise ei pumpa vedelikku toru kaudu välja; kasuta sobivat väljatõmbetoru või muud masinat, mis selle tühjendab.",
+      "Hankimine ja meisterdamine",
+      "Meisterda uus alumiiniumpaak, kasutades sisendpaagina teemantpaaki.\n\nRetsepti kasutamiseks peab vastav metallisilt sisaldama teie modipakis saadaolevat koostisosa.\n\n<recipes_usages stack=\"irontanks:aluminium_tank\"/>",
+      "Kohapealsed uuendused",
+      "Paigutatud tanki puhul hoia vastavat uuendusesemet ja kasuta seda lähtetankil. Plokk asendatakse oma kohale, jagatud ploki oleku omadused ja salvestatud vedelik kopeeritakse ning uus tank tasakaalustab oma veeru. Üks uuendusese tarbitakse ellujäämise õnnestumisel; loomingulised mängijad jätavad selle endale. Sobimatut lähtetanki ei konverteerita. See erineb uue tanki meisterdamisest, mille paagiese on meisterdamisruudustikus: kasuta kohapealset uuendust, kui paigutatud plokis oleva vedeliku säilitamine on oluline.\n\n<chapter name=\"Uuenda sellesse tanki\"/>\n\nTeemanttanki uuendamine alumiiniumtankiks: Teemanttank (64 ämbrit) -> Alumiiniumtank (96 ämbrit).\n\n<recipes_usages stack=\"irontanks:diamond_aluminium_upgrade\"/>\n\n<chapter name=\"Täienda seda tanki\"/>\n\nAlumiiniumist roostevabast terasest paagi uuendus: alumiiniumpaak (96 ämbrit) -> roostevabast terasest paak (128 ämber).\n\n<recipes_usages stack=\"irontanks:aluminium_stainlesssteel_upgrade\"/>",
+      "Seotud tankid",
+      "[Teemantpaak](irontanks:block/diamond_tank)\n\n[Roostevabast terasest paak](irontanks:block/stainlesssteel_tank)\n\n[Paak](buildcraftfactory:block/tank)"
     ],
     "irontanks/block/stainlesssteel_tank": [
-      "Suuremad paagid mahutavad rohkem vedelikku, nii et automaatsed tootmisliinid ei jää tühjade mahutite taha seisma.",
-      "See BuildCraftiga ühilduv paak mahutab 128 ämbrit (128 000 mB) vedelikku.",
-      "Paagi uuendamisel säilib selles olev vedelik.",
-      "Tööpõhimõte",
-      "Paiguta ühilduvad paagid otse üksteise kohale, et moodustada vertikaalne paagirida. BuildCrafti torud ja masinad saavad paakidega vedelikke vahetada."
+      "Rohkem ruumi vedelikele, mis hoiavad tööstust liikumas.",
+      "128-ämbri aste, mida saab smaragdist või alumiiniumist ja mis viib titaanini. Selle retseptid nõuavad ühilduvat roostevabast terasest valuplokki.\n\nMahutavus: 128 ämbrit (128,000 mB) ploki kohta.",
+      "Kasutage sobivat kohapealset täiendust, et muuta paigutatud paaki ilma seda tühjendamata.",
+      "Kasutamine",
+      "Aseta tavalised Iron Tanks paagid otse üksteise peale või alla või kombineeri need tavaliste BuildCraft paakidega, et moodustada sammas. Kogumaht on ühilduvate paakide summa. Samal tasandil asuvad kõrvutiasetsevad paagid jäävad eraldi. Vedelikud settivad alla ja gaasid ülespoole. Erinevad vedelikud ei segune. Kasuta tavalisi BuildCraft ämbrite vastastikmõjusid, vedelikutorusid ja võrdlusseadme väljundit. Paak ise ei pumpa vedelikku toru kaudu välja; kasuta sobivat väljatõmbetoru või muud masinat, mis selle tühjendab.",
+      "Hankimine ja meisterdamine",
+      "Meisterda uus roostevabast terasest paak, kasutades sisendpaagina alumiiniumpaaki.\n\nMeisterda uus roostevabast terasest paak, kasutades sisendpaagina smaragdpaaki.\n\nRetsepti kasutamiseks peab vastav metallisilt sisaldama teie modipakis saadaolevat koostisosa.\n\n<recipes_usages stack=\"irontanks:stainlesssteel_tank\"/>",
+      "Kohapealsed uuendused",
+      "Paigutatud tanki puhul hoia vastavat uuendusesemet ja kasuta seda lähtetankil. Plokk asendatakse oma kohale, jagatud ploki oleku omadused ja salvestatud vedelik kopeeritakse ning uus tank tasakaalustab oma veeru. Üks uuendusese tarbitakse ellujäämise õnnestumisel; loomingulised mängijad jätavad selle endale. Sobimatut lähtetanki ei konverteerita. See erineb uue tanki meisterdamisest, mille paagiese on meisterdamisruudustikus: kasuta kohapealset uuendust, kui paigutatud plokis oleva vedeliku säilitamine on oluline.\n\n<chapter name=\"Uuenda sellesse tanki\"/>\n\nSmaragdist roostevabast terasest paagi täiendus: Smaragdpaak (96 ämbrit) -> Roostevabast terasest paak (128 ämbrit).\n\n<recipes_usages stack=\"irontanks:emerald_stainlesssteel_upgrade\"/>\n\nAlumiiniumist roostevabast terasest paagi uuendus: alumiiniumpaak (96 ämbrit) -> roostevabast terasest paak (128 ämber).\n\n<recipes_usages stack=\"irontanks:aluminium_stainlesssteel_upgrade\"/>\n\n<chapter name=\"Täienda seda tanki\"/>\n\nRoostevabast terasest titaanist paagi uuendus: roostevabast terasest paak (128 ämbrit) -> titaanist paak (256 ämber).\n\n<recipes_usages stack=\"irontanks:stainlesssteel_titanium_upgrade\"/>",
+      "Seotud tankid",
+      "[Smaragdpaak](irontanks:block/emerald_tank)\n\n[Alumiiniumpaak](irontanks:block/aluminium_tank)\n\n[Titaanpaak](irontanks:block/titanium_tank)\n\n[Paak](buildcraftfactory:block/tank)"
     ],
     "irontanks/block/titanium_tank": [
-      "Suuremad paagid mahutavad rohkem vedelikku, nii et automaatsed tootmisliinid ei jää tühjade mahutite taha seisma.",
-      "See BuildCraftiga ühilduv paak mahutab 256 ämbrit (256 000 mB) vedelikku.",
-      "Paagi uuendamisel säilib selles olev vedelik.",
-      "Tööpõhimõte",
-      "Paiguta ühilduvad paagid otse üksteise kohale, et moodustada vertikaalne paagirida. BuildCrafti torud ja masinad saavad paakidega vedelikke vahetada."
+      "Rohkem ruumi vedelikele, mis hoiavad tööstust liikumas.",
+      "256-ämbriga hoiutasand, mis viib volframterase juurde. Selle retseptid nõuavad ühilduvat titaanist valuplokki.\n\nMahutavus: 256 ämbrit (256,000 mB) ploki kohta.",
+      "Kasutage sobivat kohapealset täiendust, et muuta paigutatud paaki ilma seda tühjendamata.",
+      "Kasutamine",
+      "Aseta tavalised Iron Tanks paagid otse üksteise peale või alla või kombineeri need tavaliste BuildCraft paakidega, et moodustada sammas. Kogumaht on ühilduvate paakide summa. Samal tasandil asuvad kõrvutiasetsevad paagid jäävad eraldi. Vedelikud settivad alla ja gaasid ülespoole. Erinevad vedelikud ei segune. Kasuta tavalisi BuildCraft ämbrite vastastikmõjusid, vedelikutorusid ja võrdlusseadme väljundit. Paak ise ei pumpa vedelikku toru kaudu välja; kasuta sobivat väljatõmbetoru või muud masinat, mis selle tühjendab.",
+      "Hankimine ja meisterdamine",
+      "Meisterda uus titaanist paak, kasutades sisendpaagina roostevabast terasest paaki.\n\nRetsepti kasutamiseks peab vastav metallisilt sisaldama teie modipakis saadaolevat koostisosa.\n\n<recipes_usages stack=\"irontanks:titanium_tank\"/>",
+      "Kohapealsed uuendused",
+      "Paigutatud tanki puhul hoia vastavat uuendusesemet ja kasuta seda lähtetankil. Plokk asendatakse oma kohale, jagatud ploki oleku omadused ja salvestatud vedelik kopeeritakse ning uus tank tasakaalustab oma veeru. Üks uuendusese tarbitakse ellujäämise õnnestumisel; loomingulised mängijad jätavad selle endale. Sobimatut lähtetanki ei konverteerita. See erineb uue tanki meisterdamisest, mille paagiese on meisterdamisruudustikus: kasuta kohapealset uuendust, kui paigutatud plokis oleva vedeliku säilitamine on oluline.\n\n<chapter name=\"Uuenda sellesse tanki\"/>\n\nRoostevabast terasest titaanist paagi uuendus: roostevabast terasest paak (128 ämbrit) -> titaanist paak (256 ämber).\n\n<recipes_usages stack=\"irontanks:stainlesssteel_titanium_upgrade\"/>\n\n<chapter name=\"Täienda seda tanki\"/>\n\nTitaanist volframterasest paagi uuendus: titaanist paak (256 ämbrid) -> volframterasest paak (512 ämbrid).\n\n<recipes_usages stack=\"irontanks:titanium_tungstensteel_upgrade\"/>",
+      "Seotud tankid",
+      "[Roostevabast terasest paak](irontanks:block/stainlesssteel_tank)\n\n[Volframterasest paak](irontanks:block/tungstensteel_tank)\n\n[Paak](buildcraftfactory:block/tank)"
     ],
     "irontanks/block/tungstensteel_tank": [
-      "Suuremad paagid mahutavad rohkem vedelikku, nii et automaatsed tootmisliinid ei jää tühjade mahutite taha seisma.",
-      "See BuildCraftiga ühilduv paak mahutab 512 ämbrit (512 000 mB) vedelikku.",
-      "Paagi uuendamisel säilib selles olev vedelik.",
-      "Tööpõhimõte",
-      "Paiguta ühilduvad paagid otse üksteise kohale, et moodustada vertikaalne paagirida. BuildCrafti torud ja masinad saavad paakidega vedelikke vahetada."
+      "Rohkem ruumi vedelikele, mis hoiavad tööstust liikumas.",
+      "Suurim tavalise paagi tase. Selle retseptid nõuavad ühilduvat volframterasest valuplokki.\n\nMahutavus: 512 ämbrit (512,000 mB) ploki kohta.",
+      "Kasutage sobivat kohapealset täiendust, et muuta paigutatud paaki ilma seda tühjendamata.",
+      "Kasutamine",
+      "Aseta tavalised Iron Tanks paagid otse üksteise peale või alla või kombineeri need tavaliste BuildCraft paakidega, et moodustada sammas. Kogumaht on ühilduvate paakide summa. Samal tasandil asuvad kõrvutiasetsevad paagid jäävad eraldi. Vedelikud settivad alla ja gaasid ülespoole. Erinevad vedelikud ei segune. Kasuta tavalisi BuildCraft ämbrite vastastikmõjusid, vedelikutorusid ja võrdlusseadme väljundit. Paak ise ei pumpa vedelikku toru kaudu välja; kasuta sobivat väljatõmbetoru või muud masinat, mis selle tühjendab.",
+      "Hankimine ja meisterdamine",
+      "Meisterda uus volframterasest paak, kasutades sisendpaagina titaanist paaki.\n\nRetsepti kasutamiseks peab vastav metallisilt sisaldama teie modipakis saadaolevat koostisosa.\n\n<recipes_usages stack=\"irontanks:tungstensteel_tank\"/>",
+      "Kohapealsed uuendused",
+      "Paigutatud tanki puhul hoia vastavat uuendusesemet ja kasuta seda lähtetankil. Plokk asendatakse oma kohale, jagatud ploki oleku omadused ja salvestatud vedelik kopeeritakse ning uus tank tasakaalustab oma veeru. Üks uuendusese tarbitakse ellujäämise õnnestumisel; loomingulised mängijad jätavad selle endale. Sobimatut lähtetanki ei konverteerita. See erineb uue tanki meisterdamisest, mille paagiese on meisterdamisruudustikus: kasuta kohapealset uuendust, kui paigutatud plokis oleva vedeliku säilitamine on oluline.\n\n<chapter name=\"Uuenda sellesse tanki\"/>\n\nTitaanist volframterasest paagi uuendus: titaanist paak (256 ämbrid) -> volframterasest paak (512 ämbrid).\n\n<recipes_usages stack=\"irontanks:titanium_tungstensteel_upgrade\"/>\n\nSellel tasemel pole edasisi kohapealseid täiendusi.",
+      "Seotud tankid",
+      "[Titaanpaak](irontanks:block/titanium_tank)\n\n[Paak](buildcraftfactory:block/tank)"
     ],
     "irontanks/block/void_tank": [
-      "Jäätmevedelikest vabanemiseks pole vaja ämbritega edasi-tagasi joosta.",
-      "Tühjenduspaak hävitab kuni 80 mB vedelikku tiki kohta. Seda ei saa hiljem taastada.",
-      "Kasuta seda ainult soovimatute vedelike eemaldamiseks. Hävitamiskiirus 80 mB/t võib piirata kogu torustiku läbilaset.",
-      "Tööpõhimõte",
-      "Tühjenduspaaki saab ühendada teiste ühilduvate paakidega vertikaalses reas. Sellesse jõudev vedelik hävitatakse jäädavalt."
+      "Rohkem ruumi vedelikele, mis hoiavad tööstust liikumas.",
+      "Jäätmemahuti, mitte ladustamise täiendus. Sellel on 8-ämbri (8,000 mB) puhver ja see hävitab kuni 80 mB oma salvestatud vedelikku iga sekundi kohta.",
+      "Sellel spetsiaalsel paagil pole kohapealset täiendusteed ja see ei saa liituda paagikolonniga.",
+      "Kasutamine",
+      "Ühenda vedelikutoru või täida paak otse. Kiirusel 20 tiksu sekundis suudab see hävitada maksimaalselt 1,600 mB sekundis; kiirem sisend võib täita oma puhvri ja varundada toru. Tühjusepaak ei saa ühendada tavalisi ega spetsiaalseid paake ühiseks vedelikukolonniks. See kustutab ainult oma sisu, mitte kunagi külgneva paagi sisu. Hoia väärtuslikke vedelikke eraldi real.",
+      "Hankimine ja meisterdamine",
+      "Meisterda tavalisest BuildCraft klaasist paagist, klaasist, mustast värvainest ja punakivitolmust.\n\n<recipes_usages stack=\"irontanks:void_tank\"/>",
+      "Kohapealsed uuendused",
+      "Selle paagi jaoks pole kohapealseid täiendusi.",
+      "Seotud tankid",
+      "[Paak](buildcraftfactory:block/tank)"
     ],
     "irontanks/block/creative_tank": [
-      "Loovrežiimi paak on katsetamiseks mõeldud lõputu vedelikuallikas.",
-      "Pärast esimese vedeliku sissevalamist väljastab paak sama vedelikku piiramatult, ilma et selle kogus väheneks.",
-      "Täida paak soovitud vedelikuga, et valida selle tüüp. Sobib loovrežiimi ehitiste testimiseks.",
-      "Tööpõhimõte",
-      "Loovrežiimi paak ei ühendu vertikaalselt teiste paakidega. Nii välditakse lõputu vedeliku levitamist paagiridadesse."
-    ],
-    "irontanks/item/glass_copper_upgrade": [
-      "Paagi mahtu saab suurendada ilma vedelikku ämbritega välja tõstmata.",
-      "Uuendab paagi materjali: klaas → vask.",
-      "Kasuta uuendust vastavat tüüpi paagil.",
-      "Vedeliku säilitamine",
-      "Paagi uuendamisel säilivad selles olev vedelik, selle kogus ja vedeliku lisateave."
-    ],
-    "irontanks/item/glass_iron_upgrade": [
-      "Paagi mahtu saab suurendada ilma vedelikku ämbritega välja tõstmata.",
-      "Uuendab paagi materjali: klaas → raud.",
-      "Kasuta uuendust vastavat tüüpi paagil.",
-      "Vedeliku säilitamine",
-      "Paagi uuendamisel säilivad selles olev vedelik, selle kogus ja vedeliku lisateave."
-    ],
-    "irontanks/item/copper_iron_upgrade": [
-      "Paagi mahtu saab suurendada ilma vedelikku ämbritega välja tõstmata.",
-      "Uuendab paagi materjali: vask → raud.",
-      "Kasuta uuendust vastavat tüüpi paagil.",
-      "Vedeliku säilitamine",
-      "Paagi uuendamisel säilivad selles olev vedelik, selle kogus ja vedeliku lisateave."
-    ],
-    "irontanks/item/copper_silver_upgrade": [
-      "Paagi mahtu saab suurendada ilma vedelikku ämbritega välja tõstmata.",
-      "Uuendab paagi materjali: vask → hõbe.",
-      "Kasuta uuendust vastavat tüüpi paagil.",
-      "Vedeliku säilitamine",
-      "Paagi uuendamisel säilivad selles olev vedelik, selle kogus ja vedeliku lisateave."
-    ],
-    "irontanks/item/iron_gold_upgrade": [
-      "Paagi mahtu saab suurendada ilma vedelikku ämbritega välja tõstmata.",
-      "Uuendab paagi materjali: raud → kuld.",
-      "Kasuta uuendust vastavat tüüpi paagil.",
-      "Vedeliku säilitamine",
-      "Paagi uuendamisel säilivad selles olev vedelik, selle kogus ja vedeliku lisateave."
-    ],
-    "irontanks/item/silver_gold_upgrade": [
-      "Paagi mahtu saab suurendada ilma vedelikku ämbritega välja tõstmata.",
-      "Uuendab paagi materjali: hõbe → kuld.",
-      "Kasuta uuendust vastavat tüüpi paagil.",
-      "Vedeliku säilitamine",
-      "Paagi uuendamisel säilivad selles olev vedelik, selle kogus ja vedeliku lisateave."
-    ],
-    "irontanks/item/gold_diamond_upgrade": [
-      "Paagi mahtu saab suurendada ilma vedelikku ämbritega välja tõstmata.",
-      "Uuendab paagi materjali: kuld → teemant.",
-      "Kasuta uuendust vastavat tüüpi paagil.",
-      "Vedeliku säilitamine",
-      "Paagi uuendamisel säilivad selles olev vedelik, selle kogus ja vedeliku lisateave."
-    ],
-    "irontanks/item/diamond_obsidian_upgrade": [
-      "Paagi mahtu saab suurendada ilma vedelikku ämbritega välja tõstmata.",
-      "Uuendab paagi materjali: teemant → obsidiaan.",
-      "Kasuta uuendust vastavat tüüpi paagil.",
-      "Vedeliku säilitamine",
-      "Paagi uuendamisel säilivad selles olev vedelik, selle kogus ja vedeliku lisateave."
-    ],
-    "irontanks/item/diamond_emerald_upgrade": [
-      "Paagi mahtu saab suurendada ilma vedelikku ämbritega välja tõstmata.",
-      "Uuendab paagi materjali: teemant → smaragd.",
-      "Kasuta uuendust vastavat tüüpi paagil.",
-      "Vedeliku säilitamine",
-      "Paagi uuendamisel säilivad selles olev vedelik, selle kogus ja vedeliku lisateave."
-    ],
-    "irontanks/item/diamond_aluminium_upgrade": [
-      "Paagi mahtu saab suurendada ilma vedelikku ämbritega välja tõstmata.",
-      "Uuendab paagi materjali: teemant → alumiinium.",
-      "Kasuta uuendust vastavat tüüpi paagil.",
-      "Vedeliku säilitamine",
-      "Paagi uuendamisel säilivad selles olev vedelik, selle kogus ja vedeliku lisateave."
-    ],
-    "irontanks/item/emerald_stainlesssteel_upgrade": [
-      "Paagi mahtu saab suurendada ilma vedelikku ämbritega välja tõstmata.",
-      "Uuendab paagi materjali: smaragd → roostevaba teras.",
-      "Kasuta uuendust vastavat tüüpi paagil.",
-      "Vedeliku säilitamine",
-      "Paagi uuendamisel säilivad selles olev vedelik, selle kogus ja vedeliku lisateave."
-    ],
-    "irontanks/item/aluminium_stainlesssteel_upgrade": [
-      "Paagi mahtu saab suurendada ilma vedelikku ämbritega välja tõstmata.",
-      "Uuendab paagi materjali: alumiinium → roostevaba teras.",
-      "Kasuta uuendust vastavat tüüpi paagil.",
-      "Vedeliku säilitamine",
-      "Paagi uuendamisel säilivad selles olev vedelik, selle kogus ja vedeliku lisateave."
-    ],
-    "irontanks/item/stainlesssteel_titanium_upgrade": [
-      "Paagi mahtu saab suurendada ilma vedelikku ämbritega välja tõstmata.",
-      "Uuendab paagi materjali: roostevaba teras → titaan.",
-      "Kasuta uuendust vastavat tüüpi paagil.",
-      "Vedeliku säilitamine",
-      "Paagi uuendamisel säilivad selles olev vedelik, selle kogus ja vedeliku lisateave."
-    ],
-    "irontanks/item/titanium_tungstensteel_upgrade": [
-      "Paagi mahtu saab suurendada ilma vedelikku ämbritega välja tõstmata.",
-      "Uuendab paagi materjali: titaan → volframteras.",
-      "Kasuta uuendust vastavat tüüpi paagil.",
-      "Vedeliku säilitamine",
-      "Paagi uuendamisel säilivad selles olev vedelik, selle kogus ja vedeliku lisateave."
+      "Rohkem ruumi vedelikele, mis hoiavad tööstust liikumas.",
+      "Ainult loominguline allikas 1-ämbri (1,000 mB) puhvriga. See varustab konfigureeritud vedelikku korduvalt ilma salvestatud kogust tarbimata.",
+      "Sellel spetsiaalsel paagil pole kohapealset täiendusteed ja see ei saa liituda paagikolonniga.",
+      "Kasutamine",
+      "Täitke see soovitud vedelikuga ja seejärel kasutage sobivat vedeliku väljatõmbetoru või masinat, mis selle tühjendab. Korduvad tühjendamised tagastavad vedeliku ilma salvestatud kogust vähendamata. Loovpaak ei liitu ühegi vertikaalse paagikolonniga. Ülekande kohta tarnitav kogus on endiselt piiratud tühjendamistaotluse ja salvestatud puhvriga; see ei suru vedelikku külgnevatesse masinatesse. Selle paagi jaoks pole ellujäämisoskuste retsepti ega kohapealset täiendust.",
+      "Hankimine ja meisterdamine",
+      "Hankige plokk loomingulisest inventaris või käskudest.",
+      "Kohapealsed uuendused",
+      "Selle paagi jaoks pole kohapealseid täiendusi.",
+      "Seotud tankid",
+      "[Paak](buildcraftfactory:block/tank)"
     ]
   }
 }

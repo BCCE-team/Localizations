@@ -3,193 +3,173 @@
   "language": "es_mx",
   "pages": {
     "irontanks/block/copper_tank": [
-      "Almacena más fluidos sin ocupar más espacio horizontal.",
-      "Tanque compatible con BuildCraft con capacidad para 27 cubetas (27,000 mB).",
-      "Usa mejoras de tanque para conservar el fluido almacenado al cambiar de nivel.",
+      "Más espacio para los fluidos que mantienen la industria en marcha.",
+      "Un nivel inicial de almacenamiento de metal, con 11 cubos más por bloque que el tanque estándar de 16 cubos BuildCraft.\n\nCapacidad: 27 cubos (27,000 mB cubo) por bloque.",
+      "Usa una mejora in situ compatible para cambiar un tanque colocado sin vaciarlo.",
       "Funcionamiento",
-      "Coloca tanques compatibles directamente uno encima o debajo de otro para formar una columna vertical de fluido. Las tuberías y máquinas de BuildCraft acceden a la interfaz de fluidos del tanque."
+      "Coloca tanques Iron Tanks normales uno encima del otro o combínalos con tanques BuildCraft normales para formar una columna. La capacidad total es la suma de las capacidades de los tanques compatibles. Los tanques adyacentes en el mismo nivel permanecen separados. Los líquidos se depositan en la parte inferior y los gases en la superior. Los diferentes fluidos no se mezclan. Utiliza las interacciones habituales de los cubos BuildCraft, las tuberías de fluidos y la salida del comparador. El tanque en sí no bombea fluido a través de una tubería; utiliza una tubería de extracción adecuada u otra máquina que lo drene.",
+      "Obtención y fabricación",
+      "Fabrica un nuevo tanque de cobre utilizando un tanque de vidrio BuildCraft como tanque de entrada.\n\n<recipes_usages stack=\"irontanks:copper_tank\"/>",
+      "Mejoras in situ",
+      "Para un tanque ya colocado, sostén el objeto de mejora correspondiente y úsalo en el tanque de origen. El bloque se reemplaza en su lugar, se copian las propiedades de estado del bloque compartidas y el fluido almacenado, y el nuevo tanque equilibra su columna. Se consume un objeto de mejora al tener éxito en la supervivencia; los jugadores creativos lo conservan. Un tanque de origen incompatible no se convierte. Esto es diferente a fabricar un tanque nuevo con un objeto de tanque en la cuadrícula de fabricación: usa una mejora in situ cuando sea importante conservar el líquido que ya está en un bloque colocado.\n\n<chapter name=\"Mejora a este tanque\"/>\n\nMejora de tanque de vidrio a cobre: ​​BuildCraft Tanque de vidrio (16 cubos) -> Tanque de cobre (27 cubos).\n\n<recipes_usages stack=\"irontanks:glass_copper_upgrade\"/>\n\n<chapter name=\"Mejora de este tanque\"/>\n\nMejora de tanque de cobre a tanque de hierro: Tanque de cobre (27 cubos) -> Tanque de hierro (32 cubos).\n\n<recipes_usages stack=\"irontanks:copper_iron_upgrade\"/>\n\nMejora de tanque de cobre a tanque de plata: Tanque de cobre (27 cubos) -> Tanque de plata (43 cubos).\n\n<recipes_usages stack=\"irontanks:copper_silver_upgrade\"/>",
+      "Tanques relacionados",
+      "[Tanque](buildcraftfactory:block/tank)\n\n[Tanque de hierro](irontanks:block/iron_tank)\n\n[Tanque de plata](irontanks:block/silver_tank)"
     ],
     "irontanks/block/iron_tank": [
-      "Almacena más fluidos sin ocupar más espacio horizontal.",
-      "Tanque compatible con BuildCraft con capacidad para 32 cubetas (32,000 mB).",
-      "Usa mejoras de tanque para conservar el fluido almacenado al cambiar de nivel.",
+      "Más espacio para los fluidos que mantienen la industria en marcha.",
+      "Un nivel básico de almacenamiento de hierro. Sus dos rutas, desde vidrio o cobre, ofrecen variedad de materiales y progresión.\n\nCapacidad: 32 cubos (32,000 mB cubo) por bloque.",
+      "Usa una mejora in situ compatible para cambiar un tanque colocado sin vaciarlo.",
       "Funcionamiento",
-      "Coloca tanques compatibles directamente uno encima o debajo de otro para formar una columna vertical de fluido. Las tuberías y máquinas de BuildCraft acceden a la interfaz de fluidos del tanque."
+      "Coloca tanques Iron Tanks normales directamente uno encima del otro o combínalos con tanques BuildCraft normales para formar una columna. La capacidad total es la suma de los tanques compatibles. Los tanques adyacentes en el mismo nivel permanecen separados. Los líquidos se depositan en la parte inferior y los gases en la superior. Los fluidos diferentes no se mezclan. Utiliza las interacciones habituales de los tanques BuildCraft, las tuberías de fluidos y la salida del comparador. El tanque en sí no bombea fluido a través de una tubería; utiliza una tubería de extracción adecuada u otra máquina que lo drene. Un tanque de hierro debajo de un tanque de cobre forma una columna de 59 cuando ambos contienen fluido compatible.",
+      "Obtención y fabricación",
+      "Fabrica un nuevo tanque de hierro utilizando un tanque de cobre como tanque de entrada.\n\nCrea un nuevo Tanque de Hierro usando un Tanque de Vidrio BuildCraft como tanque de entrada.\n\nExiste una receta de fabricación independiente que utiliza un Tanque de Hierro para crear un Tanque de Plata, pero no hay un objeto de mejora de Hierro a Plata en el mismo lugar.\n\n<recipes_usages stack=\"irontanks:iron_tank\"/>",
+      "Mejoras in situ",
+      "Para un tanque ya colocado, sostén el objeto de mejora correspondiente y úsalo en el tanque de origen. El bloque se reemplaza en su lugar, se copian las propiedades de estado del bloque compartidas y el fluido almacenado, y el nuevo tanque equilibra su columna. Se consume un objeto de mejora al tener éxito en la supervivencia; los jugadores creativos lo conservan. Un tanque de origen incompatible no se convierte. Esto es diferente a fabricar un tanque nuevo con un objeto de tanque en la cuadrícula de fabricación: usa una mejora in situ cuando sea importante conservar el líquido que ya está en un bloque colocado.\n\n<chapter name=\"Mejora a este tanque\"/>\n\nMejora de Tanque de Vidrio a Tanque de Hierro: BuildCraft Tanque de Vidrio (16 cubos) -> Tanque de Hierro (32 cubos).\n\n<recipes_usages stack=\"irontanks:glass_iron_upgrade\"/>\n\nMejora de tanque de cobre a tanque de hierro: Tanque de cobre (27 cubos) -> Tanque de hierro (32 cubos).\n\n<recipes_usages stack=\"irontanks:copper_iron_upgrade\"/>\n\n<chapter name=\"Mejora de este tanque\"/>\n\nMejora de tanque de hierro a oro: Tanque de hierro (32 cubos) -> Tanque de oro (48 cubos).\n\n<recipes_usages stack=\"irontanks:iron_gold_upgrade\"/>",
+      "Tanques relacionados",
+      "[Tanque](buildcraftfactory:block/tank)\n\n[Tanque de cobre](irontanks:block/copper_tank)\n\n[Tanque de oro](irontanks:block/gold_tank)\n\n[Tanque de plata](irontanks:block/silver_tank)"
     ],
     "irontanks/block/silver_tank": [
-      "Almacena más fluidos sin ocupar más espacio horizontal.",
-      "Tanque compatible con BuildCraft con capacidad para 43 cubetas (43,000 mB).",
-      "Usa mejoras de tanque para conservar el fluido almacenado al cambiar de nivel.",
+      "Más espacio para los fluidos que mantienen la industria en marcha.",
+      "Una alternativa de mayor capacidad al tanque de hierro antes del de oro. Las recetas de plata requieren un lingote de plata compatible proporcionado por otro mod.\n\nCapacidad: 43 cubos (43,000 mB cubo) por bloque.",
+      "Usa una mejora in situ compatible para cambiar un tanque colocado sin vaciarlo.",
       "Funcionamiento",
-      "Coloca tanques compatibles directamente uno encima o debajo de otro para formar una columna vertical de fluido. Las tuberías y máquinas de BuildCraft acceden a la interfaz de fluidos del tanque."
+      "Coloca tanques Iron Tanks normales uno encima del otro o combínalos con tanques BuildCraft normales para formar una columna. La capacidad total es la suma de las capacidades de los tanques compatibles. Los tanques adyacentes en el mismo nivel permanecen separados. Los líquidos se depositan en la parte inferior y los gases en la superior. Los diferentes fluidos no se mezclan. Utiliza las interacciones habituales de los cubos BuildCraft, las tuberías de fluidos y la salida del comparador. El tanque en sí no bombea fluido a través de una tubería; utiliza una tubería de extracción adecuada u otra máquina que lo drene.",
+      "Obtención y fabricación",
+      "Crea un nuevo tanque de plata usando un tanque de cobre como tanque de entrada.\n\nCrea un nuevo tanque de plata usando un tanque de hierro como tanque de entrada.\n\nLa conversión de hierro a plata solo está disponible como receta de crafteo. No existe una mejora de hierro a plata en el mismo lugar; la mejora de tanque de cobre a plata es la opción compatible.\n\nLa etiqueta de metal correspondiente debe contener un ingrediente disponible en tu paquete de mods para que la receta sea utilizable.\n\n<recipes_usages stack=\"irontanks:silver_tank\"/>",
+      "Mejoras in situ",
+      "Para un tanque ya colocado, sostén el objeto de mejora correspondiente y úsalo en el tanque de origen. El bloque se reemplaza en su lugar, se copian las propiedades de estado del bloque compartidas y el fluido almacenado, y el nuevo tanque equilibra su columna. Se consume un objeto de mejora al tener éxito en la supervivencia; los jugadores creativos lo conservan. Un tanque de origen incompatible no se convierte. Esto es diferente a fabricar un tanque nuevo con un objeto de tanque en la cuadrícula de fabricación: usa una mejora in situ cuando sea importante conservar el líquido que ya está en un bloque colocado.\n\n<chapter name=\"Mejora a este tanque\"/>\n\nMejora de tanque de cobre a tanque de plata: Tanque de cobre (27 cubos) -> Tanque de plata (43 cubos).\n\n<recipes_usages stack=\"irontanks:copper_silver_upgrade\"/>\n\n<chapter name=\"Mejora de este tanque\"/>\n\nMejora de tanque de plata a oro: Tanque de plata (43 cubos) -> Tanque de oro (48 cubos).\n\n<recipes_usages stack=\"irontanks:silver_gold_upgrade\"/>",
+      "Tanques relacionados",
+      "[Tanque de cobre](irontanks:block/copper_tank)\n\n[Tanque de oro](irontanks:block/gold_tank)\n\n[Tanque de hierro](irontanks:block/iron_tank)\n\n[Tanque](buildcraftfactory:block/tank)"
     ],
     "irontanks/block/gold_tank": [
-      "Almacena más fluidos sin ocupar más espacio horizontal.",
-      "Tanque compatible con BuildCraft con capacidad para 48 cubetas (48,000 mB).",
-      "Usa mejoras de tanque para conservar el fluido almacenado al cambiar de nivel.",
+      "Más espacio para los fluidos que mantienen la industria en marcha.",
+      "El siguiente nivel de almacenamiento después del hierro o la plata, y la ruta común para obtener diamante.\n\nCapacidad: 48 cubos (48,000 mB cubo) por bloque.",
+      "Usa una mejora in situ compatible para cambiar un tanque colocado sin vaciarlo.",
       "Funcionamiento",
-      "Coloca tanques compatibles directamente uno encima o debajo de otro para formar una columna vertical de fluido. Las tuberías y máquinas de BuildCraft acceden a la interfaz de fluidos del tanque."
+      "Coloca tanques Iron Tanks normales uno encima del otro o combínalos con tanques BuildCraft normales para formar una columna. La capacidad total es la suma de las capacidades de los tanques compatibles. Los tanques adyacentes en el mismo nivel permanecen separados. Los líquidos se depositan en la parte inferior y los gases en la superior. Los diferentes fluidos no se mezclan. Utiliza las interacciones habituales de los cubos BuildCraft, las tuberías de fluidos y la salida del comparador. El tanque en sí no bombea fluido a través de una tubería; utiliza una tubería de extracción adecuada u otra máquina que lo drene.",
+      "Obtención y fabricación",
+      "Crea un nuevo Tanque de Oro usando un Tanque de Hierro como tanque de entrada.\n\nCrea un nuevo Tanque de Oro usando un Tanque de Plata como tanque de entrada.\n\n<recipes_usages stack=\"irontanks:gold_tank\"/>",
+      "Mejoras in situ",
+      "Para un tanque ya colocado, sostén el objeto de mejora correspondiente y úsalo en el tanque de origen. El bloque se reemplaza en su lugar, se copian las propiedades de estado del bloque compartidas y el fluido almacenado, y el nuevo tanque equilibra su columna. Se consume un objeto de mejora al tener éxito en la supervivencia; los jugadores creativos lo conservan. Un tanque de origen incompatible no se convierte. Esto es diferente a fabricar un tanque nuevo con un objeto de tanque en la cuadrícula de fabricación: usa una mejora in situ cuando sea importante conservar el líquido que ya está en un bloque colocado.\n\n<chapter name=\"Mejora a este tanque\"/>\n\nMejora de tanque de hierro a oro: Tanque de hierro (32 cubos) -> Tanque de oro (48 cubos).\n\n<recipes_usages stack=\"irontanks:iron_gold_upgrade\"/>\n\nMejora de tanque de plata a oro: Tanque de plata (43 cubos) -> Tanque de oro (48 cubos).\n\n<recipes_usages stack=\"irontanks:silver_gold_upgrade\"/>\n\n<chapter name=\"Mejora de este tanque\"/>\n\nMejora de Tanque de Oro a Tanque de Diamante: Tanque de Oro (48 cubos) -> Tanque de Diamante (64 cubos).\n\n<recipes_usages stack=\"irontanks:gold_diamond_upgrade\"/>",
+      "Tanques relacionados",
+      "[Tanque de hierro](irontanks:block/iron_tank)\n\n[Tanque de plata](irontanks:block/silver_tank)\n\n[Tanque de diamante](irontanks:block/diamond_tank)\n\n[Tanque](buildcraftfactory:block/tank)"
     ],
     "irontanks/block/diamond_tank": [
-      "Almacena más fluidos sin ocupar más espacio horizontal.",
-      "Tanque compatible con BuildCraft con capacidad para 64 cubetas (64,000 mB).",
-      "Usa mejoras de tanque para conservar el fluido almacenado al cambiar de nivel.",
+      "Más espacio para los fluidos que mantienen la industria en marcha.",
+      "Un nivel de almacenamiento de 64 cubos con tres ramas de mejora: resistencia a explosiones, esmeralda o aluminio.\n\nCapacidad: 64 cubos (64,000 mB cubo) por bloque.",
+      "Usa una mejora in situ compatible para cambiar un tanque colocado sin vaciarlo.",
       "Funcionamiento",
-      "Coloca tanques compatibles directamente uno encima o debajo de otro para formar una columna vertical de fluido. Las tuberías y máquinas de BuildCraft acceden a la interfaz de fluidos del tanque."
+      "Coloca tanques Iron Tanks normales uno encima del otro o combínalos con tanques BuildCraft normales para formar una columna. La capacidad total es la suma de las capacidades de los tanques compatibles. Los tanques adyacentes en el mismo nivel permanecen separados. Los líquidos se depositan en la parte inferior y los gases en la superior. Los diferentes fluidos no se mezclan. Utiliza las interacciones habituales de los cubos BuildCraft, las tuberías de fluidos y la salida del comparador. El tanque en sí no bombea fluido a través de una tubería; utiliza una tubería de extracción adecuada u otra máquina que lo drene.",
+      "Obtención y fabricación",
+      "Crea un nuevo Tanque de Diamante usando un Tanque de Oro como tanque de entrada.\n\n<recipes_usages stack=\"irontanks:diamond_tank\"/>",
+      "Mejoras in situ",
+      "Para un tanque ya colocado, sostén el objeto de mejora correspondiente y úsalo en el tanque de origen. El bloque se reemplaza en su lugar, se copian las propiedades de estado del bloque compartidas y el fluido almacenado, y el nuevo tanque equilibra su columna. Se consume un objeto de mejora al tener éxito en la supervivencia; los jugadores creativos lo conservan. Un tanque de origen incompatible no se convierte. Esto es diferente a fabricar un tanque nuevo con un objeto de tanque en la cuadrícula de fabricación: usa una mejora in situ cuando sea importante conservar el líquido que ya está en un bloque colocado.\n\n<chapter name=\"Mejora a este tanque\"/>\n\nMejora de Tanque de Oro a Tanque de Diamante: Tanque de Oro (48 cubos) -> Tanque de Diamante (64 cubos).\n\n<recipes_usages stack=\"irontanks:gold_diamond_upgrade\"/>\n\n<chapter name=\"Mejora de este tanque\"/>\n\nMejora de Tanque Diamante a Obsidiana: Tanque Diamante (64 cubos) -> Tanque Obsidiana (64 cubo).\n\n<recipes_usages stack=\"irontanks:diamond_obsidian_upgrade\"/>\n\nMejora de Tanque Diamante a Esmeralda: Tanque Diamante (64 cubos) -> Tanque Esmeralda (96 cubo).\n\n<recipes_usages stack=\"irontanks:diamond_emerald_upgrade\"/>\n\nMejora de Tanque Diamante a Aluminio: Tanque Diamante (64 cubos) -> Tanque Aluminio (96 cubo).\n\n<recipes_usages stack=\"irontanks:diamond_aluminium_upgrade\"/>",
+      "Tanques relacionados",
+      "[Tanque de oro](irontanks:block/gold_tank)\n\n[Tanque de obsidiana](irontanks:block/obsidian_tank)\n\n[Tanque de esmeralda](irontanks:block/emerald_tank)\n\n[Tanque de aluminio](irontanks:block/aluminium_tank)\n\n[Tanque](buildcraftfactory:block/tank)"
     ],
     "irontanks/block/obsidian_tank": [
-      "Almacena más fluidos sin ocupar más espacio horizontal.",
-      "Tanque compatible con BuildCraft con capacidad para 64 cubetas (64,000 mB).",
-      "Usa mejoras de tanque para conservar el fluido almacenado al cambiar de nivel.",
+      "Más espacio para los fluidos que mantienen la industria en marcha.",
+      "Una alternativa al diamante con la misma capacidad y mucha mayor resistencia a las explosiones. Utiliza la misma mecánica de fluidos que los tanques comunes.\n\nCapacidad: 64 cubos (64,000 mB cubo) por bloque.",
+      "Usa una mejora in situ compatible para cambiar un tanque colocado sin vaciarlo.",
       "Funcionamiento",
-      "Coloca tanques compatibles directamente uno encima o debajo de otro para formar una columna vertical de fluido. Las tuberías y máquinas de BuildCraft acceden a la interfaz de fluidos del tanque."
+      "Coloca tanques Iron Tanks normales uno encima del otro o combínalos con tanques BuildCraft normales para formar una columna. La capacidad total es la suma de las capacidades de los tanques compatibles. Los tanques adyacentes en el mismo nivel permanecen separados. Los líquidos se depositan en la parte inferior y los gases en la superior. Los diferentes fluidos no se mezclan. Utiliza las interacciones habituales de los cubos BuildCraft, las tuberías de fluidos y la salida del comparador. El tanque en sí no bombea fluido a través de una tubería; utiliza una tubería de extracción adecuada u otra máquina que lo drene.",
+      "Obtención y fabricación",
+      "Crea un nuevo Tanque de Obsidiana usando un Tanque de Diamante como tanque de entrada.\n\nElige obsidiana por su resistencia a las explosiones, no por su mayor capacidad de fluido. Tanto el diamante como la obsidiana tienen una capacidad de 64 cubos.\n\n<recipes_usages stack=\"irontanks:obsidian_tank\"/>",
+      "Mejoras in situ",
+      "Para un tanque ya colocado, sostén el objeto de mejora correspondiente y úsalo en el tanque de origen. El bloque se reemplaza en su lugar, se copian las propiedades de estado del bloque compartidas y el fluido almacenado, y el nuevo tanque equilibra su columna. Se consume un objeto de mejora al tener éxito en la supervivencia; los jugadores creativos lo conservan. Un tanque de origen incompatible no se convierte. Esto es diferente a fabricar un tanque nuevo con un objeto de tanque en la cuadrícula de fabricación: usa una mejora in situ cuando sea importante conservar el líquido que ya está en un bloque colocado.\n\n<chapter name=\"Mejora a este tanque\"/>\n\nMejora de Tanque Diamante a Obsidiana: Tanque Diamante (64 cubos) -> Tanque Obsidiana (64 cubo).\n\n<recipes_usages stack=\"irontanks:diamond_obsidian_upgrade\"/>\n\nNo hay más mejoras disponibles para este nivel.",
+      "Tanques relacionados",
+      "[Tanque de diamante](irontanks:block/diamond_tank)\n\n[Tanque](buildcraftfactory:block/tank)"
     ],
     "irontanks/block/emerald_tank": [
-      "Almacena más fluidos sin ocupar más espacio horizontal.",
-      "Tanque compatible con BuildCraft con capacidad para 96 cubetas (96,000 mB).",
-      "Usa mejoras de tanque para conservar el fluido almacenado al cambiar de nivel.",
+      "Más espacio para los fluidos que mantienen la industria en marcha.",
+      "Un nivel de almacenamiento de 96 cubos y una ruta de diamante a acero inoxidable.\n\nCapacidad: 96 cubos (96,000 mB cubo) por bloque.",
+      "Usa una mejora in situ compatible para cambiar un tanque colocado sin vaciarlo.",
       "Funcionamiento",
-      "Coloca tanques compatibles directamente uno encima o debajo de otro para formar una columna vertical de fluido. Las tuberías y máquinas de BuildCraft acceden a la interfaz de fluidos del tanque."
+      "Coloca tanques Iron Tanks normales uno encima del otro o combínalos con tanques BuildCraft normales para formar una columna. La capacidad total es la suma de las capacidades de los tanques compatibles. Los tanques adyacentes en el mismo nivel permanecen separados. Los líquidos se depositan en la parte inferior y los gases en la superior. Los diferentes fluidos no se mezclan. Utiliza las interacciones habituales de los cubos BuildCraft, las tuberías de fluidos y la salida del comparador. El tanque en sí no bombea fluido a través de una tubería; utiliza una tubería de extracción adecuada u otra máquina que lo drene.",
+      "Obtención y fabricación",
+      "Crea un nuevo Tanque de Esmeralda usando un Tanque de Diamante como tanque de entrada.\n\n<recipes_usages stack=\"irontanks:emerald_tank\"/>",
+      "Mejoras in situ",
+      "Para un tanque ya colocado, sostén el objeto de mejora correspondiente y úsalo en el tanque de origen. El bloque se reemplaza en su lugar, se copian las propiedades de estado del bloque compartidas y el fluido almacenado, y el nuevo tanque equilibra su columna. Se consume un objeto de mejora al tener éxito en la supervivencia; los jugadores creativos lo conservan. Un tanque de origen incompatible no se convierte. Esto es diferente a fabricar un tanque nuevo con un objeto de tanque en la cuadrícula de fabricación: usa una mejora in situ cuando sea importante conservar el líquido que ya está en un bloque colocado.\n\n<chapter name=\"Mejora a este tanque\"/>\n\nMejora de Tanque Diamante a Esmeralda: Tanque Diamante (64 cubos) -> Tanque Esmeralda (96 cubo).\n\n<recipes_usages stack=\"irontanks:diamond_emerald_upgrade\"/>\n\n<chapter name=\"Mejora de este tanque\"/>\n\nMejora de Tanque de Esmeralda a Acero Inoxidable: Tanque de Esmeralda (96 cubos) -> Tanque de Acero Inoxidable (128 cubo).\n\n<recipes_usages stack=\"irontanks:emerald_stainlesssteel_upgrade\"/>",
+      "Tanques relacionados",
+      "[Tanque de diamante](irontanks:block/diamond_tank)\n\n[Tanque de acero inoxidable](irontanks:block/stainlesssteel_tank)\n\n[Tanque](buildcraftfactory:block/tank)"
     ],
     "irontanks/block/aluminium_tank": [
-      "Almacena más fluidos sin ocupar más espacio horizontal.",
-      "Tanque compatible con BuildCraft con capacidad para 96 cubetas (96,000 mB).",
-      "Usa mejoras de tanque para conservar el fluido almacenado al cambiar de nivel.",
+      "Más espacio para los fluidos que mantienen la industria en marcha.",
+      "Una alternativa a la esmeralda con la misma capacidad. Su receta requiere un lingote de aluminio compatible.\n\nCapacidad: 96 cubos (96,000 mB cubo) por bloque.",
+      "Usa una mejora in situ compatible para cambiar un tanque colocado sin vaciarlo.",
       "Funcionamiento",
-      "Coloca tanques compatibles directamente uno encima o debajo de otro para formar una columna vertical de fluido. Las tuberías y máquinas de BuildCraft acceden a la interfaz de fluidos del tanque."
+      "Coloca tanques Iron Tanks normales uno encima del otro o combínalos con tanques BuildCraft normales para formar una columna. La capacidad total es la suma de las capacidades de los tanques compatibles. Los tanques adyacentes en el mismo nivel permanecen separados. Los líquidos se depositan en la parte inferior y los gases en la superior. Los diferentes fluidos no se mezclan. Utiliza las interacciones habituales de los cubos BuildCraft, las tuberías de fluidos y la salida del comparador. El tanque en sí no bombea fluido a través de una tubería; utiliza una tubería de extracción adecuada u otra máquina que lo drene.",
+      "Obtención y fabricación",
+      "Fabrica un nuevo tanque de aluminio usando un tanque de diamante como tanque de entrada.\n\nLa etiqueta de metal correspondiente debe contener un ingrediente disponible en tu paquete de mods para que la receta sea utilizable.\n\n<recipes_usages stack=\"irontanks:aluminium_tank\"/>",
+      "Mejoras in situ",
+      "Para un tanque ya colocado, sostén el objeto de mejora correspondiente y úsalo en el tanque de origen. El bloque se reemplaza en su lugar, se copian las propiedades de estado del bloque compartidas y el fluido almacenado, y el nuevo tanque equilibra su columna. Se consume un objeto de mejora al tener éxito en la supervivencia; los jugadores creativos lo conservan. Un tanque de origen incompatible no se convierte. Esto es diferente a fabricar un tanque nuevo con un objeto de tanque en la cuadrícula de fabricación: usa una mejora in situ cuando sea importante conservar el líquido que ya está en un bloque colocado.\n\n<chapter name=\"Mejora a este tanque\"/>\n\nMejora de Tanque Diamante a Aluminio: Tanque Diamante (64 cubos) -> Tanque Aluminio (96 cubo).\n\n<recipes_usages stack=\"irontanks:diamond_aluminium_upgrade\"/>\n\n<chapter name=\"Mejora de este tanque\"/>\n\nMejora de tanque de aluminio a acero inoxidable: Tanque de aluminio (96 cubos) -> Tanque de acero inoxidable (128 cubos).\n\n<recipes_usages stack=\"irontanks:aluminium_stainlesssteel_upgrade\"/>",
+      "Tanques relacionados",
+      "[Tanque de diamante](irontanks:block/diamond_tank)\n\n[Tanque de acero inoxidable](irontanks:block/stainlesssteel_tank)\n\n[Tanque](buildcraftfactory:block/tank)"
     ],
     "irontanks/block/stainlesssteel_tank": [
-      "Almacena más fluidos sin ocupar más espacio horizontal.",
-      "Tanque compatible con BuildCraft con capacidad para 128 cubetas (128,000 mB).",
-      "Usa mejoras de tanque para conservar el fluido almacenado al cambiar de nivel.",
+      "Más espacio para los fluidos que mantienen la industria en marcha.",
+      "Un nivel de 128 cubos que se puede obtener de esmeralda o aluminio y conduce al titanio. Su receta requiere un lingote de acero inoxidable compatible.\n\nCapacidad: 128 cubos (128,000 mB cubo) por bloque.",
+      "Usa una mejora in situ compatible para cambiar un tanque colocado sin vaciarlo.",
       "Funcionamiento",
-      "Coloca tanques compatibles directamente uno encima o debajo de otro para formar una columna vertical de fluido. Las tuberías y máquinas de BuildCraft acceden a la interfaz de fluidos del tanque."
+      "Coloca tanques Iron Tanks normales uno encima del otro o combínalos con tanques BuildCraft normales para formar una columna. La capacidad total es la suma de las capacidades de los tanques compatibles. Los tanques adyacentes en el mismo nivel permanecen separados. Los líquidos se depositan en la parte inferior y los gases en la superior. Los diferentes fluidos no se mezclan. Utiliza las interacciones habituales de los cubos BuildCraft, las tuberías de fluidos y la salida del comparador. El tanque en sí no bombea fluido a través de una tubería; utiliza una tubería de extracción adecuada u otra máquina que lo drene.",
+      "Obtención y fabricación",
+      "Fabrica un nuevo tanque de acero inoxidable usando un tanque de aluminio como tanque de entrada.\n\nFabrica un nuevo tanque de acero inoxidable usando un tanque de esmeralda como tanque de entrada.\n\nLa etiqueta de metal correspondiente debe contener un ingrediente disponible en tu paquete de mods para que la receta sea utilizable.\n\n<recipes_usages stack=\"irontanks:stainlesssteel_tank\"/>",
+      "Mejoras in situ",
+      "Para un tanque ya colocado, sostén el objeto de mejora correspondiente y úsalo en el tanque de origen. El bloque se reemplaza en su lugar, se copian las propiedades de estado del bloque compartidas y el fluido almacenado, y el nuevo tanque equilibra su columna. Se consume un objeto de mejora al tener éxito en la supervivencia; los jugadores creativos lo conservan. Un tanque de origen incompatible no se convierte. Esto es diferente a fabricar un tanque nuevo con un objeto de tanque en la cuadrícula de fabricación: usa una mejora in situ cuando sea importante conservar el líquido que ya está en un bloque colocado.\n\n<chapter name=\"Mejora a este tanque\"/>\n\nMejora de Tanque de Esmeralda a Acero Inoxidable: Tanque de Esmeralda (96 cubos) -> Tanque de Acero Inoxidable (128 cubo).\n\n<recipes_usages stack=\"irontanks:emerald_stainlesssteel_upgrade\"/>\n\nMejora de tanque de aluminio a acero inoxidable: Tanque de aluminio (96 cubos) -> Tanque de acero inoxidable (128 cubos).\n\n<recipes_usages stack=\"irontanks:aluminium_stainlesssteel_upgrade\"/>\n\n<chapter name=\"Mejora de este tanque\"/>\n\nMejora de tanque de acero inoxidable a titanio: Tanque de acero inoxidable (128 cubos) -> Tanque de titanio (256 cubos).\n\n<recipes_usages stack=\"irontanks:stainlesssteel_titanium_upgrade\"/>",
+      "Tanques relacionados",
+      "[Tanque de esmeralda](irontanks:block/emerald_tank)\n\n[Tanque de aluminio](irontanks:block/aluminium_tank)\n\n[Tanque de titanio](irontanks:block/titanium_tank)\n\n[Tanque](buildcraftfactory:block/tank)"
     ],
     "irontanks/block/titanium_tank": [
-      "Almacena más fluidos sin ocupar más espacio horizontal.",
-      "Tanque compatible con BuildCraft con capacidad para 256 cubetas (256,000 mB).",
-      "Usa mejoras de tanque para conservar el fluido almacenado al cambiar de nivel.",
+      "Más espacio para los fluidos que mantienen la industria en marcha.",
+      "Un nivel de almacenamiento de 256 cubos que permite obtener acero de tungsteno. Sus recetas requieren un lingote de titanio compatible.\n\nCapacidad: 256 cubos (256,000 mB cubo) por bloque.",
+      "Usa una mejora in situ compatible para cambiar un tanque colocado sin vaciarlo.",
       "Funcionamiento",
-      "Coloca tanques compatibles directamente uno encima o debajo de otro para formar una columna vertical de fluido. Las tuberías y máquinas de BuildCraft acceden a la interfaz de fluidos del tanque."
+      "Coloca tanques Iron Tanks normales uno encima del otro o combínalos con tanques BuildCraft normales para formar una columna. La capacidad total es la suma de las capacidades de los tanques compatibles. Los tanques adyacentes en el mismo nivel permanecen separados. Los líquidos se depositan en la parte inferior y los gases en la superior. Los diferentes fluidos no se mezclan. Utiliza las interacciones habituales de los cubos BuildCraft, las tuberías de fluidos y la salida del comparador. El tanque en sí no bombea fluido a través de una tubería; utiliza una tubería de extracción adecuada u otra máquina que lo drene.",
+      "Obtención y fabricación",
+      "Fabrica un nuevo tanque de titanio usando un tanque de acero inoxidable como tanque de entrada.\n\nLa etiqueta de metal correspondiente debe contener un ingrediente disponible en tu paquete de mods para que la receta sea utilizable.\n\n<recipes_usages stack=\"irontanks:titanium_tank\"/>",
+      "Mejoras in situ",
+      "Para un tanque ya colocado, sostén el objeto de mejora correspondiente y úsalo en el tanque de origen. El bloque se reemplaza en su lugar, se copian las propiedades de estado del bloque compartidas y el fluido almacenado, y el nuevo tanque equilibra su columna. Se consume un objeto de mejora al tener éxito en la supervivencia; los jugadores creativos lo conservan. Un tanque de origen incompatible no se convierte. Esto es diferente a fabricar un tanque nuevo con un objeto de tanque en la cuadrícula de fabricación: usa una mejora in situ cuando sea importante conservar el líquido que ya está en un bloque colocado.\n\n<chapter name=\"Mejora a este tanque\"/>\n\nMejora de tanque de acero inoxidable a titanio: Tanque de acero inoxidable (128 cubos) -> Tanque de titanio (256 cubos).\n\n<recipes_usages stack=\"irontanks:stainlesssteel_titanium_upgrade\"/>\n\n<chapter name=\"Mejora de este tanque\"/>\n\nMejora de tanque de titanio a acero de tungsteno: Tanque de titanio (256 cubos) -> Tanque de acero de tungsteno (512 cubos).\n\n<recipes_usages stack=\"irontanks:titanium_tungstensteel_upgrade\"/>",
+      "Tanques relacionados",
+      "[Tanque de acero inoxidable](irontanks:block/stainlesssteel_tank)\n\n[Tanque de acero al tungsteno](irontanks:block/tungstensteel_tank)\n\n[Tanque](buildcraftfactory:block/tank)"
     ],
     "irontanks/block/tungstensteel_tank": [
-      "Almacena más fluidos sin ocupar más espacio horizontal.",
-      "Tanque compatible con BuildCraft con capacidad para 512 cubetas (512,000 mB).",
-      "Usa mejoras de tanque para conservar el fluido almacenado al cambiar de nivel.",
+      "Más espacio para los fluidos que mantienen la industria en marcha.",
+      "El tanque ordinario más grande. Su receta requiere un lingote de acero de tungsteno compatible.\n\nCapacidad: 512 cubos (512,000 mB cubo) por bloque.",
+      "Usa una mejora in situ compatible para cambiar un tanque colocado sin vaciarlo.",
       "Funcionamiento",
-      "Coloca tanques compatibles directamente uno encima o debajo de otro para formar una columna vertical de fluido. Las tuberías y máquinas de BuildCraft acceden a la interfaz de fluidos del tanque."
+      "Coloca tanques Iron Tanks normales uno encima del otro o combínalos con tanques BuildCraft normales para formar una columna. La capacidad total es la suma de las capacidades de los tanques compatibles. Los tanques adyacentes en el mismo nivel permanecen separados. Los líquidos se depositan en la parte inferior y los gases en la superior. Los diferentes fluidos no se mezclan. Utiliza las interacciones habituales de los cubos BuildCraft, las tuberías de fluidos y la salida del comparador. El tanque en sí no bombea fluido a través de una tubería; utiliza una tubería de extracción adecuada u otra máquina que lo drene.",
+      "Obtención y fabricación",
+      "Fabrica un nuevo Tanque de acero de tungsteno usando un Tanque de titanio como tanque de entrada.\n\nLa etiqueta de metal correspondiente debe contener un ingrediente disponible en tu paquete de mods para que la receta sea utilizable.\n\n<recipes_usages stack=\"irontanks:tungstensteel_tank\"/>",
+      "Mejoras in situ",
+      "Para un tanque ya colocado, sostén el objeto de mejora correspondiente y úsalo en el tanque de origen. El bloque se reemplaza en su lugar, se copian las propiedades de estado del bloque compartidas y el fluido almacenado, y el nuevo tanque equilibra su columna. Se consume un objeto de mejora al tener éxito en la supervivencia; los jugadores creativos lo conservan. Un tanque de origen incompatible no se convierte. Esto es diferente a fabricar un tanque nuevo con un objeto de tanque en la cuadrícula de fabricación: usa una mejora in situ cuando sea importante conservar el líquido que ya está en un bloque colocado.\n\n<chapter name=\"Mejora a este tanque\"/>\n\nMejora de tanque de titanio a acero de tungsteno: Tanque de titanio (256 cubos) -> Tanque de acero de tungsteno (512 cubos).\n\n<recipes_usages stack=\"irontanks:titanium_tungstensteel_upgrade\"/>\n\nNo hay más mejoras disponibles para este nivel.",
+      "Tanques relacionados",
+      "[Tanque de titanio](irontanks:block/titanium_tank)\n\n[Tanque](buildcraftfactory:block/tank)"
     ],
     "irontanks/block/void_tank": [
-      "Elimina los fluidos que ya no necesitas.",
-      "Un tanque de desecho que elimina hasta 80 mB de fluido por tick.",
-      "Úsalo solo con fluidos que realmente quieras desechar; la tasa de 80 mB/t también puede convertirse en un cuello de botella para la entrada.",
+      "Más espacio para los fluidos que mantienen la industria en marcha.",
+      "Un tanque de eliminación, no una mejora de almacenamiento. Tiene un búfer de 8 (8,000 mB) y destruye hasta 80 mB de su propio fluido almacenado por tick.",
+      "Este tanque especial no tiene ruta de mejora in situ y no se puede unir a una columna de tanques.",
       "Funcionamiento",
-      "Puede unirse verticalmente a tanques compatibles. El fluido que llega a este tanque se elimina; no lo uses con fluidos valiosos."
+      "Conecta una tubería de fluido o llena el tanque directamente. A 20 ticks por segundo, puede destruir como máximo 1,600 mB tick por segundo; una entrada más rápida podría llenar su búfer y obstruir la tubería. El Tanque del Vacío no puede unir tanques normales o especiales a una columna de fluido compartida. Solo elimina su propio contenido, nunca el de un tanque adyacente. Mantén los fluidos valiosos en una línea separada.",
+      "Obtención y fabricación",
+      "Fabricado a partir de un tanque de vidrio normal de BuildCraft ticks, vidrio, tinte negro y polvo de redstone.\n\n<recipes_usages stack=\"irontanks:void_tank\"/>",
+      "Mejoras in situ",
+      "No existen mejoras disponibles para este tanque.",
+      "Tanques relacionados",
+      "[Tanque](buildcraftfactory:block/tank)"
     ],
     "irontanks/block/creative_tank": [
-      "Un suministro continuo de fluidos para el modo creativo.",
-      "Este tanque exclusivo del modo creativo suministra el fluido seleccionado sin agotar su contenido.",
-      "Llénalo una vez con el fluido deseado para establecer su tipo. Después podrás extraerlo sin consumirlo.",
+      "Más espacio para los fluidos que mantienen la industria en marcha.",
+      "Una fuente exclusiva para el modo creativo con un búfer de 1 ticks (1,000 mB tick). Suministra el fluido configurado repetidamente sin consumir la cantidad almacenada.",
+      "Este tanque especial no tiene ruta de mejora in situ y no se puede unir a una columna de tanques.",
       "Funcionamiento",
-      "El tanque creativo no se conecta verticalmente con otros tanques."
-    ],
-    "irontanks/item/glass_copper_upgrade": [
-      "Mejora el recipiente, no el trabajo de vaciarlo.",
-      "Convierte un tanque de vidrio de BuildCraft en un tanque de cobre sin moverlo.",
-      "Usa la mejora en el tanque del material indicado.",
-      "Conservación del fluido",
-      "El tanque se mejora sin moverlo ni perder el fluido que contiene."
-    ],
-    "irontanks/item/glass_iron_upgrade": [
-      "Mejora el recipiente, no el trabajo de vaciarlo.",
-      "Convierte un tanque de vidrio de BuildCraft en un tanque de hierro sin moverlo.",
-      "Usa la mejora en el tanque del material indicado.",
-      "Conservación del fluido",
-      "El tanque se mejora sin moverlo ni perder el fluido que contiene."
-    ],
-    "irontanks/item/copper_iron_upgrade": [
-      "Mejora el recipiente, no el trabajo de vaciarlo.",
-      "Convierte un tanque de cobre en un tanque de hierro sin moverlo.",
-      "Usa la mejora en el tanque del material indicado.",
-      "Conservación del fluido",
-      "El tanque se mejora sin moverlo ni perder el fluido que contiene."
-    ],
-    "irontanks/item/copper_silver_upgrade": [
-      "Mejora el recipiente, no el trabajo de vaciarlo.",
-      "Convierte un tanque de cobre en un tanque de plata sin moverlo.",
-      "Usa la mejora en el tanque del material indicado.",
-      "Conservación del fluido",
-      "El tanque se mejora sin moverlo ni perder el fluido que contiene."
-    ],
-    "irontanks/item/iron_gold_upgrade": [
-      "Mejora el recipiente, no el trabajo de vaciarlo.",
-      "Convierte un tanque de hierro en un tanque de oro sin moverlo.",
-      "Usa la mejora en el tanque del material indicado.",
-      "Conservación del fluido",
-      "El tanque se mejora sin moverlo ni perder el fluido que contiene."
-    ],
-    "irontanks/item/silver_gold_upgrade": [
-      "Mejora el recipiente, no el trabajo de vaciarlo.",
-      "Convierte un tanque de plata en un tanque de oro sin moverlo.",
-      "Usa la mejora en el tanque del material indicado.",
-      "Conservación del fluido",
-      "El tanque se mejora sin moverlo ni perder el fluido que contiene."
-    ],
-    "irontanks/item/gold_diamond_upgrade": [
-      "Mejora el recipiente, no el trabajo de vaciarlo.",
-      "Convierte un tanque de oro en un tanque de diamante sin moverlo.",
-      "Usa la mejora en el tanque del material indicado.",
-      "Conservación del fluido",
-      "El tanque se mejora sin moverlo ni perder el fluido que contiene."
-    ],
-    "irontanks/item/diamond_obsidian_upgrade": [
-      "Mejora el recipiente, no el trabajo de vaciarlo.",
-      "Convierte un tanque de diamante en un tanque de obsidiana sin moverlo.",
-      "Usa la mejora en el tanque del material indicado.",
-      "Conservación del fluido",
-      "El tanque se mejora sin moverlo ni perder el fluido que contiene."
-    ],
-    "irontanks/item/diamond_emerald_upgrade": [
-      "Mejora el recipiente, no el trabajo de vaciarlo.",
-      "Convierte un tanque de diamante en un tanque de esmeralda sin moverlo.",
-      "Usa la mejora en el tanque del material indicado.",
-      "Conservación del fluido",
-      "El tanque se mejora sin moverlo ni perder el fluido que contiene."
-    ],
-    "irontanks/item/diamond_aluminium_upgrade": [
-      "Mejora el recipiente, no el trabajo de vaciarlo.",
-      "Convierte un tanque de diamante en un tanque de aluminio sin moverlo.",
-      "Usa la mejora en el tanque del material indicado.",
-      "Conservación del fluido",
-      "El tanque se mejora sin moverlo ni perder el fluido que contiene."
-    ],
-    "irontanks/item/emerald_stainlesssteel_upgrade": [
-      "Mejora el recipiente, no el trabajo de vaciarlo.",
-      "Convierte un tanque de esmeralda en un tanque de acero inoxidable sin moverlo.",
-      "Usa la mejora en el tanque del material indicado.",
-      "Conservación del fluido",
-      "El tanque se mejora sin moverlo ni perder el fluido que contiene."
-    ],
-    "irontanks/item/aluminium_stainlesssteel_upgrade": [
-      "Mejora el recipiente, no el trabajo de vaciarlo.",
-      "Convierte un tanque de aluminio en un tanque de acero inoxidable sin moverlo.",
-      "Usa la mejora en el tanque del material indicado.",
-      "Conservación del fluido",
-      "El tanque se mejora sin moverlo ni perder el fluido que contiene."
-    ],
-    "irontanks/item/stainlesssteel_titanium_upgrade": [
-      "Mejora el recipiente, no el trabajo de vaciarlo.",
-      "Convierte un tanque de acero inoxidable en un tanque de titanio sin moverlo.",
-      "Usa la mejora en el tanque del material indicado.",
-      "Conservación del fluido",
-      "El tanque se mejora sin moverlo ni perder el fluido que contiene."
-    ],
-    "irontanks/item/titanium_tungstensteel_upgrade": [
-      "Mejora el recipiente, no el trabajo de vaciarlo.",
-      "Convierte un tanque de titanio en un tanque de acero al tungsteno sin moverlo.",
-      "Usa la mejora en el tanque del material indicado.",
-      "Conservación del fluido",
-      "El tanque se mejora sin moverlo ni perder el fluido que contiene."
+      "Llénalo con el fluido que quieras suministrar y luego usa una tubería de extracción de fluidos adecuada o una máquina que lo drene. Los drenajes repetidos devuelven el fluido sin reducir la cantidad almacenada. El Tanque Creativo no se une a ninguna columna de tanques verticales. La cantidad suministrada por transferencia sigue estando limitada por la solicitud de drenaje y el búfer almacenado; no fuerza el fluido hacia las máquinas adyacentes. No existe una receta de crafteo de supervivencia ni una mejora in situ para este tanque.",
+      "Obtención y fabricación",
+      "Obtén el bloque del inventario creativo o mediante comandos.",
+      "Mejoras in situ",
+      "No existen mejoras disponibles para este tanque.",
+      "Tanques relacionados",
+      "[Tanque](buildcraftfactory:block/tank)"
     ]
   }
 }

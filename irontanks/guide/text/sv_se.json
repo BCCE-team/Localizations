@@ -3,193 +3,173 @@
   "language": "sv_se",
   "pages": {
     "irontanks/block/copper_tank": [
-      "Mer utrymme för vätskorna som håller industrin igång.",
-      "En BuildCraft-kompatibel tank med en kapacitet på 27 hinkar (27 000 mB).",
-      "Använd tankuppgraderingar för att bevara den lagrade vätskan när du byter nivå.",
+      "Mer utrymme för de vätskor som håller industrin igång.",
+      "En tidig metalllagringsnivå, med 11 fler hinkar per block än standardtanken med 16 hinkar och BuildCraft hinkar.\n\nKapacitet: 27 hinkar (27,000 mB) per block.",
+      "Använd en matchande uppgradering på plats för att ändra en placerad tank utan att tömma den.",
       "Drift",
-      "Placera kompatibla tankar direkt ovanför eller under varandra för att bilda en lodrät vätskekolumn. BuildCraft-rör och maskiner kan anslutas direkt till tanken."
+      "Placera vanliga Iron Tanks direkt ovanför eller under varandra, eller kombinera dem med vanliga BuildCraft tankar, för att bilda en kolumn. Den totala kapaciteten är summan av de kompatibla tankarna. Intilliggande tankar på samma nivå förblir separata. Vätskor sjunker ner mot botten och gaser mot toppen. Olika vätskor blandas inte. Använd de vanliga BuildCraft hinkinteraktionerna, vätskerören och jämförarutgången. Själva tanken pumpar inte ut vätska genom ett rör; använd ett lämpligt extraktionsrör eller en annan maskin som dränerar den.",
+      "Erhålla och tillverka",
+      "Skapa en ny koppartank med en BuildCraft glastank som inmatningstank.\n\n<recipes_usages stack=\"irontanks:copper_tank\"/>",
+      "Uppgraderingar på plats",
+      "För en placerad tank, håll matchande uppgraderingsföremål och använd det på källtanken. Blocket sätts tillbaka på plats, delade blocktillståndsegenskaper och den lagrade vätskan kopieras, och den nya tanken balanserar sin kolumn. Ett uppgraderingsföremål förbrukas vid framgång i överlevnad; kreativa spelare behåller det. En felmatchad källtank konverteras inte. Detta skiljer sig från att tillverka en ny tank med ett tankföremål i tillverkningsnätet: använd en uppgradering på plats när det gäller att bevara vätskan som redan finns i ett placerat block.\n\n<chapter name=\"Uppgradera till denna tank\"/>\n\nUppgradering från glas- till koppartank: BuildCraft Glastank (16 hinkar) -> Koppartank (27 hinkar).\n\n<recipes_usages stack=\"irontanks:glass_copper_upgrade\"/>\n\n<chapter name=\"Uppgradering från denna tank\"/>\n\nUppgradering från koppar- till järntank: Koppartank (27 hinkar) -> Järntank (32 hinkar).\n\n<recipes_usages stack=\"irontanks:copper_iron_upgrade\"/>\n\nUppgradering från koppar- till silvertank: Koppartank (27 hinkar) -> Silvertank (43 hinkar).\n\n<recipes_usages stack=\"irontanks:copper_silver_upgrade\"/>",
+      "Relaterade tankar",
+      "[Vätsketank](buildcraftfactory:block/tank)\n\n[Järntank](irontanks:block/iron_tank)\n\n[Silvertank](irontanks:block/silver_tank)"
     ],
     "irontanks/block/iron_tank": [
-      "Mer utrymme för vätskorna som håller industrin igång.",
-      "En BuildCraft-kompatibel tank med en kapacitet på 32 hinkar (32 000 mB).",
-      "Använd tankuppgraderingar för att bevara den lagrade vätskan när du byter nivå.",
+      "Mer utrymme för de vätskor som håller industrin igång.",
+      "En grundläggande järnlagringsnivå. Dess två vägar från glas eller koppar ger ett val av material och progression.\n\nKapacitet: 32 hinkar (32,000 mB) per block.",
+      "Använd en matchande uppgradering på plats för att ändra en placerad tank utan att tömma den.",
       "Drift",
-      "Placera kompatibla tankar direkt ovanför eller under varandra för att bilda en lodrät vätskekolumn. BuildCraft-rör och maskiner kan anslutas direkt till tanken."
+      "Placera vanliga Iron Tanks direkt ovanför eller under varandra, eller kombinera dem med vanliga BuildCraft tankar, för att bilda en kolumn. Den totala kapaciteten är summan av de kompatibla tankarna. Intilliggande tankar på samma nivå förblir separata. Vätskor sjunker mot botten och gaser mot toppen. Olika vätskor blandas inte. Använd de vanliga BuildCraft hinkinteraktionerna, vätskerören och jämförarutgången. Själva tanken pumpar inte ut vätska genom ett rör; använd ett lämpligt extraktionsrör eller en annan maskin som dränerar den. En järntank under en koppartank bildar en 59-hinkkolonn när båda innehåller kompatibel vätska.",
+      "Erhålla och tillverka",
+      "Skapa en ny järntank med en koppartank som inmatningstank.\n\nSkapa en ny Järntank med en BuildCraft Glastank som inmatningstank.\n\nEtt separat tillverkningsrecept använder en Järntank för att skapa en Silvertank, men det finns inget Järn-till-Silver-uppgraderingsföremål på plats.\n\n<recipes_usages stack=\"irontanks:iron_tank\"/>",
+      "Uppgraderingar på plats",
+      "För en placerad tank, håll matchande uppgraderingsföremål och använd det på källtanken. Blocket sätts tillbaka på plats, delade blocktillståndsegenskaper och den lagrade vätskan kopieras, och den nya tanken balanserar sin kolumn. Ett uppgraderingsföremål förbrukas vid framgång i överlevnad; kreativa spelare behåller det. En felmatchad källtank konverteras inte. Detta skiljer sig från att tillverka en ny tank med ett tankföremål i tillverkningsnätet: använd en uppgradering på plats när det gäller att bevara vätskan som redan finns i ett placerat block.\n\n<chapter name=\"Uppgradera till denna tank\"/>\n\nUppgradering från Glas till Järntank: BuildCraft Glastank (16 hinkar) -> Järntank (32 hinkar).\n\n<recipes_usages stack=\"irontanks:glass_iron_upgrade\"/>\n\nUppgradering från koppar- till järntank: Koppartank (27 hinkar) -> Järntank (32 hinkar).\n\n<recipes_usages stack=\"irontanks:copper_iron_upgrade\"/>\n\n<chapter name=\"Uppgradering från denna tank\"/>\n\nUppgradering från Järn-till-Guldtank: Järntank (32 hinkar) -> Guldtank (48 hinkar).\n\n<recipes_usages stack=\"irontanks:iron_gold_upgrade\"/>",
+      "Relaterade tankar",
+      "[Vätsketank](buildcraftfactory:block/tank)\n\n[Koppartank](irontanks:block/copper_tank)\n\n[Guldtank](irontanks:block/gold_tank)\n\n[Silvertank](irontanks:block/silver_tank)"
     ],
     "irontanks/block/silver_tank": [
-      "Mer utrymme för vätskorna som håller industrin igång.",
-      "En BuildCraft-kompatibel tank med en kapacitet på 43 hinkar (43 000 mB).",
-      "Använd tankuppgraderingar för att bevara den lagrade vätskan när du byter nivå.",
+      "Mer utrymme för de vätskor som håller industrin igång.",
+      "Ett alternativ med högre kapacitet till järn före guld. Silverrecept kräver en kompatibel silvertacka från en annan mod.\n\nKapacitet: 43 hinkar (43,000 mB) per block.",
+      "Använd en matchande uppgradering på plats för att ändra en placerad tank utan att tömma den.",
       "Drift",
-      "Placera kompatibla tankar direkt ovanför eller under varandra för att bilda en lodrät vätskekolumn. BuildCraft-rör och maskiner kan anslutas direkt till tanken."
+      "Placera vanliga Iron Tanks direkt ovanför eller under varandra, eller kombinera dem med vanliga BuildCraft tankar, för att bilda en kolumn. Den totala kapaciteten är summan av de kompatibla tankarna. Intilliggande tankar på samma nivå förblir separata. Vätskor sjunker ner mot botten och gaser mot toppen. Olika vätskor blandas inte. Använd de vanliga BuildCraft hinkinteraktionerna, vätskerören och jämförarutgången. Själva tanken pumpar inte ut vätska genom ett rör; använd ett lämpligt extraktionsrör eller en annan maskin som dränerar den.",
+      "Erhålla och tillverka",
+      "Skapa en ny silvertank med en koppartank som inmatningstank.\n\nSkapa en ny silvertank med en järntank som inmatningstank.\n\nJärn till silver är endast tillgängligt som ett tillverkningsrecept. Det finns inget föremål för uppgradering från järn till silver på plats; uppgraderingen från koppar till silvertank är den väg som stöds på plats.\n\nMotsvarande metalltagg måste innehålla en tillgänglig ingrediens i ditt modpack för att receptet ska kunna användas.\n\n<recipes_usages stack=\"irontanks:silver_tank\"/>",
+      "Uppgraderingar på plats",
+      "För en placerad tank, håll matchande uppgraderingsföremål och använd det på källtanken. Blocket sätts tillbaka på plats, delade blocktillståndsegenskaper och den lagrade vätskan kopieras, och den nya tanken balanserar sin kolumn. Ett uppgraderingsföremål förbrukas vid framgång i överlevnad; kreativa spelare behåller det. En felmatchad källtank konverteras inte. Detta skiljer sig från att tillverka en ny tank med ett tankföremål i tillverkningsnätet: använd en uppgradering på plats när det gäller att bevara vätskan som redan finns i ett placerat block.\n\n<chapter name=\"Uppgradera till denna tank\"/>\n\nUppgradering från koppar- till silvertank: Koppartank (27 hinkar) -> Silvertank (43 hinkar).\n\n<recipes_usages stack=\"irontanks:copper_silver_upgrade\"/>\n\n<chapter name=\"Uppgradering från denna tank\"/>\n\nUppgradering från silver till guldtank: Silvertank (43 hinkar) -> Guldtank (48 hinkar).\n\n<recipes_usages stack=\"irontanks:silver_gold_upgrade\"/>",
+      "Relaterade tankar",
+      "[Koppartank](irontanks:block/copper_tank)\n\n[Guldtank](irontanks:block/gold_tank)\n\n[Järntank](irontanks:block/iron_tank)\n\n[Vätsketank](buildcraftfactory:block/tank)"
     ],
     "irontanks/block/gold_tank": [
-      "Mer utrymme för vätskorna som håller industrin igång.",
-      "En BuildCraft-kompatibel tank med en kapacitet på 48 hinkar (48 000 mB).",
-      "Använd tankuppgraderingar för att bevara den lagrade vätskan när du byter nivå.",
+      "Mer utrymme för de vätskor som håller industrin igång.",
+      "Nästa lagringsnivå efter järn eller silver, och den vanliga vägen till diamant.\n\nKapacitet: 48 hinkar (48,000 mB) per block.",
+      "Använd en matchande uppgradering på plats för att ändra en placerad tank utan att tömma den.",
       "Drift",
-      "Placera kompatibla tankar direkt ovanför eller under varandra för att bilda en lodrät vätskekolumn. BuildCraft-rör och maskiner kan anslutas direkt till tanken."
+      "Placera vanliga Iron Tanks direkt ovanför eller under varandra, eller kombinera dem med vanliga BuildCraft tankar, för att bilda en kolumn. Den totala kapaciteten är summan av de kompatibla tankarna. Intilliggande tankar på samma nivå förblir separata. Vätskor sjunker ner mot botten och gaser mot toppen. Olika vätskor blandas inte. Använd de vanliga BuildCraft hinkinteraktionerna, vätskerören och jämförarutgången. Själva tanken pumpar inte ut vätska genom ett rör; använd ett lämpligt extraktionsrör eller en annan maskin som dränerar den.",
+      "Erhålla och tillverka",
+      "Skapa en ny Guldtank med en Järntank som inmatningstank.\n\nSkapa en ny Guldtank med en Silvertank som inmatningstank.\n\n<recipes_usages stack=\"irontanks:gold_tank\"/>",
+      "Uppgraderingar på plats",
+      "För en placerad tank, håll matchande uppgraderingsföremål och använd det på källtanken. Blocket sätts tillbaka på plats, delade blocktillståndsegenskaper och den lagrade vätskan kopieras, och den nya tanken balanserar sin kolumn. Ett uppgraderingsföremål förbrukas vid framgång i överlevnad; kreativa spelare behåller det. En felmatchad källtank konverteras inte. Detta skiljer sig från att tillverka en ny tank med ett tankföremål i tillverkningsnätet: använd en uppgradering på plats när det gäller att bevara vätskan som redan finns i ett placerat block.\n\n<chapter name=\"Uppgradera till denna tank\"/>\n\nUppgradering från Järn-till-Guldtank: Järntank (32 hinkar) -> Guldtank (48 hinkar).\n\n<recipes_usages stack=\"irontanks:iron_gold_upgrade\"/>\n\nUppgradering från silver till guldtank: Silvertank (43 hinkar) -> Guldtank (48 hinkar).\n\n<recipes_usages stack=\"irontanks:silver_gold_upgrade\"/>\n\n<chapter name=\"Uppgradering från denna tank\"/>\n\nUppgradering från Guld till Diamanttank: Guldtank (48 hinkar) -> Diamanttank (64 hinkar).\n\n<recipes_usages stack=\"irontanks:gold_diamond_upgrade\"/>",
+      "Relaterade tankar",
+      "[Järntank](irontanks:block/iron_tank)\n\n[Silvertank](irontanks:block/silver_tank)\n\n[Diamanttank](irontanks:block/diamond_tank)\n\n[Vätsketank](buildcraftfactory:block/tank)"
     ],
     "irontanks/block/diamond_tank": [
-      "Mer utrymme för vätskorna som håller industrin igång.",
-      "En BuildCraft-kompatibel tank med en kapacitet på 64 hinkar (64 000 mB).",
-      "Använd tankuppgraderingar för att bevara den lagrade vätskan när du byter nivå.",
+      "Mer utrymme för de vätskor som håller industrin igång.",
+      "En lagringsnivå med 64 hinkar och tre uppgraderingsgrenar: explosionsmotstånd, smaragd eller aluminium.\n\nKapacitet: 64 hinkar (64,000 mB) per block.",
+      "Använd en matchande uppgradering på plats för att ändra en placerad tank utan att tömma den.",
       "Drift",
-      "Placera kompatibla tankar direkt ovanför eller under varandra för att bilda en lodrät vätskekolumn. BuildCraft-rör och maskiner kan anslutas direkt till tanken."
+      "Placera vanliga Iron Tanks direkt ovanför eller under varandra, eller kombinera dem med vanliga BuildCraft tankar, för att bilda en kolumn. Den totala kapaciteten är summan av de kompatibla tankarna. Intilliggande tankar på samma nivå förblir separata. Vätskor sjunker ner mot botten och gaser mot toppen. Olika vätskor blandas inte. Använd de vanliga BuildCraft hinkinteraktionerna, vätskerören och jämförarutgången. Själva tanken pumpar inte ut vätska genom ett rör; använd ett lämpligt extraktionsrör eller en annan maskin som dränerar den.",
+      "Erhålla och tillverka",
+      "Skapa en ny Diamanttank med en Guldtank som inmatningstank.\n\n<recipes_usages stack=\"irontanks:diamond_tank\"/>",
+      "Uppgraderingar på plats",
+      "För en placerad tank, håll matchande uppgraderingsföremål och använd det på källtanken. Blocket sätts tillbaka på plats, delade blocktillståndsegenskaper och den lagrade vätskan kopieras, och den nya tanken balanserar sin kolumn. Ett uppgraderingsföremål förbrukas vid framgång i överlevnad; kreativa spelare behåller det. En felmatchad källtank konverteras inte. Detta skiljer sig från att tillverka en ny tank med ett tankföremål i tillverkningsnätet: använd en uppgradering på plats när det gäller att bevara vätskan som redan finns i ett placerat block.\n\n<chapter name=\"Uppgradera till denna tank\"/>\n\nUppgradering från Guld till Diamanttank: Guldtank (48 hinkar) -> Diamanttank (64 hinkar).\n\n<recipes_usages stack=\"irontanks:gold_diamond_upgrade\"/>\n\n<chapter name=\"Uppgradering från denna tank\"/>\n\nUppgradering från Diamant till Obsidiantank: Diamanttank (64 hinkar) -> Obsidiantank (64 hinkar).\n\n<recipes_usages stack=\"irontanks:diamond_obsidian_upgrade\"/>\n\nUppgradering från Diamant till Smaragdtank: Diamanttank (64 hinkar) -> Smaragdtank (96 hinkar).\n\n<recipes_usages stack=\"irontanks:diamond_emerald_upgrade\"/>\n\nUppgradering från Diamant till Aluminiumtank: Diamanttank (64 hinkar) -> Aluminiumtank (96 hinkar).\n\n<recipes_usages stack=\"irontanks:diamond_aluminium_upgrade\"/>",
+      "Relaterade tankar",
+      "[Guldtank](irontanks:block/gold_tank)\n\n[Obsidiantank](irontanks:block/obsidian_tank)\n\n[Smaragdtank](irontanks:block/emerald_tank)\n\n[Aluminiumtank](irontanks:block/aluminium_tank)\n\n[Vätsketank](buildcraftfactory:block/tank)"
     ],
     "irontanks/block/obsidian_tank": [
-      "Mer utrymme för vätskorna som håller industrin igång.",
-      "En BuildCraft-kompatibel tank med en kapacitet på 64 hinkar (64 000 mB).",
-      "Använd tankuppgraderingar för att bevara den lagrade vätskan när du byter nivå.",
+      "Mer utrymme för de vätskor som håller industrin igång.",
+      "Ett alternativ till diamant med samma kapacitet och mycket större explosionsmotstånd. Den använder samma vätskemekanik som vanliga tankar.\n\nKapacitet: 64 hinkar (64,000 mB) per block.",
+      "Använd en matchande uppgradering på plats för att ändra en placerad tank utan att tömma den.",
       "Drift",
-      "Placera kompatibla tankar direkt ovanför eller under varandra för att bilda en lodrät vätskekolumn. BuildCraft-rör och maskiner kan anslutas direkt till tanken."
+      "Placera vanliga Iron Tanks direkt ovanför eller under varandra, eller kombinera dem med vanliga BuildCraft tankar, för att bilda en kolumn. Den totala kapaciteten är summan av de kompatibla tankarna. Intilliggande tankar på samma nivå förblir separata. Vätskor sjunker ner mot botten och gaser mot toppen. Olika vätskor blandas inte. Använd de vanliga BuildCraft hinkinteraktionerna, vätskerören och jämförarutgången. Själva tanken pumpar inte ut vätska genom ett rör; använd ett lämpligt extraktionsrör eller en annan maskin som dränerar den.",
+      "Erhålla och tillverka",
+      "Skapa en ny Obsidiantank med en Diamanttank som inmatningstank.\n\nVälj obsidian för explosionsmotstånd, inte för ytterligare vätskekapacitet. Diamant och obsidian rymmer vardera 64 hinkar.\n\n<recipes_usages stack=\"irontanks:obsidian_tank\"/>",
+      "Uppgraderingar på plats",
+      "För en placerad tank, håll matchande uppgraderingsföremål och använd det på källtanken. Blocket sätts tillbaka på plats, delade blocktillståndsegenskaper och den lagrade vätskan kopieras, och den nya tanken balanserar sin kolumn. Ett uppgraderingsföremål förbrukas vid framgång i överlevnad; kreativa spelare behåller det. En felmatchad källtank konverteras inte. Detta skiljer sig från att tillverka en ny tank med ett tankföremål i tillverkningsnätet: använd en uppgradering på plats när det gäller att bevara vätskan som redan finns i ett placerat block.\n\n<chapter name=\"Uppgradera till denna tank\"/>\n\nUppgradering från Diamant till Obsidiantank: Diamanttank (64 hinkar) -> Obsidiantank (64 hinkar).\n\n<recipes_usages stack=\"irontanks:diamond_obsidian_upgrade\"/>\n\nInga ytterligare uppgraderingar på plats finns för denna nivå.",
+      "Relaterade tankar",
+      "[Diamanttank](irontanks:block/diamond_tank)\n\n[Vätsketank](buildcraftfactory:block/tank)"
     ],
     "irontanks/block/emerald_tank": [
-      "Mer utrymme för vätskorna som håller industrin igång.",
-      "En BuildCraft-kompatibel tank med en kapacitet på 96 hinkar (96 000 mB).",
-      "Använd tankuppgraderingar för att bevara den lagrade vätskan när du byter nivå.",
+      "Mer utrymme för de vätskor som håller industrin igång.",
+      "En lagringsnivå med 96 hinkar och en väg från diamant till rostfritt stål.\n\nKapacitet: 96 hinkar (96,000 mB) per block.",
+      "Använd en matchande uppgradering på plats för att ändra en placerad tank utan att tömma den.",
       "Drift",
-      "Placera kompatibla tankar direkt ovanför eller under varandra för att bilda en lodrät vätskekolumn. BuildCraft-rör och maskiner kan anslutas direkt till tanken."
+      "Placera vanliga Iron Tanks direkt ovanför eller under varandra, eller kombinera dem med vanliga BuildCraft tankar, för att bilda en kolumn. Den totala kapaciteten är summan av de kompatibla tankarna. Intilliggande tankar på samma nivå förblir separata. Vätskor sjunker ner mot botten och gaser mot toppen. Olika vätskor blandas inte. Använd de vanliga BuildCraft hinkinteraktionerna, vätskerören och jämförarutgången. Själva tanken pumpar inte ut vätska genom ett rör; använd ett lämpligt extraktionsrör eller en annan maskin som dränerar den.",
+      "Erhålla och tillverka",
+      "Skapa en ny Smaragdtank med en Diamanttank som inmatningstank.\n\n<recipes_usages stack=\"irontanks:emerald_tank\"/>",
+      "Uppgraderingar på plats",
+      "För en placerad tank, håll matchande uppgraderingsföremål och använd det på källtanken. Blocket sätts tillbaka på plats, delade blocktillståndsegenskaper och den lagrade vätskan kopieras, och den nya tanken balanserar sin kolumn. Ett uppgraderingsföremål förbrukas vid framgång i överlevnad; kreativa spelare behåller det. En felmatchad källtank konverteras inte. Detta skiljer sig från att tillverka en ny tank med ett tankföremål i tillverkningsnätet: använd en uppgradering på plats när det gäller att bevara vätskan som redan finns i ett placerat block.\n\n<chapter name=\"Uppgradera till denna tank\"/>\n\nUppgradering från Diamant till Smaragdtank: Diamanttank (64 hinkar) -> Smaragdtank (96 hinkar).\n\n<recipes_usages stack=\"irontanks:diamond_emerald_upgrade\"/>\n\n<chapter name=\"Uppgradering från denna tank\"/>\n\nUppgradering från Smaragd till Rostfritt Ståltank: Smaragdtank (96 hinkar) -> Rostfritt Ståltank (128 hinkar).\n\n<recipes_usages stack=\"irontanks:emerald_stainlesssteel_upgrade\"/>",
+      "Relaterade tankar",
+      "[Diamanttank](irontanks:block/diamond_tank)\n\n[Tank av rostfritt stål](irontanks:block/stainlesssteel_tank)\n\n[Vätsketank](buildcraftfactory:block/tank)"
     ],
     "irontanks/block/aluminium_tank": [
-      "Mer utrymme för vätskorna som håller industrin igång.",
-      "En BuildCraft-kompatibel tank med en kapacitet på 96 hinkar (96 000 mB).",
-      "Använd tankuppgraderingar för att bevara den lagrade vätskan när du byter nivå.",
+      "Mer utrymme för de vätskor som håller industrin igång.",
+      "Ett alternativ till smaragd med samma kapacitet. Dess recept kräver ett kompatibelt aluminiumtackor.\n\nKapacitet: 96 hinkar (96,000 mB) per block.",
+      "Använd en matchande uppgradering på plats för att ändra en placerad tank utan att tömma den.",
       "Drift",
-      "Placera kompatibla tankar direkt ovanför eller under varandra för att bilda en lodrät vätskekolumn. BuildCraft-rör och maskiner kan anslutas direkt till tanken."
+      "Placera vanliga Iron Tanks direkt ovanför eller under varandra, eller kombinera dem med vanliga BuildCraft tankar, för att bilda en kolumn. Den totala kapaciteten är summan av de kompatibla tankarna. Intilliggande tankar på samma nivå förblir separata. Vätskor sjunker ner mot botten och gaser mot toppen. Olika vätskor blandas inte. Använd de vanliga BuildCraft hinkinteraktionerna, vätskerören och jämförarutgången. Själva tanken pumpar inte ut vätska genom ett rör; använd ett lämpligt extraktionsrör eller en annan maskin som dränerar den.",
+      "Erhålla och tillverka",
+      "Skapa en ny aluminiumtank med en diamanttank som inmatningstank.\n\nMotsvarande metalltagg måste innehålla en tillgänglig ingrediens i ditt modpack för att receptet ska kunna användas.\n\n<recipes_usages stack=\"irontanks:aluminium_tank\"/>",
+      "Uppgraderingar på plats",
+      "För en placerad tank, håll matchande uppgraderingsföremål och använd det på källtanken. Blocket sätts tillbaka på plats, delade blocktillståndsegenskaper och den lagrade vätskan kopieras, och den nya tanken balanserar sin kolumn. Ett uppgraderingsföremål förbrukas vid framgång i överlevnad; kreativa spelare behåller det. En felmatchad källtank konverteras inte. Detta skiljer sig från att tillverka en ny tank med ett tankföremål i tillverkningsnätet: använd en uppgradering på plats när det gäller att bevara vätskan som redan finns i ett placerat block.\n\n<chapter name=\"Uppgradera till denna tank\"/>\n\nUppgradering från Diamant till Aluminiumtank: Diamanttank (64 hinkar) -> Aluminiumtank (96 hinkar).\n\n<recipes_usages stack=\"irontanks:diamond_aluminium_upgrade\"/>\n\n<chapter name=\"Uppgradering från denna tank\"/>\n\nUppgradering från aluminium till rostfri ståltank: Aluminiumtank (96 hinkar) -> Rostfri ståltank (128 hinkar).\n\n<recipes_usages stack=\"irontanks:aluminium_stainlesssteel_upgrade\"/>",
+      "Relaterade tankar",
+      "[Diamanttank](irontanks:block/diamond_tank)\n\n[Tank av rostfritt stål](irontanks:block/stainlesssteel_tank)\n\n[Vätsketank](buildcraftfactory:block/tank)"
     ],
     "irontanks/block/stainlesssteel_tank": [
-      "Mer utrymme för vätskorna som håller industrin igång.",
-      "En BuildCraft-kompatibel tank med en kapacitet på 128 hinkar (128 000 mB).",
-      "Använd tankuppgraderingar för att bevara den lagrade vätskan när du byter nivå.",
+      "Mer utrymme för de vätskor som håller industrin igång.",
+      "En 128-hinknivå som kan erhållas från smaragd eller aluminium och leder till titan. Dess recept kräver ett kompatibelt rostfritt ståltackor.\n\nKapacitet: 128 hinkar (128,000 mB) per block.",
+      "Använd en matchande uppgradering på plats för att ändra en placerad tank utan att tömma den.",
       "Drift",
-      "Placera kompatibla tankar direkt ovanför eller under varandra för att bilda en lodrät vätskekolumn. BuildCraft-rör och maskiner kan anslutas direkt till tanken."
+      "Placera vanliga Iron Tanks direkt ovanför eller under varandra, eller kombinera dem med vanliga BuildCraft tankar, för att bilda en kolumn. Den totala kapaciteten är summan av de kompatibla tankarna. Intilliggande tankar på samma nivå förblir separata. Vätskor sjunker ner mot botten och gaser mot toppen. Olika vätskor blandas inte. Använd de vanliga BuildCraft hinkinteraktionerna, vätskerören och jämförarutgången. Själva tanken pumpar inte ut vätska genom ett rör; använd ett lämpligt extraktionsrör eller en annan maskin som dränerar den.",
+      "Erhålla och tillverka",
+      "Skapa en ny rostfri ståltank med en aluminiumtank som inmatningstank.\n\nSkapa en ny rostfri ståltank med en smaragdtank som inmatningstank.\n\nMotsvarande metalltagg måste innehålla en tillgänglig ingrediens i ditt modpack för att receptet ska kunna användas.\n\n<recipes_usages stack=\"irontanks:stainlesssteel_tank\"/>",
+      "Uppgraderingar på plats",
+      "För en placerad tank, håll matchande uppgraderingsföremål och använd det på källtanken. Blocket sätts tillbaka på plats, delade blocktillståndsegenskaper och den lagrade vätskan kopieras, och den nya tanken balanserar sin kolumn. Ett uppgraderingsföremål förbrukas vid framgång i överlevnad; kreativa spelare behåller det. En felmatchad källtank konverteras inte. Detta skiljer sig från att tillverka en ny tank med ett tankföremål i tillverkningsnätet: använd en uppgradering på plats när det gäller att bevara vätskan som redan finns i ett placerat block.\n\n<chapter name=\"Uppgradera till denna tank\"/>\n\nUppgradering från Smaragd till Rostfritt Ståltank: Smaragdtank (96 hinkar) -> Rostfritt Ståltank (128 hinkar).\n\n<recipes_usages stack=\"irontanks:emerald_stainlesssteel_upgrade\"/>\n\nUppgradering från aluminium till rostfri ståltank: Aluminiumtank (96 hinkar) -> Rostfri ståltank (128 hinkar).\n\n<recipes_usages stack=\"irontanks:aluminium_stainlesssteel_upgrade\"/>\n\n<chapter name=\"Uppgradering från denna tank\"/>\n\nUppgradering från rostfritt stål till titantank: Tank i rostfritt stål (128 hinkar) -> Titantank (256 hinkar).\n\n<recipes_usages stack=\"irontanks:stainlesssteel_titanium_upgrade\"/>",
+      "Relaterade tankar",
+      "[Smaragdtank](irontanks:block/emerald_tank)\n\n[Aluminiumtank](irontanks:block/aluminium_tank)\n\n[Titantank](irontanks:block/titanium_tank)\n\n[Vätsketank](buildcraftfactory:block/tank)"
     ],
     "irontanks/block/titanium_tank": [
-      "Mer utrymme för vätskorna som håller industrin igång.",
-      "En BuildCraft-kompatibel tank med en kapacitet på 256 hinkar (256 000 mB).",
-      "Använd tankuppgraderingar för att bevara den lagrade vätskan när du byter nivå.",
+      "Mer utrymme för de vätskor som håller industrin igång.",
+      "En lagringsnivå med 256 hinkar som leder till volframstål. Dess recept kräver en kompatibel titangöt.\n\nKapacitet: 256 hinkar (256,000 mB) per block.",
+      "Använd en matchande uppgradering på plats för att ändra en placerad tank utan att tömma den.",
       "Drift",
-      "Placera kompatibla tankar direkt ovanför eller under varandra för att bilda en lodrät vätskekolumn. BuildCraft-rör och maskiner kan anslutas direkt till tanken."
+      "Placera vanliga Iron Tanks direkt ovanför eller under varandra, eller kombinera dem med vanliga BuildCraft tankar, för att bilda en kolumn. Den totala kapaciteten är summan av de kompatibla tankarna. Intilliggande tankar på samma nivå förblir separata. Vätskor sjunker ner mot botten och gaser mot toppen. Olika vätskor blandas inte. Använd de vanliga BuildCraft hinkinteraktionerna, vätskerören och jämförarutgången. Själva tanken pumpar inte ut vätska genom ett rör; använd ett lämpligt extraktionsrör eller en annan maskin som dränerar den.",
+      "Erhålla och tillverka",
+      "Skapa en ny titantank med en tank i rostfritt stål som inmatningstank.\n\nMotsvarande metalltagg måste innehålla en tillgänglig ingrediens i ditt modpack för att receptet ska kunna användas.\n\n<recipes_usages stack=\"irontanks:titanium_tank\"/>",
+      "Uppgraderingar på plats",
+      "För en placerad tank, håll matchande uppgraderingsföremål och använd det på källtanken. Blocket sätts tillbaka på plats, delade blocktillståndsegenskaper och den lagrade vätskan kopieras, och den nya tanken balanserar sin kolumn. Ett uppgraderingsföremål förbrukas vid framgång i överlevnad; kreativa spelare behåller det. En felmatchad källtank konverteras inte. Detta skiljer sig från att tillverka en ny tank med ett tankföremål i tillverkningsnätet: använd en uppgradering på plats när det gäller att bevara vätskan som redan finns i ett placerat block.\n\n<chapter name=\"Uppgradera till denna tank\"/>\n\nUppgradering från rostfritt stål till titantank: Tank i rostfritt stål (128 hinkar) -> Titantank (256 hinkar).\n\n<recipes_usages stack=\"irontanks:stainlesssteel_titanium_upgrade\"/>\n\n<chapter name=\"Uppgradering från denna tank\"/>\n\nUppgradering från titan till volframstål: Titantank (256 hinkar) -> Volframstålstank (512 hinkar).\n\n<recipes_usages stack=\"irontanks:titanium_tungstensteel_upgrade\"/>",
+      "Relaterade tankar",
+      "[Tank av rostfritt stål](irontanks:block/stainlesssteel_tank)\n\n[Volframståltank](irontanks:block/tungstensteel_tank)\n\n[Vätsketank](buildcraftfactory:block/tank)"
     ],
     "irontanks/block/tungstensteel_tank": [
-      "Mer utrymme för vätskorna som håller industrin igång.",
-      "En BuildCraft-kompatibel tank med en kapacitet på 512 hinkar (512 000 mB).",
-      "Använd tankuppgraderingar för att bevara den lagrade vätskan när du byter nivå.",
+      "Mer utrymme för de vätskor som håller industrin igång.",
+      "Den största vanliga tanknivån. Dess recept kräver en kompatibel volframstålgöt.\n\nKapacitet: 512 hinkar (512,000 mB) per block.",
+      "Använd en matchande uppgradering på plats för att ändra en placerad tank utan att tömma den.",
       "Drift",
-      "Placera kompatibla tankar direkt ovanför eller under varandra för att bilda en lodrät vätskekolumn. BuildCraft-rör och maskiner kan anslutas direkt till tanken."
+      "Placera vanliga Iron Tanks direkt ovanför eller under varandra, eller kombinera dem med vanliga BuildCraft tankar, för att bilda en kolumn. Den totala kapaciteten är summan av de kompatibla tankarna. Intilliggande tankar på samma nivå förblir separata. Vätskor sjunker ner mot botten och gaser mot toppen. Olika vätskor blandas inte. Använd de vanliga BuildCraft hinkinteraktionerna, vätskerören och jämförarutgången. Själva tanken pumpar inte ut vätska genom ett rör; använd ett lämpligt extraktionsrör eller en annan maskin som dränerar den.",
+      "Erhålla och tillverka",
+      "Skapa en ny volframstålstank med en titantank som inmatningstank.\n\nMotsvarande metalltagg måste innehålla en tillgänglig ingrediens i ditt modpack för att receptet ska kunna användas.\n\n<recipes_usages stack=\"irontanks:tungstensteel_tank\"/>",
+      "Uppgraderingar på plats",
+      "För en placerad tank, håll matchande uppgraderingsföremål och använd det på källtanken. Blocket sätts tillbaka på plats, delade blocktillståndsegenskaper och den lagrade vätskan kopieras, och den nya tanken balanserar sin kolumn. Ett uppgraderingsföremål förbrukas vid framgång i överlevnad; kreativa spelare behåller det. En felmatchad källtank konverteras inte. Detta skiljer sig från att tillverka en ny tank med ett tankföremål i tillverkningsnätet: använd en uppgradering på plats när det gäller att bevara vätskan som redan finns i ett placerat block.\n\n<chapter name=\"Uppgradera till denna tank\"/>\n\nUppgradering från titan till volframstål: Titantank (256 hinkar) -> Volframstålstank (512 hinkar).\n\n<recipes_usages stack=\"irontanks:titanium_tungstensteel_upgrade\"/>\n\nInga ytterligare uppgraderingar på plats finns för denna nivå.",
+      "Relaterade tankar",
+      "[Titantank](irontanks:block/titanium_tank)\n\n[Vätsketank](buildcraftfactory:block/tank)"
     ],
     "irontanks/block/void_tank": [
-      "Gör dig av med vätskor som du inte behöver.",
-      "En kompakt kasseringstank som kontinuerligt förstör upp till 80 mB lagrad vätska per tick.",
-      "Anslut ett vätskerör eller en kompatibel tank för att föra in vätskan.",
+      "Mer utrymme för de vätskor som håller industrin igång.",
+      "En avfallstank, inte en uppgradering för lagring. Den har en buffert på 8 hink (8,000 mB) och förstör upp till 80 mB av sin egen lagrade vätska per tick.",
+      "Denna specialtank har ingen uppgraderingsväg på plats och kan inte ansluta till en tankkolumn.",
       "Drift",
-      "Den kan ansluta vertikalt till kompatibla tankar. Vätska som når tanken raderas; använd den inte för värdefulla vätskor."
+      "Anslut ett vätskerör eller fyll tanken direkt. Vid 20 tick per sekund kan den förstöra högst 1,600 mB per sekund; en snabbare inmatning kan fylla dess buffert och backa upp röret. Tomtanken kan inte ansluta vanliga eller specialtankar till en delad vätskekolumn. Den raderar bara sitt eget innehåll, aldrig innehållet i en intilliggande tank. Förvara värdefulla vätskor på en separat linje.",
+      "Erhålla och tillverka",
+      "Skapa från en vanlig BuildCraft glastank, glas, svart färgämne och redstone-damm.\n\n<recipes_usages stack=\"irontanks:void_tank\"/>",
+      "Uppgraderingar på plats",
+      "Inga uppgraderingsföremål på plats finns för denna tank.",
+      "Relaterade tankar",
+      "[Vätsketank](buildcraftfactory:block/tank)"
     ],
     "irontanks/block/creative_tank": [
-      "En outtömlig vätskekälla för kreativt läge.",
-      "En tank för kreativt läge. När den väl fyllts med en vätska kan den tappas obegränsat utan att den lagrade mängden minskar.",
-      "Fyll tanken med den vätska du vill producera och anslut ett kompatibelt vätskerör.",
+      "Mer utrymme för de vätskor som håller industrin igång.",
+      "En kreativ källa med en 1-hink (1,000 mB) buffert. Den tillför den konfigurerade vätskan upprepade gånger utan att förbruka den lagrade mängden.",
+      "Denna specialtank har ingen uppgraderingsväg på plats och kan inte ansluta till en tankkolumn.",
       "Drift",
-      "Den kreativa tanken kan inte kopplas ihop lodrätt med andra tankar."
-    ],
-    "irontanks/item/glass_copper_upgrade": [
-      "Byt tank utan att tömma den.",
-      "Uppgraderar en glastank från BuildCraft till en koppartank utan att förlora innehållet.",
-      "Använd uppgraderingsföremålet på den tank som ska bytas ut.",
-      "Bevarande av vätska",
-      "Tankens innehåll bevaras när blocket uppgraderas. Uppgraderingsföremålet förbrukas vid bytet."
-    ],
-    "irontanks/item/glass_iron_upgrade": [
-      "Byt tank utan att tömma den.",
-      "Uppgraderar en glastank från BuildCraft till en järntank utan att förlora innehållet.",
-      "Använd uppgraderingsföremålet på den tank som ska bytas ut.",
-      "Bevarande av vätska",
-      "Tankens innehåll bevaras när blocket uppgraderas. Uppgraderingsföremålet förbrukas vid bytet."
-    ],
-    "irontanks/item/copper_iron_upgrade": [
-      "Byt tank utan att tömma den.",
-      "Uppgraderar en koppartank till en järntank utan att förlora innehållet.",
-      "Använd uppgraderingsföremålet på den tank som ska bytas ut.",
-      "Bevarande av vätska",
-      "Tankens innehåll bevaras när blocket uppgraderas. Uppgraderingsföremålet förbrukas vid bytet."
-    ],
-    "irontanks/item/copper_silver_upgrade": [
-      "Byt tank utan att tömma den.",
-      "Uppgraderar en koppartank till en silvertank utan att förlora innehållet.",
-      "Använd uppgraderingsföremålet på den tank som ska bytas ut.",
-      "Bevarande av vätska",
-      "Tankens innehåll bevaras när blocket uppgraderas. Uppgraderingsföremålet förbrukas vid bytet."
-    ],
-    "irontanks/item/iron_gold_upgrade": [
-      "Byt tank utan att tömma den.",
-      "Uppgraderar en järntank till en guldtank utan att förlora innehållet.",
-      "Använd uppgraderingsföremålet på den tank som ska bytas ut.",
-      "Bevarande av vätska",
-      "Tankens innehåll bevaras när blocket uppgraderas. Uppgraderingsföremålet förbrukas vid bytet."
-    ],
-    "irontanks/item/silver_gold_upgrade": [
-      "Byt tank utan att tömma den.",
-      "Uppgraderar en silvertank till en guldtank utan att förlora innehållet.",
-      "Använd uppgraderingsföremålet på den tank som ska bytas ut.",
-      "Bevarande av vätska",
-      "Tankens innehåll bevaras när blocket uppgraderas. Uppgraderingsföremålet förbrukas vid bytet."
-    ],
-    "irontanks/item/gold_diamond_upgrade": [
-      "Byt tank utan att tömma den.",
-      "Uppgraderar en guldtank till en diamanttank utan att förlora innehållet.",
-      "Använd uppgraderingsföremålet på den tank som ska bytas ut.",
-      "Bevarande av vätska",
-      "Tankens innehåll bevaras när blocket uppgraderas. Uppgraderingsföremålet förbrukas vid bytet."
-    ],
-    "irontanks/item/diamond_obsidian_upgrade": [
-      "Byt tank utan att tömma den.",
-      "Uppgraderar en diamanttank till en obsidiantank utan att förlora innehållet.",
-      "Använd uppgraderingsföremålet på den tank som ska bytas ut.",
-      "Bevarande av vätska",
-      "Tankens innehåll bevaras när blocket uppgraderas. Uppgraderingsföremålet förbrukas vid bytet."
-    ],
-    "irontanks/item/diamond_emerald_upgrade": [
-      "Byt tank utan att tömma den.",
-      "Uppgraderar en diamanttank till en smaragdtank utan att förlora innehållet.",
-      "Använd uppgraderingsföremålet på den tank som ska bytas ut.",
-      "Bevarande av vätska",
-      "Tankens innehåll bevaras när blocket uppgraderas. Uppgraderingsföremålet förbrukas vid bytet."
-    ],
-    "irontanks/item/diamond_aluminium_upgrade": [
-      "Byt tank utan att tömma den.",
-      "Uppgraderar en diamanttank till en aluminiumtank utan att förlora innehållet.",
-      "Använd uppgraderingsföremålet på den tank som ska bytas ut.",
-      "Bevarande av vätska",
-      "Tankens innehåll bevaras när blocket uppgraderas. Uppgraderingsföremålet förbrukas vid bytet."
-    ],
-    "irontanks/item/emerald_stainlesssteel_upgrade": [
-      "Byt tank utan att tömma den.",
-      "Uppgraderar en smaragdtank till en tank av rostfritt stål utan att förlora innehållet.",
-      "Använd uppgraderingsföremålet på den tank som ska bytas ut.",
-      "Bevarande av vätska",
-      "Tankens innehåll bevaras när blocket uppgraderas. Uppgraderingsföremålet förbrukas vid bytet."
-    ],
-    "irontanks/item/aluminium_stainlesssteel_upgrade": [
-      "Byt tank utan att tömma den.",
-      "Uppgraderar en aluminiumtank till en tank av rostfritt stål utan att förlora innehållet.",
-      "Använd uppgraderingsföremålet på den tank som ska bytas ut.",
-      "Bevarande av vätska",
-      "Tankens innehåll bevaras när blocket uppgraderas. Uppgraderingsföremålet förbrukas vid bytet."
-    ],
-    "irontanks/item/stainlesssteel_titanium_upgrade": [
-      "Byt tank utan att tömma den.",
-      "Uppgraderar en tank av rostfritt stål till en titantank utan att förlora innehållet.",
-      "Använd uppgraderingsföremålet på den tank som ska bytas ut.",
-      "Bevarande av vätska",
-      "Tankens innehåll bevaras när blocket uppgraderas. Uppgraderingsföremålet förbrukas vid bytet."
-    ],
-    "irontanks/item/titanium_tungstensteel_upgrade": [
-      "Byt tank utan att tömma den.",
-      "Uppgraderar en titantank till en volframståltank utan att förlora innehållet.",
-      "Använd uppgraderingsföremålet på den tank som ska bytas ut.",
-      "Bevarande av vätska",
-      "Tankens innehåll bevaras när blocket uppgraderas. Uppgraderingsföremålet förbrukas vid bytet."
+      "Fyll den med den vätska du vill tillföra och använd sedan ett lämpligt vätskeutdragningsrör eller en maskin som tömmer den. Upprepade tömningar returnerar vätska utan att minska den lagrade mängden. Den kreativa tanken ansluter inte till någon vertikal tankkolumn. Mängden som levereras per överföring begränsas fortfarande av tömningsbegäran och den lagrade bufferten; den tvingar inte in vätska i angränsande maskiner. Det finns inget recept för överlevnadsskapande eller uppgradering på plats för denna tank.",
+      "Erhålla och tillverka",
+      "Hämta blocket från det kreativa inventariet eller kommandona.",
+      "Uppgraderingar på plats",
+      "Inga uppgraderingsföremål på plats finns för denna tank.",
+      "Relaterade tankar",
+      "[Vätsketank](buildcraftfactory:block/tank)"
     ]
   }
 }

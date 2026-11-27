@@ -3,193 +3,173 @@
   "language": "no_no",
   "pages": {
     "irontanks/block/copper_tank": [
-      "En fin oppgradering fra den vanlige glasstanken.",
-      "BuildCraft-kompatibel væsketank som rommer 27 bøtter (27 000 mB) per blokk.",
-      "Oppgrader fra BuildCrafts glasstank. Deretter kan du gå videre til jern eller sølv.",
-      "Bruk",
-      "Sett kompatible tanker rett over hverandre for å koble dem sammen. Fyll og tøm med bøtter eller BuildCraft-væskerør."
+      "Mer plass til væskene som holder industrien i gang.",
+      "Et tidlig metalllagringslag, med 11 flere bøtter per blokk enn standardtanken med 16 bøtte BuildCraft.\n\nKapasitet: 27 bøtter (27,000 mB) per blokk.",
+      "Bruk en matchende oppgradering på stedet for å endre en plassert tank uten å tømme den.",
+      "Drift",
+      "Plasser vanlige Iron Tanks-tanker rett over eller under hverandre, eller kombiner dem med vanlige BuildCraft-tanker, for å danne en kolonne. Den totale kapasiteten er summen av de kompatible tankene. Tilstøtende tanker på samme nivå forblir separate. Væsker synker mot bunnen og gasser mot toppen. Ulike væsker blandes ikke. Bruk de vanlige BuildCraft-bøtteinteraksjonene, væskerørene og komparatorutgangen. Selve tanken pumper ikke væske ut gjennom et rør; bruk et passende ekstraksjonsrør eller en annen maskin som drenerer den.",
+      "Skaffing og håndverk",
+      "Lag en ny kobbertank ved å bruke en BuildCraft-glasstank som inntakstank.\n\n<recipes_usages stack=\"irontanks:copper_tank\"/>",
+      "Oppgraderinger på stedet",
+      "For en plassert tank, hold den matchende oppgraderingsgjenstanden og bruk den på kildetanken. Blokken settes tilbake på plass, delte blokktilstandsegenskaper og den lagrede væsken kopieres, og den nye tanken balanserer kolonnen sin. Én oppgraderingsgjenstand forbrukes ved suksess i overlevelse; kreative spillere beholder den. En uoverensstemmende kildetank konverteres ikke. Dette er forskjellig fra å lage en ny tank med en tankgjenstand i skapingsnettet: bruk en oppgradering på stedet når det gjelder å bevare væsken som allerede er i en plassert blokk.\n\n<chapter name=\"Oppgrader til denne tanken\"/>\n\nOppgradering fra glass til kobbertank: BuildCraft Glasstank (16 bøtter) -> Kobbertank (27 bøtter).\n\n<recipes_usages stack=\"irontanks:glass_copper_upgrade\"/>\n\n<chapter name=\"Oppgradering fra denne tanken\"/>\n\nOppgradering fra kobber til jerntank: Kobbertank (27 bøtter) -> Jerntank (32 bøtter).\n\n<recipes_usages stack=\"irontanks:copper_iron_upgrade\"/>\n\nOppgradering fra kobber til sølvtank: Kobbertank (27 bøtter) -> Sølvtank (43 bøtter).\n\n<recipes_usages stack=\"irontanks:copper_silver_upgrade\"/>",
+      "Relaterte tanker",
+      "[Tank](buildcraftfactory:block/tank)\n\n[Jerntank](irontanks:block/iron_tank)\n\n[Sølvtank](irontanks:block/silver_tank)"
     ],
     "irontanks/block/iron_tank": [
-      "Litt mer plass til neste prosjekt.",
-      "BuildCraft-kompatibel væsketank som rommer 32 bøtter (32 000 mB) per blokk.",
-      "Du kan oppgradere fra glass eller kobber. Neste trinn er gull.",
-      "Bruk",
-      "Sett kompatible tanker rett over hverandre for å koble dem sammen. Fyll og tøm med bøtter eller BuildCraft-væskerør."
+      "Mer plass til væskene som holder industrien i gang.",
+      "Et grunnleggende lagringslag for jern. De to rutene fra glass eller kobber gir et valg av materialer og progresjon.\n\nKapasitet: 32 bøtter (32,000 mB) per blokk.",
+      "Bruk en matchende oppgradering på stedet for å endre en plassert tank uten å tømme den.",
+      "Drift",
+      "Plasser vanlige Iron Tanks rett over eller under hverandre, eller kombiner dem med vanlige BuildCraft-tanker, for å danne en kolonne. Den totale kapasiteten er summen av de kompatible tankene. Tilstøtende tanker på samme nivå forblir separate. Væsker synker mot bunnen og gasser mot toppen. Ulike væsker blandes ikke. Bruk de vanlige BuildCraft-bøtteinteraksjonene, væskerørene og komparatorutgangen. Selve tanken pumper ikke væske ut gjennom et rør; bruk et passende ekstraksjonsrør eller en annen maskin som drenerer den. En jerntank under en kobbertank danner en 59-bøttekolonne når begge inneholder kompatibel væske.",
+      "Skaffing og håndverk",
+      "Lag en ny jerntank ved å bruke en kobbertank som inntakstank.\n\nLag en ny jerntank ved å bruke en BuildCraft glasstank som inndatatank.\n\nEn separat oppskrift bruker en jerntank til å lage en sølvtank, men det finnes ingen jern-til-sølv-oppgraderingsgjenstand på stedet.\n\n<recipes_usages stack=\"irontanks:iron_tank\"/>",
+      "Oppgraderinger på stedet",
+      "For en plassert tank, hold den matchende oppgraderingsgjenstanden og bruk den på kildetanken. Blokken settes tilbake på plass, delte blokktilstandsegenskaper og den lagrede væsken kopieres, og den nye tanken balanserer kolonnen sin. Én oppgraderingsgjenstand forbrukes ved suksess i overlevelse; kreative spillere beholder den. En uoverensstemmende kildetank konverteres ikke. Dette er forskjellig fra å lage en ny tank med en tankgjenstand i skapingsnettet: bruk en oppgradering på stedet når det gjelder å bevare væsken som allerede er i en plassert blokk.\n\n<chapter name=\"Oppgrader til denne tanken\"/>\n\nOppgradering fra glass til jerntank: BuildCraft glasstank (16 bøtter) -> jerntank (32 bøtter).\n\n<recipes_usages stack=\"irontanks:glass_iron_upgrade\"/>\n\nOppgradering fra kobber til jerntank: Kobbertank (27 bøtter) -> Jerntank (32 bøtter).\n\n<recipes_usages stack=\"irontanks:copper_iron_upgrade\"/>\n\n<chapter name=\"Oppgradering fra denne tanken\"/>\n\nOppgradering fra jern til gulltank: Jerntank (32 bøtter) -> gulltank (48 bøtter).\n\n<recipes_usages stack=\"irontanks:iron_gold_upgrade\"/>",
+      "Relaterte tanker",
+      "[Tank](buildcraftfactory:block/tank)\n\n[Kobbertank](irontanks:block/copper_tank)\n\n[Gulltank](irontanks:block/gold_tank)\n\n[Sølvtank](irontanks:block/silver_tank)"
     ],
     "irontanks/block/silver_tank": [
-      "Et alternativ til jern på veien mot gull.",
-      "BuildCraft-kompatibel væsketank som rommer 43 bøtter (43 000 mB) per blokk.",
-      "Oppgrader fra kobber. Denne varianten kan videre oppgraderes til gull.",
-      "Bruk",
-      "Sett kompatible tanker rett over hverandre for å koble dem sammen. Fyll og tøm med bøtter eller BuildCraft-væskerør."
+      "Mer plass til væskene som holder industrien i gang.",
+      "Et alternativ med høyere kapasitet til jern før gull. Sølvoppskrifter krever en kompatibel sølvbarre levert av en annen mod.\n\nKapasitet: 43 bøtter (43,000 mB) per blokk.",
+      "Bruk en matchende oppgradering på stedet for å endre en plassert tank uten å tømme den.",
+      "Drift",
+      "Plasser vanlige Iron Tanks-tanker rett over eller under hverandre, eller kombiner dem med vanlige BuildCraft-tanker, for å danne en kolonne. Den totale kapasiteten er summen av de kompatible tankene. Tilstøtende tanker på samme nivå forblir separate. Væsker synker mot bunnen og gasser mot toppen. Ulike væsker blandes ikke. Bruk de vanlige BuildCraft-bøtteinteraksjonene, væskerørene og komparatorutgangen. Selve tanken pumper ikke væske ut gjennom et rør; bruk et passende ekstraksjonsrør eller en annen maskin som drenerer den.",
+      "Skaffing og håndverk",
+      "Lag en ny sølvtank med en kobbertank som inntakstank.\n\nLag en ny sølvtank med en jerntank som inntakstank.\n\nJern til sølv er kun tilgjengelig som en oppskrift for å lage ting. Det finnes ingen jern til sølv-oppgraderingsgjenstand på stedet; kobber til sølvtank-oppgraderingen er den støttede ruten på stedet.\n\nDen tilhørende metallbrikken må inneholde en tilgjengelig ingrediens i modpakken din for at oppskriften skal kunne brukes.\n\n<recipes_usages stack=\"irontanks:silver_tank\"/>",
+      "Oppgraderinger på stedet",
+      "For en plassert tank, hold den matchende oppgraderingsgjenstanden og bruk den på kildetanken. Blokken settes tilbake på plass, delte blokktilstandsegenskaper og den lagrede væsken kopieres, og den nye tanken balanserer kolonnen sin. Én oppgraderingsgjenstand forbrukes ved suksess i overlevelse; kreative spillere beholder den. En uoverensstemmende kildetank konverteres ikke. Dette er forskjellig fra å lage en ny tank med en tankgjenstand i skapingsnettet: bruk en oppgradering på stedet når det gjelder å bevare væsken som allerede er i en plassert blokk.\n\n<chapter name=\"Oppgrader til denne tanken\"/>\n\nOppgradering fra kobber til sølvtank: Kobbertank (27 bøtter) -> Sølvtank (43 bøtter).\n\n<recipes_usages stack=\"irontanks:copper_silver_upgrade\"/>\n\n<chapter name=\"Oppgradering fra denne tanken\"/>\n\nOppgradering av sølv til gulltank: Sølvtank (43 bøtter) -> Gulltank (48 bøtter).\n\n<recipes_usages stack=\"irontanks:silver_gold_upgrade\"/>",
+      "Relaterte tanker",
+      "[Kobbertank](irontanks:block/copper_tank)\n\n[Gulltank](irontanks:block/gold_tank)\n\n[Jerntank](irontanks:block/iron_tank)\n\n[Tank](buildcraftfactory:block/tank)"
     ],
     "irontanks/block/gold_tank": [
-      "Når rørnettet trenger mer lagringsplass.",
-      "BuildCraft-kompatibel væsketank som rommer 48 bøtter (48 000 mB) per blokk.",
-      "Kan oppgraderes fra jern eller sølv. Neste trinn er diamant.",
-      "Bruk",
-      "Sett kompatible tanker rett over hverandre for å koble dem sammen. Fyll og tøm med bøtter eller BuildCraft-væskerør."
+      "Mer plass til væskene som holder industrien i gang.",
+      "Det neste lagringsnivået etter jern eller sølv, og den vanlige ruten til diamant.\n\nKapasitet: 48 bøtter (48,000 mB) per blokk.",
+      "Bruk en matchende oppgradering på stedet for å endre en plassert tank uten å tømme den.",
+      "Drift",
+      "Plasser vanlige Iron Tanks-tanker rett over eller under hverandre, eller kombiner dem med vanlige BuildCraft-tanker, for å danne en kolonne. Den totale kapasiteten er summen av de kompatible tankene. Tilstøtende tanker på samme nivå forblir separate. Væsker synker mot bunnen og gasser mot toppen. Ulike væsker blandes ikke. Bruk de vanlige BuildCraft-bøtteinteraksjonene, væskerørene og komparatorutgangen. Selve tanken pumper ikke væske ut gjennom et rør; bruk et passende ekstraksjonsrør eller en annen maskin som drenerer den.",
+      "Skaffing og håndverk",
+      "Lag en ny gulltank med en jerntank som inntakstank.\n\nLag en ny gulltank med en sølvtank som inntakstank.\n\n<recipes_usages stack=\"irontanks:gold_tank\"/>",
+      "Oppgraderinger på stedet",
+      "For en plassert tank, hold den matchende oppgraderingsgjenstanden og bruk den på kildetanken. Blokken settes tilbake på plass, delte blokktilstandsegenskaper og den lagrede væsken kopieres, og den nye tanken balanserer kolonnen sin. Én oppgraderingsgjenstand forbrukes ved suksess i overlevelse; kreative spillere beholder den. En uoverensstemmende kildetank konverteres ikke. Dette er forskjellig fra å lage en ny tank med en tankgjenstand i skapingsnettet: bruk en oppgradering på stedet når det gjelder å bevare væsken som allerede er i en plassert blokk.\n\n<chapter name=\"Oppgrader til denne tanken\"/>\n\nOppgradering fra jern til gulltank: Jerntank (32 bøtter) -> gulltank (48 bøtter).\n\n<recipes_usages stack=\"irontanks:iron_gold_upgrade\"/>\n\nOppgradering av sølv til gulltank: Sølvtank (43 bøtter) -> Gulltank (48 bøtter).\n\n<recipes_usages stack=\"irontanks:silver_gold_upgrade\"/>\n\n<chapter name=\"Oppgradering fra denne tanken\"/>\n\nOppgradering fra gull til diamanttank: Gulltank (48 bøtter) -> Diamanttank (64 bøtter).\n\n<recipes_usages stack=\"irontanks:gold_diamond_upgrade\"/>",
+      "Relaterte tanker",
+      "[Jerntank](irontanks:block/iron_tank)\n\n[Sølvtank](irontanks:block/silver_tank)\n\n[Diamanttank](irontanks:block/diamond_tank)\n\n[Tank](buildcraftfactory:block/tank)"
     ],
     "irontanks/block/diamond_tank": [
-      "God plass, med flere mulige oppgraderinger.",
-      "BuildCraft-kompatibel væsketank som rommer 64 bøtter (64 000 mB) per blokk.",
-      "Oppgrader fra gull. Velg deretter mellom obsidian, smaragd og aluminium.",
-      "Bruk",
-      "Sett kompatible tanker rett over hverandre for å koble dem sammen. Fyll og tøm med bøtter eller BuildCraft-væskerør."
+      "Mer plass til væskene som holder industrien i gang.",
+      "Et lagringsnivå med 64 bøtter og tre oppgraderingsgrener: eksplosjonsmotstand, smaragd eller aluminium.\n\nKapasitet: 64 bøtter (64,000 mB) per blokk.",
+      "Bruk en matchende oppgradering på stedet for å endre en plassert tank uten å tømme den.",
+      "Drift",
+      "Plasser vanlige Iron Tanks-tanker rett over eller under hverandre, eller kombiner dem med vanlige BuildCraft-tanker, for å danne en kolonne. Den totale kapasiteten er summen av de kompatible tankene. Tilstøtende tanker på samme nivå forblir separate. Væsker synker mot bunnen og gasser mot toppen. Ulike væsker blandes ikke. Bruk de vanlige BuildCraft-bøtteinteraksjonene, væskerørene og komparatorutgangen. Selve tanken pumper ikke væske ut gjennom et rør; bruk et passende ekstraksjonsrør eller en annen maskin som drenerer den.",
+      "Skaffing og håndverk",
+      "Lag en ny diamanttank med en gulltank som inntakstank.\n\n<recipes_usages stack=\"irontanks:diamond_tank\"/>",
+      "Oppgraderinger på stedet",
+      "For en plassert tank, hold den matchende oppgraderingsgjenstanden og bruk den på kildetanken. Blokken settes tilbake på plass, delte blokktilstandsegenskaper og den lagrede væsken kopieres, og den nye tanken balanserer kolonnen sin. Én oppgraderingsgjenstand forbrukes ved suksess i overlevelse; kreative spillere beholder den. En uoverensstemmende kildetank konverteres ikke. Dette er forskjellig fra å lage en ny tank med en tankgjenstand i skapingsnettet: bruk en oppgradering på stedet når det gjelder å bevare væsken som allerede er i en plassert blokk.\n\n<chapter name=\"Oppgrader til denne tanken\"/>\n\nOppgradering fra gull til diamanttank: Gulltank (48 bøtter) -> Diamanttank (64 bøtter).\n\n<recipes_usages stack=\"irontanks:gold_diamond_upgrade\"/>\n\n<chapter name=\"Oppgradering fra denne tanken\"/>\n\nOppgradering fra diamant til obsidiantank: Diamanttank (64 bøtter) -> Obsidiantank (64 bøtter).\n\n<recipes_usages stack=\"irontanks:diamond_obsidian_upgrade\"/>\n\nOppgradering fra diamant til smaragdtank: Diamanttank (64 bøtter) -> smaragdtank (96 bøtter).\n\n<recipes_usages stack=\"irontanks:diamond_emerald_upgrade\"/>\n\nOppgradering fra diamant til aluminiumtank: Diamanttank (64 bøtter) -> aluminiumtank (96 bøtter).\n\n<recipes_usages stack=\"irontanks:diamond_aluminium_upgrade\"/>",
+      "Relaterte tanker",
+      "[Gulltank](irontanks:block/gold_tank)\n\n[Obsidiantank](irontanks:block/obsidian_tank)\n\n[Smaragdtank](irontanks:block/emerald_tank)\n\n[Aluminiumstank](irontanks:block/aluminium_tank)\n\n[Tank](buildcraftfactory:block/tank)"
     ],
     "irontanks/block/obsidian_tank": [
-      "Samme kapasitet som diamant, langt bedre eksplosjonsvern.",
-      "BuildCraft-kompatibel væsketank som rommer 64 bøtter (64 000 mB) per blokk.",
-      "Tanktypen rommer like mye som diamant, men tåler eksplosjoner mye bedre.",
-      "Bruk",
-      "Tanken kobles til andre kompatible tanker og væskerør på vanlig måte. Den store fordelen er svært høy eksplosjonsmotstand."
+      "Mer plass til væskene som holder industrien i gang.",
+      "Et alternativ til diamant med samme kapasitet og mye større eksplosjonsmotstand. Den bruker samme fluidmekanikk som vanlige tanker.\n\nKapasitet: 64 bøtter (64,000 mB) per blokk.",
+      "Bruk en matchende oppgradering på stedet for å endre en plassert tank uten å tømme den.",
+      "Drift",
+      "Plasser vanlige Iron Tanks-tanker rett over eller under hverandre, eller kombiner dem med vanlige BuildCraft-tanker, for å danne en kolonne. Den totale kapasiteten er summen av de kompatible tankene. Tilstøtende tanker på samme nivå forblir separate. Væsker synker mot bunnen og gasser mot toppen. Ulike væsker blandes ikke. Bruk de vanlige BuildCraft-bøtteinteraksjonene, væskerørene og komparatorutgangen. Selve tanken pumper ikke væske ut gjennom et rør; bruk et passende ekstraksjonsrør eller en annen maskin som drenerer den.",
+      "Skaffing og håndverk",
+      "Lag en ny Obsidian-tank med en Diamant-tank som inntakstank.\n\nVelg obsidian for sprengningsmotstand, ikke for ekstra væskekapasitet. Diamant og obsidian har hver 64 bøtter.\n\n<recipes_usages stack=\"irontanks:obsidian_tank\"/>",
+      "Oppgraderinger på stedet",
+      "For en plassert tank, hold den matchende oppgraderingsgjenstanden og bruk den på kildetanken. Blokken settes tilbake på plass, delte blokktilstandsegenskaper og den lagrede væsken kopieres, og den nye tanken balanserer kolonnen sin. Én oppgraderingsgjenstand forbrukes ved suksess i overlevelse; kreative spillere beholder den. En uoverensstemmende kildetank konverteres ikke. Dette er forskjellig fra å lage en ny tank med en tankgjenstand i skapingsnettet: bruk en oppgradering på stedet når det gjelder å bevare væsken som allerede er i en plassert blokk.\n\n<chapter name=\"Oppgrader til denne tanken\"/>\n\nOppgradering fra diamant til obsidiantank: Diamanttank (64 bøtter) -> Obsidiantank (64 bøtter).\n\n<recipes_usages stack=\"irontanks:diamond_obsidian_upgrade\"/>\n\nIngen ytterligere oppgradering på stedet finnes for dette nivået.",
+      "Relaterte tanker",
+      "[Diamanttank](irontanks:block/diamond_tank)\n\n[Tank](buildcraftfactory:block/tank)"
     ],
     "irontanks/block/emerald_tank": [
-      "For anlegg som sluker store mengder væske.",
-      "BuildCraft-kompatibel væsketank som rommer 96 bøtter (96 000 mB) per blokk.",
-      "Oppgrader fra diamant, og gå videre til rustfritt stål når du trenger mer plass.",
-      "Bruk",
-      "Sett kompatible tanker rett over hverandre for å koble dem sammen. Fyll og tøm med bøtter eller BuildCraft-væskerør."
+      "Mer plass til væskene som holder industrien i gang.",
+      "Et lagringsnivå med 96 bøtter og én rute fra diamant til rustfritt stål.\n\nKapasitet: 96 bøtter (96,000 mB) per blokk.",
+      "Bruk en matchende oppgradering på stedet for å endre en plassert tank uten å tømme den.",
+      "Drift",
+      "Plasser vanlige Iron Tanks-tanker rett over eller under hverandre, eller kombiner dem med vanlige BuildCraft-tanker, for å danne en kolonne. Den totale kapasiteten er summen av de kompatible tankene. Tilstøtende tanker på samme nivå forblir separate. Væsker synker mot bunnen og gasser mot toppen. Ulike væsker blandes ikke. Bruk de vanlige BuildCraft-bøtteinteraksjonene, væskerørene og komparatorutgangen. Selve tanken pumper ikke væske ut gjennom et rør; bruk et passende ekstraksjonsrør eller en annen maskin som drenerer den.",
+      "Skaffing og håndverk",
+      "Lag en ny Smaragd-tank med en Diamant-tank som inntakstank.\n\n<recipes_usages stack=\"irontanks:emerald_tank\"/>",
+      "Oppgraderinger på stedet",
+      "For en plassert tank, hold den matchende oppgraderingsgjenstanden og bruk den på kildetanken. Blokken settes tilbake på plass, delte blokktilstandsegenskaper og den lagrede væsken kopieres, og den nye tanken balanserer kolonnen sin. Én oppgraderingsgjenstand forbrukes ved suksess i overlevelse; kreative spillere beholder den. En uoverensstemmende kildetank konverteres ikke. Dette er forskjellig fra å lage en ny tank med en tankgjenstand i skapingsnettet: bruk en oppgradering på stedet når det gjelder å bevare væsken som allerede er i en plassert blokk.\n\n<chapter name=\"Oppgrader til denne tanken\"/>\n\nOppgradering fra diamant til smaragdtank: Diamanttank (64 bøtter) -> smaragdtank (96 bøtter).\n\n<recipes_usages stack=\"irontanks:diamond_emerald_upgrade\"/>\n\n<chapter name=\"Oppgradering fra denne tanken\"/>\n\nOppgradering fra Smaragd til Rustfritt Stål-tank: Smaragd-tank (96 bøtter) -> Rustfritt Stål-tank (128 bøtter).\n\n<recipes_usages stack=\"irontanks:emerald_stainlesssteel_upgrade\"/>",
+      "Relaterte tanker",
+      "[Diamanttank](irontanks:block/diamond_tank)\n\n[Tank av rustfritt stål](irontanks:block/stainlesssteel_tank)\n\n[Tank](buildcraftfactory:block/tank)"
     ],
     "irontanks/block/aluminium_tank": [
-      "En annen vei videre fra diamanttanken.",
-      "BuildCraft-kompatibel væsketank som rommer 96 bøtter (96 000 mB) per blokk.",
-      "Oppgrader fra diamant. Neste steg er rustfritt stål.",
-      "Bruk",
-      "Sett kompatible tanker rett over hverandre for å koble dem sammen. Fyll og tøm med bøtter eller BuildCraft-væskerør."
+      "Mer plass til væskene som holder industrien i gang.",
+      "Et alternativ til smaragdfarget med samme kapasitet. Oppskriftene krever en kompatibel aluminiumsbarre.\n\nKapasitet: 96 bøtter (96,000 mB) per blokk.",
+      "Bruk en matchende oppgradering på stedet for å endre en plassert tank uten å tømme den.",
+      "Drift",
+      "Plasser vanlige Iron Tanks-tanker rett over eller under hverandre, eller kombiner dem med vanlige BuildCraft-tanker, for å danne en kolonne. Den totale kapasiteten er summen av de kompatible tankene. Tilstøtende tanker på samme nivå forblir separate. Væsker synker mot bunnen og gasser mot toppen. Ulike væsker blandes ikke. Bruk de vanlige BuildCraft-bøtteinteraksjonene, væskerørene og komparatorutgangen. Selve tanken pumper ikke væske ut gjennom et rør; bruk et passende ekstraksjonsrør eller en annen maskin som drenerer den.",
+      "Skaffing og håndverk",
+      "Lag en ny aluminiumstank med en diamanttank som inntakstank.\n\nDen tilhørende metallbrikken må inneholde en tilgjengelig ingrediens i modpakken din for at oppskriften skal kunne brukes.\n\n<recipes_usages stack=\"irontanks:aluminium_tank\"/>",
+      "Oppgraderinger på stedet",
+      "For en plassert tank, hold den matchende oppgraderingsgjenstanden og bruk den på kildetanken. Blokken settes tilbake på plass, delte blokktilstandsegenskaper og den lagrede væsken kopieres, og den nye tanken balanserer kolonnen sin. Én oppgraderingsgjenstand forbrukes ved suksess i overlevelse; kreative spillere beholder den. En uoverensstemmende kildetank konverteres ikke. Dette er forskjellig fra å lage en ny tank med en tankgjenstand i skapingsnettet: bruk en oppgradering på stedet når det gjelder å bevare væsken som allerede er i en plassert blokk.\n\n<chapter name=\"Oppgrader til denne tanken\"/>\n\nOppgradering fra diamant til aluminiumtank: Diamanttank (64 bøtter) -> aluminiumtank (96 bøtter).\n\n<recipes_usages stack=\"irontanks:diamond_aluminium_upgrade\"/>\n\n<chapter name=\"Oppgradering fra denne tanken\"/>\n\nOppgradering fra aluminium til rustfritt ståltank: Aluminiumstank (96 bøtter) -> Tank i rustfritt stål (128 bøtter).\n\n<recipes_usages stack=\"irontanks:aluminium_stainlesssteel_upgrade\"/>",
+      "Relaterte tanker",
+      "[Diamanttank](irontanks:block/diamond_tank)\n\n[Tank av rustfritt stål](irontanks:block/stainlesssteel_tank)\n\n[Tank](buildcraftfactory:block/tank)"
     ],
     "irontanks/block/stainlesssteel_tank": [
-      "Stor tank for store væskesystemer.",
-      "BuildCraft-kompatibel væsketank som rommer 128 bøtter (128 000 mB) per blokk.",
-      "Oppgrader fra smaragd eller aluminium. Kan senere bli en titantank.",
-      "Bruk",
-      "Sett kompatible tanker rett over hverandre for å koble dem sammen. Fyll og tøm med bøtter eller BuildCraft-væskerør."
+      "Mer plass til væskene som holder industrien i gang.",
+      "Et 128-bøttelag som kan fås fra smaragdfarget eller aluminium og fører til titan. Oppskriftene krever en kompatibel rustfritt stålbarre.\n\nKapasitet: 128 bøtter (128,000 mB) per blokk.",
+      "Bruk en matchende oppgradering på stedet for å endre en plassert tank uten å tømme den.",
+      "Drift",
+      "Plasser vanlige Iron Tanks-tanker rett over eller under hverandre, eller kombiner dem med vanlige BuildCraft-tanker, for å danne en kolonne. Den totale kapasiteten er summen av de kompatible tankene. Tilstøtende tanker på samme nivå forblir separate. Væsker synker mot bunnen og gasser mot toppen. Ulike væsker blandes ikke. Bruk de vanlige BuildCraft-bøtteinteraksjonene, væskerørene og komparatorutgangen. Selve tanken pumper ikke væske ut gjennom et rør; bruk et passende ekstraksjonsrør eller en annen maskin som drenerer den.",
+      "Skaffing og håndverk",
+      "Lag en ny tank i rustfritt stål med en aluminiumstank som inntakstank.\n\nLag en ny tank i rustfritt stål med en smaragdtank som inntakstank.\n\nDen tilhørende metallbrikken må inneholde en tilgjengelig ingrediens i modpakken din for at oppskriften skal kunne brukes.\n\n<recipes_usages stack=\"irontanks:stainlesssteel_tank\"/>",
+      "Oppgraderinger på stedet",
+      "For en plassert tank, hold den matchende oppgraderingsgjenstanden og bruk den på kildetanken. Blokken settes tilbake på plass, delte blokktilstandsegenskaper og den lagrede væsken kopieres, og den nye tanken balanserer kolonnen sin. Én oppgraderingsgjenstand forbrukes ved suksess i overlevelse; kreative spillere beholder den. En uoverensstemmende kildetank konverteres ikke. Dette er forskjellig fra å lage en ny tank med en tankgjenstand i skapingsnettet: bruk en oppgradering på stedet når det gjelder å bevare væsken som allerede er i en plassert blokk.\n\n<chapter name=\"Oppgrader til denne tanken\"/>\n\nOppgradering fra Smaragd til Rustfritt Stål-tank: Smaragd-tank (96 bøtter) -> Rustfritt Stål-tank (128 bøtter).\n\n<recipes_usages stack=\"irontanks:emerald_stainlesssteel_upgrade\"/>\n\nOppgradering fra aluminium til rustfritt ståltank: Aluminiumstank (96 bøtter) -> Tank i rustfritt stål (128 bøtter).\n\n<recipes_usages stack=\"irontanks:aluminium_stainlesssteel_upgrade\"/>\n\n<chapter name=\"Oppgradering fra denne tanken\"/>\n\nOppgradering fra rustfritt stål til titantank: Tank i rustfritt stål (128 bøtter) -> Titantank (256 bøtter).\n\n<recipes_usages stack=\"irontanks:stainlesssteel_titanium_upgrade\"/>",
+      "Relaterte tanker",
+      "[Smaragdtank](irontanks:block/emerald_tank)\n\n[Aluminiumstank](irontanks:block/aluminium_tank)\n\n[Titantank](irontanks:block/titanium_tank)\n\n[Tank](buildcraftfactory:block/tank)"
     ],
     "irontanks/block/titanium_tank": [
-      "Et stort steg opp i lagringskapasitet.",
-      "BuildCraft-kompatibel væsketank som rommer 256 bøtter (256 000 mB) per blokk.",
-      "Oppgrader fra rustfritt stål. Neste trinn er wolframstål.",
-      "Bruk",
-      "Sett kompatible tanker rett over hverandre for å koble dem sammen. Fyll og tøm med bøtter eller BuildCraft-væskerør."
+      "Mer plass til væskene som holder industrien i gang.",
+      "Et lagringsnivå med 256 bøtter som fører til wolframstål. Oppskriftene krever en kompatibel titanbarre.\n\nKapasitet: 256 bøtter (256,000 mB) per blokk.",
+      "Bruk en matchende oppgradering på stedet for å endre en plassert tank uten å tømme den.",
+      "Drift",
+      "Plasser vanlige Iron Tanks-tanker rett over eller under hverandre, eller kombiner dem med vanlige BuildCraft-tanker, for å danne en kolonne. Den totale kapasiteten er summen av de kompatible tankene. Tilstøtende tanker på samme nivå forblir separate. Væsker synker mot bunnen og gasser mot toppen. Ulike væsker blandes ikke. Bruk de vanlige BuildCraft-bøtteinteraksjonene, væskerørene og komparatorutgangen. Selve tanken pumper ikke væske ut gjennom et rør; bruk et passende ekstraksjonsrør eller en annen maskin som drenerer den.",
+      "Skaffing og håndverk",
+      "Lag en ny titantank med en tank i rustfritt stål som inntakstank.\n\nDen tilhørende metallbrikken må inneholde en tilgjengelig ingrediens i modpakken din for at oppskriften skal kunne brukes.\n\n<recipes_usages stack=\"irontanks:titanium_tank\"/>",
+      "Oppgraderinger på stedet",
+      "For en plassert tank, hold den matchende oppgraderingsgjenstanden og bruk den på kildetanken. Blokken settes tilbake på plass, delte blokktilstandsegenskaper og den lagrede væsken kopieres, og den nye tanken balanserer kolonnen sin. Én oppgraderingsgjenstand forbrukes ved suksess i overlevelse; kreative spillere beholder den. En uoverensstemmende kildetank konverteres ikke. Dette er forskjellig fra å lage en ny tank med en tankgjenstand i skapingsnettet: bruk en oppgradering på stedet når det gjelder å bevare væsken som allerede er i en plassert blokk.\n\n<chapter name=\"Oppgrader til denne tanken\"/>\n\nOppgradering fra rustfritt stål til titantank: Tank i rustfritt stål (128 bøtter) -> Titantank (256 bøtter).\n\n<recipes_usages stack=\"irontanks:stainlesssteel_titanium_upgrade\"/>\n\n<chapter name=\"Oppgradering fra denne tanken\"/>\n\nOppgradering fra titan til wolframståltank: Titantank (256 bøtter) -> Wolframståltank (512 bøtter).\n\n<recipes_usages stack=\"irontanks:titanium_tungstensteel_upgrade\"/>",
+      "Relaterte tanker",
+      "[Tank av rustfritt stål](irontanks:block/stainlesssteel_tank)\n\n[Wolframståltank](irontanks:block/tungstensteel_tank)\n\n[Tank](buildcraftfactory:block/tank)"
     ],
     "irontanks/block/tungstensteel_tank": [
-      "Den største vanlige tanken.",
-      "BuildCraft-kompatibel væsketank som rommer 512 bøtter (512 000 mB) per blokk.",
-      "Oppgrader fra titan. Denne tanken rommer hele 512 bøtter i én blokk.",
-      "Bruk",
-      "Sett kompatible tanker rett over hverandre for å koble dem sammen. Fyll og tøm med bøtter eller BuildCraft-væskerør."
+      "Mer plass til væskene som holder industrien i gang.",
+      "Det største vanlige tanknivået. Oppskriftene krever en kompatibel wolframstålbarre.\n\nKapasitet: 512 bøtter (512,000 mB) per blokk.",
+      "Bruk en matchende oppgradering på stedet for å endre en plassert tank uten å tømme den.",
+      "Drift",
+      "Plasser vanlige Iron Tanks-tanker rett over eller under hverandre, eller kombiner dem med vanlige BuildCraft-tanker, for å danne en kolonne. Den totale kapasiteten er summen av de kompatible tankene. Tilstøtende tanker på samme nivå forblir separate. Væsker synker mot bunnen og gasser mot toppen. Ulike væsker blandes ikke. Bruk de vanlige BuildCraft-bøtteinteraksjonene, væskerørene og komparatorutgangen. Selve tanken pumper ikke væske ut gjennom et rør; bruk et passende ekstraksjonsrør eller en annen maskin som drenerer den.",
+      "Skaffing og håndverk",
+      "Lag en ny wolframståltank med en titantank som inntakstank.\n\nDen tilhørende metallbrikken må inneholde en tilgjengelig ingrediens i modpakken din for at oppskriften skal kunne brukes.\n\n<recipes_usages stack=\"irontanks:tungstensteel_tank\"/>",
+      "Oppgraderinger på stedet",
+      "For en plassert tank, hold den matchende oppgraderingsgjenstanden og bruk den på kildetanken. Blokken settes tilbake på plass, delte blokktilstandsegenskaper og den lagrede væsken kopieres, og den nye tanken balanserer kolonnen sin. Én oppgraderingsgjenstand forbrukes ved suksess i overlevelse; kreative spillere beholder den. En uoverensstemmende kildetank konverteres ikke. Dette er forskjellig fra å lage en ny tank med en tankgjenstand i skapingsnettet: bruk en oppgradering på stedet når det gjelder å bevare væsken som allerede er i en plassert blokk.\n\n<chapter name=\"Oppgrader til denne tanken\"/>\n\nOppgradering fra titan til wolframståltank: Titantank (256 bøtter) -> Wolframståltank (512 bøtter).\n\n<recipes_usages stack=\"irontanks:titanium_tungstensteel_upgrade\"/>\n\nIngen ytterligere oppgradering på stedet finnes for dette nivået.",
+      "Relaterte tanker",
+      "[Titantank](irontanks:block/titanium_tank)\n\n[Tank](buildcraftfactory:block/tank)"
     ],
     "irontanks/block/void_tank": [
-      "Kvitt deg med overflødig væske – for godt.",
-      "Ødelegger opptil 80 mB av innholdet per tick.",
-      "Dette er en avfallstank, ikke trygg oppbevaring. Hold verdifulle væsker unna.",
-      "Tømming",
-      "Kan kobles sammen med kompatible tanker i høyden og motta væske fra rør. Væsken som havner her, forsvinner gradvis."
+      "Mer plass til væskene som holder industrien i gang.",
+      "En avfallstank, ikke en lagringsoppgradering. Den har en buffer på 8-bøtte (8,000 mB) og ødelegger opptil 80 mB av sin egen lagrede væske per hakk.",
+      "Denne spesielle tanken har ingen oppgraderingsbane på stedet og kan ikke koble seg til en tankkolonne.",
+      "Drift",
+      "Koble til et væskerør eller fyll tanken direkte. Med 20 tikk per sekund kan den ødelegge maksimalt 1,600 mB per sekund; en raskere innmating kan fylle bufferen og legge til igjen røret. Tomtanken kan ikke koble normale eller spesielle tanker til en delt væskekolonne. Den sletter bare sitt eget innhold, aldri innholdet i en tilstøtende tank. Oppbevar verdifulle væsker på en egen linje.",
+      "Skaffing og håndverk",
+      "Lag fra en vanlig BuildCraft glasstank, glass, svart fargestoff og rødsteinstøv.\n\n<recipes_usages stack=\"irontanks:void_tank\"/>",
+      "Oppgraderinger på stedet",
+      "Ingen oppgraderingsgjenstander finnes på stedet for denne tanken.",
+      "Relaterte tanker",
+      "[Tank](buildcraftfactory:block/tank)"
     ],
     "irontanks/block/creative_tank": [
-      "En utømmelig væskekilde til testing i kreativ modus.",
-      "Fyll tanken med ønsket væske. Deretter kan du tappe fra den uten å redusere innholdet.",
-      "Den kan ikke kobles sammen med andre tanker over eller under seg.",
-      "Uendelig væskekilde",
-      "Væskerør og andre systemer kan tappe væske fra tanken. Innholdet reduseres ikke når væsken tas ut."
-    ],
-    "irontanks/item/glass_copper_upgrade": [
-      "Oppgrader tanken uten å tømme den først.",
-      "Gjør en glasstank fra BuildCraft om til en kobbertank uten å flytte den.",
-      "Den nye tanken rommer 27 bøtter. Bruk oppgraderingen på riktig tankblokk.",
-      "Væsken beholdes",
-      "Tanken byttes ut på stedet, og væsken overføres til den nye. Du trenger ikke å tømme den eller ta ned rørene først."
-    ],
-    "irontanks/item/glass_iron_upgrade": [
-      "Oppgrader tanken uten å tømme den først.",
-      "Gjør en glasstank fra BuildCraft om til en jerntank uten å flytte den.",
-      "Den nye tanken rommer 32 bøtter. Bruk oppgraderingen på riktig tankblokk.",
-      "Væsken beholdes",
-      "Tanken byttes ut på stedet, og væsken overføres til den nye. Du trenger ikke å tømme den eller ta ned rørene først."
-    ],
-    "irontanks/item/copper_iron_upgrade": [
-      "Oppgrader tanken uten å tømme den først.",
-      "Gjør en kobbertank om til en jerntank uten å flytte den.",
-      "Den nye tanken rommer 32 bøtter. Bruk oppgraderingen på riktig tankblokk.",
-      "Væsken beholdes",
-      "Tanken byttes ut på stedet, og væsken overføres til den nye. Du trenger ikke å tømme den eller ta ned rørene først."
-    ],
-    "irontanks/item/copper_silver_upgrade": [
-      "Oppgrader tanken uten å tømme den først.",
-      "Gjør en kobbertank om til en sølvtank uten å flytte den.",
-      "Den nye tanken rommer 43 bøtter. Bruk oppgraderingen på riktig tankblokk.",
-      "Væsken beholdes",
-      "Tanken byttes ut på stedet, og væsken overføres til den nye. Du trenger ikke å tømme den eller ta ned rørene først."
-    ],
-    "irontanks/item/iron_gold_upgrade": [
-      "Oppgrader tanken uten å tømme den først.",
-      "Gjør en jerntank om til en gulltank uten å flytte den.",
-      "Den nye tanken rommer 48 bøtter. Bruk oppgraderingen på riktig tankblokk.",
-      "Væsken beholdes",
-      "Tanken byttes ut på stedet, og væsken overføres til den nye. Du trenger ikke å tømme den eller ta ned rørene først."
-    ],
-    "irontanks/item/silver_gold_upgrade": [
-      "Oppgrader tanken uten å tømme den først.",
-      "Gjør en sølvtank om til en gulltank uten å flytte den.",
-      "Den nye tanken rommer 48 bøtter. Bruk oppgraderingen på riktig tankblokk.",
-      "Væsken beholdes",
-      "Tanken byttes ut på stedet, og væsken overføres til den nye. Du trenger ikke å tømme den eller ta ned rørene først."
-    ],
-    "irontanks/item/gold_diamond_upgrade": [
-      "Oppgrader tanken uten å tømme den først.",
-      "Gjør en gulltank om til en diamanttank uten å flytte den.",
-      "Den nye tanken rommer 64 bøtter. Bruk oppgraderingen på riktig tankblokk.",
-      "Væsken beholdes",
-      "Tanken byttes ut på stedet, og væsken overføres til den nye. Du trenger ikke å tømme den eller ta ned rørene først."
-    ],
-    "irontanks/item/diamond_obsidian_upgrade": [
-      "Like stor som før, men mye mer robust.",
-      "Gjør en diamanttank om til en obsidiantank uten å flytte den.",
-      "Både diamant- og obsidiantanken rommer 64 bøtter. Forskjellen er eksplosjonsmotstanden.",
-      "Væsken beholdes",
-      "Tanken byttes ut på stedet, og væsken overføres til den nye. Du trenger ikke å tømme den eller ta ned rørene først."
-    ],
-    "irontanks/item/diamond_emerald_upgrade": [
-      "Oppgrader tanken uten å tømme den først.",
-      "Gjør en diamanttank om til en smaragdtank uten å flytte den.",
-      "Den nye tanken rommer 96 bøtter. Bruk oppgraderingen på riktig tankblokk.",
-      "Væsken beholdes",
-      "Tanken byttes ut på stedet, og væsken overføres til den nye. Du trenger ikke å tømme den eller ta ned rørene først."
-    ],
-    "irontanks/item/diamond_aluminium_upgrade": [
-      "Oppgrader tanken uten å tømme den først.",
-      "Gjør en diamanttank om til en aluminiumstank uten å flytte den.",
-      "Den nye tanken rommer 96 bøtter. Bruk oppgraderingen på riktig tankblokk.",
-      "Væsken beholdes",
-      "Tanken byttes ut på stedet, og væsken overføres til den nye. Du trenger ikke å tømme den eller ta ned rørene først."
-    ],
-    "irontanks/item/emerald_stainlesssteel_upgrade": [
-      "Oppgrader tanken uten å tømme den først.",
-      "Gjør en smaragdtank om til en tank av rustfritt stål uten å flytte den.",
-      "Den nye tanken rommer 128 bøtter. Bruk oppgraderingen på riktig tankblokk.",
-      "Væsken beholdes",
-      "Tanken byttes ut på stedet, og væsken overføres til den nye. Du trenger ikke å tømme den eller ta ned rørene først."
-    ],
-    "irontanks/item/aluminium_stainlesssteel_upgrade": [
-      "Oppgrader tanken uten å tømme den først.",
-      "Gjør en aluminiumstank om til en tank av rustfritt stål uten å flytte den.",
-      "Den nye tanken rommer 128 bøtter. Bruk oppgraderingen på riktig tankblokk.",
-      "Væsken beholdes",
-      "Tanken byttes ut på stedet, og væsken overføres til den nye. Du trenger ikke å tømme den eller ta ned rørene først."
-    ],
-    "irontanks/item/stainlesssteel_titanium_upgrade": [
-      "Oppgrader tanken uten å tømme den først.",
-      "Gjør en tank av rustfritt stål om til en titantank uten å flytte den.",
-      "Den nye tanken rommer 256 bøtter. Bruk oppgraderingen på riktig tankblokk.",
-      "Væsken beholdes",
-      "Tanken byttes ut på stedet, og væsken overføres til den nye. Du trenger ikke å tømme den eller ta ned rørene først."
-    ],
-    "irontanks/item/titanium_tungstensteel_upgrade": [
-      "Oppgrader tanken uten å tømme den først.",
-      "Gjør en titantank om til en wolframståltank uten å flytte den.",
-      "Den nye tanken rommer 512 bøtter. Bruk oppgraderingen på riktig tankblokk.",
-      "Væsken beholdes",
-      "Tanken byttes ut på stedet, og væsken overføres til den nye. Du trenger ikke å tømme den eller ta ned rørene først."
+      "Mer plass til væskene som holder industrien i gang.",
+      "En kun kreativ kilde med en 1-bøtte (1,000 mB) buffer. Den forsyner den konfigurerte væsken gjentatte ganger uten å forbruke den lagrede mengden.",
+      "Denne spesielle tanken har ingen oppgraderingsbane på stedet og kan ikke koble seg til en tankkolonne.",
+      "Drift",
+      "Fyll den med væsken du vil tilføre, og bruk deretter et passende væskeuttrekksrør eller en maskin som tapper den. Gjentatte tapper returnerer væske uten å redusere den lagrede mengden. Den kreative tanken kobler seg ikke til noen vertikal tankkolonne. Mengden som leveres per overføring er fortsatt begrenset av tappeforespørselen og den lagrede bufferen; den tvinger ikke væske inn i tilstøtende maskiner. Det finnes ingen overlevelsesoppskrift eller oppgradering på stedet for denne tanken.",
+      "Skaffing og håndverk",
+      "Hent blokken fra det kreative inventaret eller kommandoene.",
+      "Oppgraderinger på stedet",
+      "Ingen oppgraderingsgjenstander finnes på stedet for denne tanken.",
+      "Relaterte tanker",
+      "[Tank](buildcraftfactory:block/tank)"
     ]
   }
 }

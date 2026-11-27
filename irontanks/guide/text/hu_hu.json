@@ -3,193 +3,173 @@
   "language": "hu_hu",
   "pages": {
     "irontanks/block/copper_tank": [
-      "Több hely a víznek, az olajnak és más ipari folyadékoknak.",
-      "A réztartály kapacitása 27 vödör (27 000 mB). A BuildCraft csöveivel is használható.",
-      "A tartályfejlesztések a tárolt folyadék elvesztése nélkül alakítják át a tartályt.",
-      "Használat",
-      "Az összeillő tartályok egymás fölé helyezve közös folyadékoszlopot alkothatnak. A BuildCraft csövei és gépei is képesek folyadékot tölteni beléjük és kivenni belőlük."
+      "Több hely a folyadékoknak, amelyek mozgásban tartják az ipart.",
+      "Egy korai fémtároló szint, blokkonként 11-val több vödörrel, mint a standard 16-os BuildCraft tartály.\n\nKapacitás: 27 vödör (27,000 mB) blokkonként.",
+      "Használj egyező helyszíni fejlesztést egy elhelyezett tartály kiürítése nélküli cseréjéhez.",
+      "Működés",
+      "Helyezz a szokásos Iron Tanks tartályokat közvetlenül egymás fölé vagy alá, vagy kombináld őket a szokásos BuildCraft tartályokkal, hogy oszlopot alkossanak. A teljes kapacitás a kompatibilis tartályok összege. Az azonos szinten lévő szomszédos tartályok különállóak maradnak. A folyadékok alulra, a gázok pedig felülre ülepednek. A különböző folyadékok nem keverednek. Használd a szokásos BuildCraft vödrös kölcsönhatásokat, folyadékcsöveket és komparátor kimenetet. Maga a tartály nem pumpálja ki a folyadékot csövön keresztül; használj megfelelő elszívócsövet vagy más gépet, amely leereszti azt.",
+      "Megszerzés és elkészítése",
+      "Készíts egy új réztartályt egy BuildCraft üvegtartály felhasználásával bemeneti tartályként.\n\n<recipes_usages stack=\"irontanks:copper_tank\"/>",
+      "Helyi fejlesztések",
+      "Egy elhelyezett tank esetében tartsd meg a megfelelő fejlesztő tárgyat, és használd a forrástankon. A blokk a helyére kerül, a megosztott blokkállapot-tulajdonságok és a tárolt folyadék átmásolódik, és az új tank kiegyensúlyozza az oszlopát. Egy fejlesztő tárgy felhasználásra kerül a túlélés sikeres teljesítése esetén; a kreatív játékosok megtartják. Egy nem egyező forrástankot nem alakítanak át. Ez különbözik egy új tank készítésétől egy tartály tárggyal a készítőrácsban: használj helybeni fejlesztést, amikor a már elhelyezett blokkban lévő folyadék megőrzése számít.\n\n<chapter name=\"Fejlessz erre a tankra\"/>\n\nÜvegből réz tank fejlesztés: BuildCraft Üveg tank (16 vödör) -> Réz tank (27 vödör).\n\n<recipes_usages stack=\"irontanks:glass_copper_upgrade\"/>\n\n<chapter name=\"Fejlesztés ebből a tankból\"/>\n\nRézből Vas Tank Fejlesztés: Réz Tank (27 vödör) -> Vas Tank (32 vödör).\n\n<recipes_usages stack=\"irontanks:copper_iron_upgrade\"/>\n\nRézből Ezüst Tank Fejlesztés: Réz Tank (27 vödör) -> Ezüst Tank (43 vödör).\n\n<recipes_usages stack=\"irontanks:copper_silver_upgrade\"/>",
+      "Kapcsolódó tankok",
+      "[Tartály](buildcraftfactory:block/tank)\n\n[Vastartály](irontanks:block/iron_tank)\n\n[Ezüsttartály](irontanks:block/silver_tank)"
     ],
     "irontanks/block/iron_tank": [
-      "Több hely a víznek, az olajnak és más ipari folyadékoknak.",
-      "A vastartály kapacitása 32 vödör (32 000 mB). A BuildCraft csöveivel is használható.",
-      "A tartályfejlesztések a tárolt folyadék elvesztése nélkül alakítják át a tartályt.",
-      "Használat",
-      "Az összeillő tartályok egymás fölé helyezve közös folyadékoszlopot alkothatnak. A BuildCraft csövei és gépei is képesek folyadékot tölteni beléjük és kivenni belőlük."
+      "Több hely a folyadékoknak, amelyek mozgásban tartják az ipart.",
+      "Egy alapvető vastároló szint. Két útvonala üvegből vagy rézből anyagválasztást és előrehaladást tesz lehetővé.\n\nKapacitás: 32 vödör (32,000 mB) blokkonként.",
+      "Használj egyező helyszíni fejlesztést egy elhelyezett tartály kiürítése nélküli cseréjéhez.",
+      "Működés",
+      "Helyezz közönséges Iron Tanks tartályokat közvetlenül egymás fölé vagy alá, vagy kombináld őket közönséges BuildCraft tartályokkal, hogy egy oszlopot alkossanak. A teljes kapacitás a kompatibilis tartályok összege. Az azonos szinten lévő szomszédos tartályok különállóak maradnak. A folyadékok alulra, a gázok pedig felülre ülepednek. A különböző folyadékok nem keverednek. Használd a szokásos BuildCraft vödrös kölcsönhatásokat, folyadékcsöveket és komparátor kimenetet. Maga a tartály nem pumpálja ki a folyadékot csövön keresztül; használj megfelelő elszívócsövet vagy más gépet, amely leereszti azt. Egy réztartály alatti vastartály egy 59 vödrös oszlopot alkot, ha mindkettő kompatibilis folyadékot tartalmaz.",
+      "Megszerzés és elkészítése",
+      "Készíts egy új vastartályt, réztartályt használva bemeneti tartályként.\n\nKészíts egy új Vas Tankot egy BuildCraft Üveg Tankból bemeneti tankként.\n\nEgy különálló készítési recept Vas Tankot használ Ezüst Tank készítéséhez, de nincs Vasból Ezüstbe fejlesztő tárgy a helyszínen.\n\n<recipes_usages stack=\"irontanks:iron_tank\"/>",
+      "Helyi fejlesztések",
+      "Egy elhelyezett tank esetében tartsd meg a megfelelő fejlesztő tárgyat, és használd a forrástankon. A blokk a helyére kerül, a megosztott blokkállapot-tulajdonságok és a tárolt folyadék átmásolódik, és az új tank kiegyensúlyozza az oszlopát. Egy fejlesztő tárgy felhasználásra kerül a túlélés sikeres teljesítése esetén; a kreatív játékosok megtartják. Egy nem egyező forrástankot nem alakítanak át. Ez különbözik egy új tank készítésétől egy tartály tárggyal a készítőrácsban: használj helybeni fejlesztést, amikor a már elhelyezett blokkban lévő folyadék megőrzése számít.\n\n<chapter name=\"Fejlessz erre a tankra\"/>\n\nÜvegből Vas Tank Fejlesztés: BuildCraft Üveg Tank (16 vödör) -> Vas Tank (32 vödör).\n\n<recipes_usages stack=\"irontanks:glass_iron_upgrade\"/>\n\nRézből Vas Tank Fejlesztés: Réz Tank (27 vödör) -> Vas Tank (32 vödör).\n\n<recipes_usages stack=\"irontanks:copper_iron_upgrade\"/>\n\n<chapter name=\"Fejlesztés ebből a tankból\"/>\n\nVasból Arany Tank Fejlesztés: Vas Tank (32 vödör) -> Arany Tank (48 vödör).\n\n<recipes_usages stack=\"irontanks:iron_gold_upgrade\"/>",
+      "Kapcsolódó tankok",
+      "[Tartály](buildcraftfactory:block/tank)\n\n[Réztartály](irontanks:block/copper_tank)\n\n[Aranytartály](irontanks:block/gold_tank)\n\n[Ezüsttartály](irontanks:block/silver_tank)"
     ],
     "irontanks/block/silver_tank": [
-      "Több hely a víznek, az olajnak és más ipari folyadékoknak.",
-      "A ezüsttartály kapacitása 43 vödör (43 000 mB). A BuildCraft csöveivel is használható.",
-      "A tartályfejlesztések a tárolt folyadék elvesztése nélkül alakítják át a tartályt.",
-      "Használat",
-      "Az összeillő tartályok egymás fölé helyezve közös folyadékoszlopot alkothatnak. A BuildCraft csövei és gépei is képesek folyadékot tölteni beléjük és kivenni belőlük."
+      "Több hely a folyadékoknak, amelyek mozgásban tartják az ipart.",
+      "Nagyobb kapacitású alternatíva a vashoz az arany előtt. Az ezüst receptekhez egy másik mod által biztosított kompatibilis ezüstöntvényre van szükség.\n\nKapacitás: 43 vödör (43,000 mB) blokkonként.",
+      "Használj egyező helyszíni fejlesztést egy elhelyezett tartály kiürítése nélküli cseréjéhez.",
+      "Működés",
+      "Helyezz a szokásos Iron Tanks tartályokat közvetlenül egymás fölé vagy alá, vagy kombináld őket a szokásos BuildCraft tartályokkal, hogy oszlopot alkossanak. A teljes kapacitás a kompatibilis tartályok összege. Az azonos szinten lévő szomszédos tartályok különállóak maradnak. A folyadékok alulra, a gázok pedig felülre ülepednek. A különböző folyadékok nem keverednek. Használd a szokásos BuildCraft vödrös kölcsönhatásokat, folyadékcsöveket és komparátor kimenetet. Maga a tartály nem pumpálja ki a folyadékot csövön keresztül; használj megfelelő elszívócsövet vagy más gépet, amely leereszti azt.",
+      "Megszerzés és elkészítése",
+      "Készíts egy új Ezüst Tankot egy Réz Tankot használva bemeneti tankként.\n\nKészíts egy új Ezüst Tankot egy Vas Tankot használva bemeneti tankként.\n\nA Vasból Ezüstbe fejlesztés csak készítési receptként érhető el. Nincs Vasból Ezüstbe fejlesztési tárgy helyben; a Rézből Ezüst Tank Fejlesztés a támogatott helyben történő útvonal.\n\nA megfelelő fémcímkének tartalmaznia kell egy elérhető összetevőt a modpackodban ahhoz, hogy a recept használható legyen.\n\n<recipes_usages stack=\"irontanks:silver_tank\"/>",
+      "Helyi fejlesztések",
+      "Egy elhelyezett tank esetében tartsd meg a megfelelő fejlesztő tárgyat, és használd a forrástankon. A blokk a helyére kerül, a megosztott blokkállapot-tulajdonságok és a tárolt folyadék átmásolódik, és az új tank kiegyensúlyozza az oszlopát. Egy fejlesztő tárgy felhasználásra kerül a túlélés sikeres teljesítése esetén; a kreatív játékosok megtartják. Egy nem egyező forrástankot nem alakítanak át. Ez különbözik egy új tank készítésétől egy tartály tárggyal a készítőrácsban: használj helybeni fejlesztést, amikor a már elhelyezett blokkban lévő folyadék megőrzése számít.\n\n<chapter name=\"Fejlessz erre a tankra\"/>\n\nRézből Ezüst Tank Fejlesztés: Réz Tank (27 vödör) -> Ezüst Tank (43 vödör).\n\n<recipes_usages stack=\"irontanks:copper_silver_upgrade\"/>\n\n<chapter name=\"Fejlesztés ebből a tankból\"/>\n\nEzüstből Arany Tank Fejlesztés: Ezüst Tank (43 vödör) -> Arany Tank (48 vödör).\n\n<recipes_usages stack=\"irontanks:silver_gold_upgrade\"/>",
+      "Kapcsolódó tankok",
+      "[Réztartály](irontanks:block/copper_tank)\n\n[Aranytartály](irontanks:block/gold_tank)\n\n[Vastartály](irontanks:block/iron_tank)\n\n[Tartály](buildcraftfactory:block/tank)"
     ],
     "irontanks/block/gold_tank": [
-      "Több hely a víznek, az olajnak és más ipari folyadékoknak.",
-      "A aranytartály kapacitása 48 vödör (48 000 mB). A BuildCraft csöveivel is használható.",
-      "A tartályfejlesztések a tárolt folyadék elvesztése nélkül alakítják át a tartályt.",
-      "Használat",
-      "Az összeillő tartályok egymás fölé helyezve közös folyadékoszlopot alkothatnak. A BuildCraft csövei és gépei is képesek folyadékot tölteni beléjük és kivenni belőlük."
+      "Több hely a folyadékoknak, amelyek mozgásban tartják az ipart.",
+      "A vas vagy ezüst után a következő tárolási szint, és a gyémánthoz vezető közös út.\n\nKapacitás: 48 vödör (48,000 mB) blokkonként.",
+      "Használj egyező helyszíni fejlesztést egy elhelyezett tartály kiürítése nélküli cseréjéhez.",
+      "Működés",
+      "Helyezz a szokásos Iron Tanks tartályokat közvetlenül egymás fölé vagy alá, vagy kombináld őket a szokásos BuildCraft tartályokkal, hogy oszlopot alkossanak. A teljes kapacitás a kompatibilis tartályok összege. Az azonos szinten lévő szomszédos tartályok különállóak maradnak. A folyadékok alulra, a gázok pedig felülre ülepednek. A különböző folyadékok nem keverednek. Használd a szokásos BuildCraft vödrös kölcsönhatásokat, folyadékcsöveket és komparátor kimenetet. Maga a tartály nem pumpálja ki a folyadékot csövön keresztül; használj megfelelő elszívócsövet vagy más gépet, amely leereszti azt.",
+      "Megszerzés és elkészítése",
+      "Készíts egy új Arany Tankot, Vas Tankot használva bemeneti tankként.\n\nKészíts egy új Arany Tankot, Ezüst Tankot használva bemeneti tankként.\n\n<recipes_usages stack=\"irontanks:gold_tank\"/>",
+      "Helyi fejlesztések",
+      "Egy elhelyezett tank esetében tartsd meg a megfelelő fejlesztő tárgyat, és használd a forrástankon. A blokk a helyére kerül, a megosztott blokkállapot-tulajdonságok és a tárolt folyadék átmásolódik, és az új tank kiegyensúlyozza az oszlopát. Egy fejlesztő tárgy felhasználásra kerül a túlélés sikeres teljesítése esetén; a kreatív játékosok megtartják. Egy nem egyező forrástankot nem alakítanak át. Ez különbözik egy új tank készítésétől egy tartály tárggyal a készítőrácsban: használj helybeni fejlesztést, amikor a már elhelyezett blokkban lévő folyadék megőrzése számít.\n\n<chapter name=\"Fejlessz erre a tankra\"/>\n\nVasból Arany Tank Fejlesztés: Vas Tank (32 vödör) -> Arany Tank (48 vödör).\n\n<recipes_usages stack=\"irontanks:iron_gold_upgrade\"/>\n\nEzüstből Arany Tank Fejlesztés: Ezüst Tank (43 vödör) -> Arany Tank (48 vödör).\n\n<recipes_usages stack=\"irontanks:silver_gold_upgrade\"/>\n\n<chapter name=\"Fejlesztés ebből a tankból\"/>\n\nAranyból Gyémánt Tank Fejlesztés: Arany Tank (48 vödör) -> Gyémánt Tank (64 vödör).\n\n<recipes_usages stack=\"irontanks:gold_diamond_upgrade\"/>",
+      "Kapcsolódó tankok",
+      "[Vastartály](irontanks:block/iron_tank)\n\n[Ezüsttartály](irontanks:block/silver_tank)\n\n[Gyémánttartály](irontanks:block/diamond_tank)\n\n[Tartály](buildcraftfactory:block/tank)"
     ],
     "irontanks/block/diamond_tank": [
-      "Több hely a víznek, az olajnak és más ipari folyadékoknak.",
-      "A gyémánttartály kapacitása 64 vödör (64 000 mB). A BuildCraft csöveivel is használható.",
-      "A tartályfejlesztések a tárolt folyadék elvesztése nélkül alakítják át a tartályt.",
-      "Használat",
-      "Az összeillő tartályok egymás fölé helyezve közös folyadékoszlopot alkothatnak. A BuildCraft csövei és gépei is képesek folyadékot tölteni beléjük és kivenni belőlük."
+      "Több hely a folyadékoknak, amelyek mozgásban tartják az ipart.",
+      "Egy 64 vödrös tárolószint három fejlesztési ággal: robbanásálló, smaragd vagy alumínium.\n\nKapacitás: 64 vödör (64,000 mB) blokkonként.",
+      "Használj egyező helyszíni fejlesztést egy elhelyezett tartály kiürítése nélküli cseréjéhez.",
+      "Működés",
+      "Helyezz a szokásos Iron Tanks tartályokat közvetlenül egymás fölé vagy alá, vagy kombináld őket a szokásos BuildCraft tartályokkal, hogy oszlopot alkossanak. A teljes kapacitás a kompatibilis tartályok összege. Az azonos szinten lévő szomszédos tartályok különállóak maradnak. A folyadékok alulra, a gázok pedig felülre ülepednek. A különböző folyadékok nem keverednek. Használd a szokásos BuildCraft vödrös kölcsönhatásokat, folyadékcsöveket és komparátor kimenetet. Maga a tartály nem pumpálja ki a folyadékot csövön keresztül; használj megfelelő elszívócsövet vagy más gépet, amely leereszti azt.",
+      "Megszerzés és elkészítése",
+      "Készíts egy új Gyémánt Tankot, Arany Tankot használva bemeneti tankként.\n\n<recipes_usages stack=\"irontanks:diamond_tank\"/>",
+      "Helyi fejlesztések",
+      "Egy elhelyezett tank esetében tartsd meg a megfelelő fejlesztő tárgyat, és használd a forrástankon. A blokk a helyére kerül, a megosztott blokkállapot-tulajdonságok és a tárolt folyadék átmásolódik, és az új tank kiegyensúlyozza az oszlopát. Egy fejlesztő tárgy felhasználásra kerül a túlélés sikeres teljesítése esetén; a kreatív játékosok megtartják. Egy nem egyező forrástankot nem alakítanak át. Ez különbözik egy új tank készítésétől egy tartály tárggyal a készítőrácsban: használj helybeni fejlesztést, amikor a már elhelyezett blokkban lévő folyadék megőrzése számít.\n\n<chapter name=\"Fejlessz erre a tankra\"/>\n\nAranyból Gyémánt Tank Fejlesztés: Arany Tank (48 vödör) -> Gyémánt Tank (64 vödör).\n\n<recipes_usages stack=\"irontanks:gold_diamond_upgrade\"/>\n\n<chapter name=\"Fejlesztés ebből a tankból\"/>\n\nGyémántból Obszidián Tank Fejlesztés: Gyémánt Tank (64 vödör) -> Obszidián Tank (64 vödör).\n\n<recipes_usages stack=\"irontanks:diamond_obsidian_upgrade\"/>\n\nGyémántból Smaragd Tank Fejlesztés: Gyémánt Tank (64 vödör) -> Smaragd Tank (96 vödör).\n\n<recipes_usages stack=\"irontanks:diamond_emerald_upgrade\"/>\n\nGyémántból Alumínium Tank Fejlesztés: Gyémánt Tank (64 vödör) -> Alumínium Tank (96 vödör).\n\n<recipes_usages stack=\"irontanks:diamond_aluminium_upgrade\"/>",
+      "Kapcsolódó tankok",
+      "[Aranytartály](irontanks:block/gold_tank)\n\n[Obszidiántartály](irontanks:block/obsidian_tank)\n\n[Smaragdtartály](irontanks:block/emerald_tank)\n\n[Alumíniumtartály](irontanks:block/aluminium_tank)\n\n[Tartály](buildcraftfactory:block/tank)"
     ],
     "irontanks/block/obsidian_tank": [
-      "Több hely a víznek, az olajnak és más ipari folyadékoknak.",
-      "A obszidiántartály kapacitása 64 vödör (64 000 mB). A BuildCraft csöveivel is használható.",
-      "A tartályfejlesztések a tárolt folyadék elvesztése nélkül alakítják át a tartályt.",
-      "Használat",
-      "Az összeillő tartályok egymás fölé helyezve közös folyadékoszlopot alkothatnak. A BuildCraft csövei és gépei is képesek folyadékot tölteni beléjük és kivenni belőlük."
+      "Több hely a folyadékoknak, amelyek mozgásban tartják az ipart.",
+      "A gyémánt alternatívája, azonos kapacitással és sokkal nagyobb robbanásállósággal. Ugyanazt a folyadékmechanikát használja, mint a hagyományos tankok.\n\nKapacitás: 64 vödör (64,000 mB) blokkonként.",
+      "Használj egyező helyszíni fejlesztést egy elhelyezett tartály kiürítése nélküli cseréjéhez.",
+      "Működés",
+      "Helyezz a szokásos Iron Tanks tartályokat közvetlenül egymás fölé vagy alá, vagy kombináld őket a szokásos BuildCraft tartályokkal, hogy oszlopot alkossanak. A teljes kapacitás a kompatibilis tartályok összege. Az azonos szinten lévő szomszédos tartályok különállóak maradnak. A folyadékok alulra, a gázok pedig felülre ülepednek. A különböző folyadékok nem keverednek. Használd a szokásos BuildCraft vödrös kölcsönhatásokat, folyadékcsöveket és komparátor kimenetet. Maga a tartály nem pumpálja ki a folyadékot csövön keresztül; használj megfelelő elszívócsövet vagy más gépet, amely leereszti azt.",
+      "Megszerzés és elkészítése",
+      "Készíts egy új Obszidián Tankot, Gyémánt Tankot használva bemeneti tartályként.\n\nVálaszd az obszidiánt a robbanásállóság miatt, ne a további folyadékkapacitás miatt. A Gyémánt és az obszidián egyenként 64 vödröt tartalmaz.\n\n<recipes_usages stack=\"irontanks:obsidian_tank\"/>",
+      "Helyi fejlesztések",
+      "Egy elhelyezett tank esetében tartsd meg a megfelelő fejlesztő tárgyat, és használd a forrástankon. A blokk a helyére kerül, a megosztott blokkállapot-tulajdonságok és a tárolt folyadék átmásolódik, és az új tank kiegyensúlyozza az oszlopát. Egy fejlesztő tárgy felhasználásra kerül a túlélés sikeres teljesítése esetén; a kreatív játékosok megtartják. Egy nem egyező forrástankot nem alakítanak át. Ez különbözik egy új tank készítésétől egy tartály tárggyal a készítőrácsban: használj helybeni fejlesztést, amikor a már elhelyezett blokkban lévő folyadék megőrzése számít.\n\n<chapter name=\"Fejlessz erre a tankra\"/>\n\nGyémántból Obszidián Tank Fejlesztés: Gyémánt Tank (64 vödör) -> Obszidián Tank (64 vödör).\n\n<recipes_usages stack=\"irontanks:diamond_obsidian_upgrade\"/>\n\nEhhez a szinthez nincs további helyszíni fejlesztés.",
+      "Kapcsolódó tankok",
+      "[Gyémánttartály](irontanks:block/diamond_tank)\n\n[Tartály](buildcraftfactory:block/tank)"
     ],
     "irontanks/block/emerald_tank": [
-      "Több hely a víznek, az olajnak és más ipari folyadékoknak.",
-      "A smaragdtartály kapacitása 96 vödör (96 000 mB). A BuildCraft csöveivel is használható.",
-      "A tartályfejlesztések a tárolt folyadék elvesztése nélkül alakítják át a tartályt.",
-      "Használat",
-      "Az összeillő tartályok egymás fölé helyezve közös folyadékoszlopot alkothatnak. A BuildCraft csövei és gépei is képesek folyadékot tölteni beléjük és kivenni belőlük."
+      "Több hely a folyadékoknak, amelyek mozgásban tartják az ipart.",
+      "Egy 96 vödrös tárolószint és egy útvonal a gyémánttól a rozsdamentes acélig.\n\nKapacitás: 96 vödör (96,000 mB) blokkonként.",
+      "Használj egyező helyszíni fejlesztést egy elhelyezett tartály kiürítése nélküli cseréjéhez.",
+      "Működés",
+      "Helyezz a szokásos Iron Tanks tartályokat közvetlenül egymás fölé vagy alá, vagy kombináld őket a szokásos BuildCraft tartályokkal, hogy oszlopot alkossanak. A teljes kapacitás a kompatibilis tartályok összege. Az azonos szinten lévő szomszédos tartályok különállóak maradnak. A folyadékok alulra, a gázok pedig felülre ülepednek. A különböző folyadékok nem keverednek. Használd a szokásos BuildCraft vödrös kölcsönhatásokat, folyadékcsöveket és komparátor kimenetet. Maga a tartály nem pumpálja ki a folyadékot csövön keresztül; használj megfelelő elszívócsövet vagy más gépet, amely leereszti azt.",
+      "Megszerzés és elkészítése",
+      "Készíts egy új Smaragd Tankot, Gyémánt Tankot használva bemeneti tartályként.\n\n<recipes_usages stack=\"irontanks:emerald_tank\"/>",
+      "Helyi fejlesztések",
+      "Egy elhelyezett tank esetében tartsd meg a megfelelő fejlesztő tárgyat, és használd a forrástankon. A blokk a helyére kerül, a megosztott blokkállapot-tulajdonságok és a tárolt folyadék átmásolódik, és az új tank kiegyensúlyozza az oszlopát. Egy fejlesztő tárgy felhasználásra kerül a túlélés sikeres teljesítése esetén; a kreatív játékosok megtartják. Egy nem egyező forrástankot nem alakítanak át. Ez különbözik egy új tank készítésétől egy tartály tárggyal a készítőrácsban: használj helybeni fejlesztést, amikor a már elhelyezett blokkban lévő folyadék megőrzése számít.\n\n<chapter name=\"Fejlessz erre a tankra\"/>\n\nGyémántból Smaragd Tank Fejlesztés: Gyémánt Tank (64 vödör) -> Smaragd Tank (96 vödör).\n\n<recipes_usages stack=\"irontanks:diamond_emerald_upgrade\"/>\n\n<chapter name=\"Fejlesztés ebből a tankból\"/>\n\nSmaragdról rozsdamentes acélra fejlesztés: Smaragd Tank (96 vödrök) -> Rozsdamentes acél Tank (128 vödör).\n\n<recipes_usages stack=\"irontanks:emerald_stainlesssteel_upgrade\"/>",
+      "Kapcsolódó tankok",
+      "[Gyémánttartály](irontanks:block/diamond_tank)\n\n[Rozsdamentes acéltartály](irontanks:block/stainlesssteel_tank)\n\n[Tartály](buildcraftfactory:block/tank)"
     ],
     "irontanks/block/aluminium_tank": [
-      "Több hely a víznek, az olajnak és más ipari folyadékoknak.",
-      "A alumíniumtartály kapacitása 96 vödör (96 000 mB). A BuildCraft csöveivel is használható.",
-      "A tartályfejlesztések a tárolt folyadék elvesztése nélkül alakítják át a tartályt.",
-      "Használat",
-      "Az összeillő tartályok egymás fölé helyezve közös folyadékoszlopot alkothatnak. A BuildCraft csövei és gépei is képesek folyadékot tölteni beléjük és kivenni belőlük."
+      "Több hely a folyadékoknak, amelyek mozgásban tartják az ipart.",
+      "Az Emerald alternatívája azonos kapacitással. Receptjei kompatibilis alumíniumöntvényt igényelnek.\n\nKapacitás: 96 vödör (96,000 mB) blokkonként.",
+      "Használj egyező helyszíni fejlesztést egy elhelyezett tartály kiürítése nélküli cseréjéhez.",
+      "Működés",
+      "Helyezz a szokásos Iron Tanks tartályokat közvetlenül egymás fölé vagy alá, vagy kombináld őket a szokásos BuildCraft tartályokkal, hogy oszlopot alkossanak. A teljes kapacitás a kompatibilis tartályok összege. Az azonos szinten lévő szomszédos tartályok különállóak maradnak. A folyadékok alulra, a gázok pedig felülre ülepednek. A különböző folyadékok nem keverednek. Használd a szokásos BuildCraft vödrös kölcsönhatásokat, folyadékcsöveket és komparátor kimenetet. Maga a tartály nem pumpálja ki a folyadékot csövön keresztül; használj megfelelő elszívócsövet vagy más gépet, amely leereszti azt.",
+      "Megszerzés és elkészítése",
+      "Készíts egy új alumínium tartályt, gyémánt tartályt használva bemeneti tartályként.\n\nA megfelelő fémcímkének tartalmaznia kell egy elérhető összetevőt a modpackodban ahhoz, hogy a recept használható legyen.\n\n<recipes_usages stack=\"irontanks:aluminium_tank\"/>",
+      "Helyi fejlesztések",
+      "Egy elhelyezett tank esetében tartsd meg a megfelelő fejlesztő tárgyat, és használd a forrástankon. A blokk a helyére kerül, a megosztott blokkállapot-tulajdonságok és a tárolt folyadék átmásolódik, és az új tank kiegyensúlyozza az oszlopát. Egy fejlesztő tárgy felhasználásra kerül a túlélés sikeres teljesítése esetén; a kreatív játékosok megtartják. Egy nem egyező forrástankot nem alakítanak át. Ez különbözik egy új tank készítésétől egy tartály tárggyal a készítőrácsban: használj helybeni fejlesztést, amikor a már elhelyezett blokkban lévő folyadék megőrzése számít.\n\n<chapter name=\"Fejlessz erre a tankra\"/>\n\nGyémántból Alumínium Tank Fejlesztés: Gyémánt Tank (64 vödör) -> Alumínium Tank (96 vödör).\n\n<recipes_usages stack=\"irontanks:diamond_aluminium_upgrade\"/>\n\n<chapter name=\"Fejlesztés ebből a tankból\"/>\n\nAlumíniumból rozsdamentes acél tartály fejlesztés: Alumínium tartály (96 vödrök) -> Rozsdamentes acél tartály (128 vödör).\n\n<recipes_usages stack=\"irontanks:aluminium_stainlesssteel_upgrade\"/>",
+      "Kapcsolódó tankok",
+      "[Gyémánttartály](irontanks:block/diamond_tank)\n\n[Rozsdamentes acéltartály](irontanks:block/stainlesssteel_tank)\n\n[Tartály](buildcraftfactory:block/tank)"
     ],
     "irontanks/block/stainlesssteel_tank": [
-      "Több hely a víznek, az olajnak és más ipari folyadékoknak.",
-      "A rozsdamentes acéltartály kapacitása 128 vödör (128 000 mB). A BuildCraft csöveivel is használható.",
-      "A tartályfejlesztések a tárolt folyadék elvesztése nélkül alakítják át a tartályt.",
-      "Használat",
-      "Az összeillő tartályok egymás fölé helyezve közös folyadékoszlopot alkothatnak. A BuildCraft csövei és gépei is képesek folyadékot tölteni beléjük és kivenni belőlük."
+      "Több hely a folyadékoknak, amelyek mozgásban tartják az ipart.",
+      "Egy 128-vödör szint, amely smaragdból ​​vagy alumíniumból nyerhető, és titánhoz vezet. Receptjei kompatibilis rozsdamentes acélöntvényt igényelnek.\n\nKapacitás: 128 vödör (128,000 mB) blokkonként.",
+      "Használj egyező helyszíni fejlesztést egy elhelyezett tartály kiürítése nélküli cseréjéhez.",
+      "Működés",
+      "Helyezz a szokásos Iron Tanks tartályokat közvetlenül egymás fölé vagy alá, vagy kombináld őket a szokásos BuildCraft tartályokkal, hogy oszlopot alkossanak. A teljes kapacitás a kompatibilis tartályok összege. Az azonos szinten lévő szomszédos tartályok különállóak maradnak. A folyadékok alulra, a gázok pedig felülre ülepednek. A különböző folyadékok nem keverednek. Használd a szokásos BuildCraft vödrös kölcsönhatásokat, folyadékcsöveket és komparátor kimenetet. Maga a tartály nem pumpálja ki a folyadékot csövön keresztül; használj megfelelő elszívócsövet vagy más gépet, amely leereszti azt.",
+      "Megszerzés és elkészítése",
+      "Készíts egy új rozsdamentes acél tartályt, alumínium tartályt használva bemeneti tartályként.\n\nKészíts egy új rozsdamentes acél tartályt, smaragd tartályt használva bemeneti tartályként.\n\nA megfelelő fémcímkének tartalmaznia kell egy elérhető összetevőt a modpackodban ahhoz, hogy a recept használható legyen.\n\n<recipes_usages stack=\"irontanks:stainlesssteel_tank\"/>",
+      "Helyi fejlesztések",
+      "Egy elhelyezett tank esetében tartsd meg a megfelelő fejlesztő tárgyat, és használd a forrástankon. A blokk a helyére kerül, a megosztott blokkállapot-tulajdonságok és a tárolt folyadék átmásolódik, és az új tank kiegyensúlyozza az oszlopát. Egy fejlesztő tárgy felhasználásra kerül a túlélés sikeres teljesítése esetén; a kreatív játékosok megtartják. Egy nem egyező forrástankot nem alakítanak át. Ez különbözik egy új tank készítésétől egy tartály tárggyal a készítőrácsban: használj helybeni fejlesztést, amikor a már elhelyezett blokkban lévő folyadék megőrzése számít.\n\n<chapter name=\"Fejlessz erre a tankra\"/>\n\nSmaragdról rozsdamentes acélra fejlesztés: Smaragd Tank (96 vödrök) -> Rozsdamentes acél Tank (128 vödör).\n\n<recipes_usages stack=\"irontanks:emerald_stainlesssteel_upgrade\"/>\n\nAlumíniumból rozsdamentes acél tartály fejlesztés: Alumínium tartály (96 vödrök) -> Rozsdamentes acél tartály (128 vödör).\n\n<recipes_usages stack=\"irontanks:aluminium_stainlesssteel_upgrade\"/>\n\n<chapter name=\"Fejlesztés ebből a tankból\"/>\n\nRozsdamentes acélból titán tartály fejlesztés: Rozsdamentes acél tartály (128 vödrök) -> Titán tartály (256 vödör).\n\n<recipes_usages stack=\"irontanks:stainlesssteel_titanium_upgrade\"/>",
+      "Kapcsolódó tankok",
+      "[Smaragdtartály](irontanks:block/emerald_tank)\n\n[Alumíniumtartály](irontanks:block/aluminium_tank)\n\n[Titántartály](irontanks:block/titanium_tank)\n\n[Tartály](buildcraftfactory:block/tank)"
     ],
     "irontanks/block/titanium_tank": [
-      "Több hely a víznek, az olajnak és más ipari folyadékoknak.",
-      "A titántartály kapacitása 256 vödör (256 000 mB). A BuildCraft csöveivel is használható.",
-      "A tartályfejlesztések a tárolt folyadék elvesztése nélkül alakítják át a tartályt.",
-      "Használat",
-      "Az összeillő tartályok egymás fölé helyezve közös folyadékoszlopot alkothatnak. A BuildCraft csövei és gépei is képesek folyadékot tölteni beléjük és kivenni belőlük."
+      "Több hely a folyadékoknak, amelyek mozgásban tartják az ipart.",
+      "Egy 256-vödrös tárolószint, amely volfrám acélhoz vezet. Receptjeihez kompatibilis titánöntvény szükséges.\n\nKapacitás: 256 vödör (256,000 mB) blokkonként.",
+      "Használj egyező helyszíni fejlesztést egy elhelyezett tartály kiürítése nélküli cseréjéhez.",
+      "Működés",
+      "Helyezz a szokásos Iron Tanks tartályokat közvetlenül egymás fölé vagy alá, vagy kombináld őket a szokásos BuildCraft tartályokkal, hogy oszlopot alkossanak. A teljes kapacitás a kompatibilis tartályok összege. Az azonos szinten lévő szomszédos tartályok különállóak maradnak. A folyadékok alulra, a gázok pedig felülre ülepednek. A különböző folyadékok nem keverednek. Használd a szokásos BuildCraft vödrös kölcsönhatásokat, folyadékcsöveket és komparátor kimenetet. Maga a tartály nem pumpálja ki a folyadékot csövön keresztül; használj megfelelő elszívócsövet vagy más gépet, amely leereszti azt.",
+      "Megszerzés és elkészítése",
+      "Készíts egy új Titán Tartályt, rozsdamentes acél tartályt használva bemeneti tartályként.\n\nA megfelelő fémcímkének tartalmaznia kell egy elérhető összetevőt a modpackodban ahhoz, hogy a recept használható legyen.\n\n<recipes_usages stack=\"irontanks:titanium_tank\"/>",
+      "Helyi fejlesztések",
+      "Egy elhelyezett tank esetében tartsd meg a megfelelő fejlesztő tárgyat, és használd a forrástankon. A blokk a helyére kerül, a megosztott blokkállapot-tulajdonságok és a tárolt folyadék átmásolódik, és az új tank kiegyensúlyozza az oszlopát. Egy fejlesztő tárgy felhasználásra kerül a túlélés sikeres teljesítése esetén; a kreatív játékosok megtartják. Egy nem egyező forrástankot nem alakítanak át. Ez különbözik egy új tank készítésétől egy tartály tárggyal a készítőrácsban: használj helybeni fejlesztést, amikor a már elhelyezett blokkban lévő folyadék megőrzése számít.\n\n<chapter name=\"Fejlessz erre a tankra\"/>\n\nRozsdamentes acélból titán tartály fejlesztés: Rozsdamentes acél tartály (128 vödrök) -> Titán tartály (256 vödör).\n\n<recipes_usages stack=\"irontanks:stainlesssteel_titanium_upgrade\"/>\n\n<chapter name=\"Fejlesztés ebből a tankból\"/>\n\nTitánról volfrám acél tartályra fejlesztés: Titán Tartály (256 vödrök) -> Volfrám acél tartály (512 vödör).\n\n<recipes_usages stack=\"irontanks:titanium_tungstensteel_upgrade\"/>",
+      "Kapcsolódó tankok",
+      "[Rozsdamentes acéltartály](irontanks:block/stainlesssteel_tank)\n\n[Volfrámacéltartály](irontanks:block/tungstensteel_tank)\n\n[Tartály](buildcraftfactory:block/tank)"
     ],
     "irontanks/block/tungstensteel_tank": [
-      "Több hely a víznek, az olajnak és más ipari folyadékoknak.",
-      "A volfrámacéltartály kapacitása 512 vödör (512 000 mB). A BuildCraft csöveivel is használható.",
-      "A tartályfejlesztések a tárolt folyadék elvesztése nélkül alakítják át a tartályt.",
-      "Használat",
-      "Az összeillő tartályok egymás fölé helyezve közös folyadékoszlopot alkothatnak. A BuildCraft csövei és gépei is képesek folyadékot tölteni beléjük és kivenni belőlük."
+      "Több hely a folyadékoknak, amelyek mozgásban tartják az ipart.",
+      "A legnagyobb közönséges tartályszint. Receptjeihez kompatibilis volfrám acélöntvény szükséges.\n\nKapacitás: 512 vödör (512,000 mB) blokkonként.",
+      "Használj egyező helyszíni fejlesztést egy elhelyezett tartály kiürítése nélküli cseréjéhez.",
+      "Működés",
+      "Helyezz a szokásos Iron Tanks tartályokat közvetlenül egymás fölé vagy alá, vagy kombináld őket a szokásos BuildCraft tartályokkal, hogy oszlopot alkossanak. A teljes kapacitás a kompatibilis tartályok összege. Az azonos szinten lévő szomszédos tartályok különállóak maradnak. A folyadékok alulra, a gázok pedig felülre ülepednek. A különböző folyadékok nem keverednek. Használd a szokásos BuildCraft vödrös kölcsönhatásokat, folyadékcsöveket és komparátor kimenetet. Maga a tartály nem pumpálja ki a folyadékot csövön keresztül; használj megfelelő elszívócsövet vagy más gépet, amely leereszti azt.",
+      "Megszerzés és elkészítése",
+      "Készíts egy új Volfrám acél tartályt, titán tartályt használva bemeneti tartályként.\n\nA megfelelő fémcímkének tartalmaznia kell egy elérhető összetevőt a modpackodban ahhoz, hogy a recept használható legyen.\n\n<recipes_usages stack=\"irontanks:tungstensteel_tank\"/>",
+      "Helyi fejlesztések",
+      "Egy elhelyezett tank esetében tartsd meg a megfelelő fejlesztő tárgyat, és használd a forrástankon. A blokk a helyére kerül, a megosztott blokkállapot-tulajdonságok és a tárolt folyadék átmásolódik, és az új tank kiegyensúlyozza az oszlopát. Egy fejlesztő tárgy felhasználásra kerül a túlélés sikeres teljesítése esetén; a kreatív játékosok megtartják. Egy nem egyező forrástankot nem alakítanak át. Ez különbözik egy új tank készítésétől egy tartály tárggyal a készítőrácsban: használj helybeni fejlesztést, amikor a már elhelyezett blokkban lévő folyadék megőrzése számít.\n\n<chapter name=\"Fejlessz erre a tankra\"/>\n\nTitánról volfrám acél tartályra fejlesztés: Titán Tartály (256 vödrök) -> Volfrám acél tartály (512 vödör).\n\n<recipes_usages stack=\"irontanks:titanium_tungstensteel_upgrade\"/>\n\nEhhez a szinthez nincs további helyszíni fejlesztés.",
+      "Kapcsolódó tankok",
+      "[Titántartály](irontanks:block/titanium_tank)\n\n[Tartály](buildcraftfactory:block/tank)"
     ],
     "irontanks/block/void_tank": [
-      "A fölösleges folyadékok végleges eltávolítására.",
-      "A megsemmisítő tartály tickenként legfeljebb 80 mB folyadékot semmisít meg.",
-      "A tartályba került folyadékot nem lehet visszanyerni.",
-      "Használat",
-      "Függőlegesen összekapcsolható a kompatibilis tartályokkal. A belé kerülő folyadék végleg megsemmisül."
+      "Több hely a folyadékoknak, amelyek mozgásban tartják az ipart.",
+      "Egy hulladékgyűjtő tartály, nem tárolófejlesztés. 8-vödör (8,000 mB) pufferrel rendelkezik, és ciklusonként akár 80 mB saját tárolt folyadékot is megsemmisít.",
+      "Ennek a speciális tartálynak nincs helyszíni fejlesztési útvonala, és nem csatlakozhat tartályoszlophoz.",
+      "Működés",
+      "Csatlakoztass egy folyadékcsövet, vagy töltsd fel közvetlenül a tartályt. Másodpercenként 20 ketyegéssel legfeljebb 1,600 mB-t tud elpusztítani; egy gyorsabb bemenet feltöltheti a pufferét és tartalékolhatja a csövet. Az Ürességtartály nem tud normál vagy speciális tartályokat egy megosztott folyadékoszlopba csatlakoztatni. Csak a saját tartalmát törli, soha nem egy szomszédos tartály tartalmát. Az értékes folyadékokat külön sorban tartsd.",
+      "Megszerzés és elkészítése",
+      "Készíts normál BuildCraft üvegtartályból, üvegből, fekete festékből és vöröskőporból.\n\n<recipes_usages stack=\"irontanks:void_tank\"/>",
+      "Helyi fejlesztések",
+      "Nincsenek helyszíni fejlesztési tárgyak ehhez a tartályhoz.",
+      "Kapcsolódó tankok",
+      "[Tartály](buildcraftfactory:block/tank)"
     ],
     "irontanks/block/creative_tank": [
-      "Korlátlan folyadékforrás kreatív módban.",
-      "Válassz ki egy folyadékfajtát, és a kreatív tartály annak mennyiségét csökkentés nélkül adja ki.",
-      "A kiválasztott folyadék gyakorlatilag korlátlanul rendelkezésre áll.",
-      "Használat",
-      "A kreatív tartály nem kapcsolódik függőlegesen más tartályokhoz, hogy elkerülje a végtelen folyadékkal működő kiegyenlítő láncokat."
-    ],
-    "irontanks/item/glass_copper_upgrade": [
-      "Fejleszd a tartályt a folyadék kézi átfejtése nélkül.",
-      "A üvegtartályt közvetlenül réztartállyá alakítja a világban.",
-      "Használd a fejlesztőelemet a megfelelő tartályon.",
-      "A folyadék megőrzése",
-      "A fejlesztés során a tárolt folyadék típusa és mennyisége megmarad. A fejlesztőelem csak sikeres átalakításkor fogy el."
-    ],
-    "irontanks/item/glass_iron_upgrade": [
-      "Fejleszd a tartályt a folyadék kézi átfejtése nélkül.",
-      "A üvegtartályt közvetlenül vastartállyá alakítja a világban.",
-      "Használd a fejlesztőelemet a megfelelő tartályon.",
-      "A folyadék megőrzése",
-      "A fejlesztés során a tárolt folyadék típusa és mennyisége megmarad. A fejlesztőelem csak sikeres átalakításkor fogy el."
-    ],
-    "irontanks/item/copper_iron_upgrade": [
-      "Fejleszd a tartályt a folyadék kézi átfejtése nélkül.",
-      "A réztartályt közvetlenül vastartállyá alakítja a világban.",
-      "Használd a fejlesztőelemet a megfelelő tartályon.",
-      "A folyadék megőrzése",
-      "A fejlesztés során a tárolt folyadék típusa és mennyisége megmarad. A fejlesztőelem csak sikeres átalakításkor fogy el."
-    ],
-    "irontanks/item/copper_silver_upgrade": [
-      "Fejleszd a tartályt a folyadék kézi átfejtése nélkül.",
-      "A réztartályt közvetlenül ezüsttartállyá alakítja a világban.",
-      "Használd a fejlesztőelemet a megfelelő tartályon.",
-      "A folyadék megőrzése",
-      "A fejlesztés során a tárolt folyadék típusa és mennyisége megmarad. A fejlesztőelem csak sikeres átalakításkor fogy el."
-    ],
-    "irontanks/item/iron_gold_upgrade": [
-      "Fejleszd a tartályt a folyadék kézi átfejtése nélkül.",
-      "A vastartályt közvetlenül aranytartállyá alakítja a világban.",
-      "Használd a fejlesztőelemet a megfelelő tartályon.",
-      "A folyadék megőrzése",
-      "A fejlesztés során a tárolt folyadék típusa és mennyisége megmarad. A fejlesztőelem csak sikeres átalakításkor fogy el."
-    ],
-    "irontanks/item/silver_gold_upgrade": [
-      "Fejleszd a tartályt a folyadék kézi átfejtése nélkül.",
-      "A ezüsttartályt közvetlenül aranytartállyá alakítja a világban.",
-      "Használd a fejlesztőelemet a megfelelő tartályon.",
-      "A folyadék megőrzése",
-      "A fejlesztés során a tárolt folyadék típusa és mennyisége megmarad. A fejlesztőelem csak sikeres átalakításkor fogy el."
-    ],
-    "irontanks/item/gold_diamond_upgrade": [
-      "Fejleszd a tartályt a folyadék kézi átfejtése nélkül.",
-      "A aranytartályt közvetlenül gyémánttartállyá alakítja a világban.",
-      "Használd a fejlesztőelemet a megfelelő tartályon.",
-      "A folyadék megőrzése",
-      "A fejlesztés során a tárolt folyadék típusa és mennyisége megmarad. A fejlesztőelem csak sikeres átalakításkor fogy el."
-    ],
-    "irontanks/item/diamond_obsidian_upgrade": [
-      "Fejleszd a tartályt a folyadék kézi átfejtése nélkül.",
-      "A gyémánttartályt közvetlenül obszidiántartállyá alakítja a világban.",
-      "Használd a fejlesztőelemet a megfelelő tartályon.",
-      "A folyadék megőrzése",
-      "A fejlesztés során a tárolt folyadék típusa és mennyisége megmarad. A fejlesztőelem csak sikeres átalakításkor fogy el."
-    ],
-    "irontanks/item/diamond_emerald_upgrade": [
-      "Fejleszd a tartályt a folyadék kézi átfejtése nélkül.",
-      "A gyémánttartályt közvetlenül smaragdtartállyá alakítja a világban.",
-      "Használd a fejlesztőelemet a megfelelő tartályon.",
-      "A folyadék megőrzése",
-      "A fejlesztés során a tárolt folyadék típusa és mennyisége megmarad. A fejlesztőelem csak sikeres átalakításkor fogy el."
-    ],
-    "irontanks/item/diamond_aluminium_upgrade": [
-      "Fejleszd a tartályt a folyadék kézi átfejtése nélkül.",
-      "A gyémánttartályt közvetlenül alumíniumtartállyá alakítja a világban.",
-      "Használd a fejlesztőelemet a megfelelő tartályon.",
-      "A folyadék megőrzése",
-      "A fejlesztés során a tárolt folyadék típusa és mennyisége megmarad. A fejlesztőelem csak sikeres átalakításkor fogy el."
-    ],
-    "irontanks/item/emerald_stainlesssteel_upgrade": [
-      "Fejleszd a tartályt a folyadék kézi átfejtése nélkül.",
-      "A smaragdtartályt közvetlenül rozsdamentes acéltartállyá alakítja a világban.",
-      "Használd a fejlesztőelemet a megfelelő tartályon.",
-      "A folyadék megőrzése",
-      "A fejlesztés során a tárolt folyadék típusa és mennyisége megmarad. A fejlesztőelem csak sikeres átalakításkor fogy el."
-    ],
-    "irontanks/item/aluminium_stainlesssteel_upgrade": [
-      "Fejleszd a tartályt a folyadék kézi átfejtése nélkül.",
-      "A alumíniumtartályt közvetlenül rozsdamentes acéltartállyá alakítja a világban.",
-      "Használd a fejlesztőelemet a megfelelő tartályon.",
-      "A folyadék megőrzése",
-      "A fejlesztés során a tárolt folyadék típusa és mennyisége megmarad. A fejlesztőelem csak sikeres átalakításkor fogy el."
-    ],
-    "irontanks/item/stainlesssteel_titanium_upgrade": [
-      "Fejleszd a tartályt a folyadék kézi átfejtése nélkül.",
-      "A rozsdamentes acéltartályt közvetlenül titántartállyá alakítja a világban.",
-      "Használd a fejlesztőelemet a megfelelő tartályon.",
-      "A folyadék megőrzése",
-      "A fejlesztés során a tárolt folyadék típusa és mennyisége megmarad. A fejlesztőelem csak sikeres átalakításkor fogy el."
-    ],
-    "irontanks/item/titanium_tungstensteel_upgrade": [
-      "Fejleszd a tartályt a folyadék kézi átfejtése nélkül.",
-      "A titántartályt közvetlenül volfrámacéltartállyá alakítja a világban.",
-      "Használd a fejlesztőelemet a megfelelő tartályon.",
-      "A folyadék megőrzése",
-      "A fejlesztés során a tárolt folyadék típusa és mennyisége megmarad. A fejlesztőelem csak sikeres átalakításkor fogy el."
+      "Több hely a folyadékoknak, amelyek mozgásban tartják az ipart.",
+      "Csak kreatív forrás 1-vödör (1,000 mB) pufferrel. A konfigurált folyadékot ismételten ellátja anélkül, hogy a tárolt mennyiséget felhasználná.",
+      "Ennek a speciális tartálynak nincs helyszíni fejlesztési útvonala, és nem csatlakozhat tartályoszlophoz.",
+      "Működés",
+      "Töltsd fel a betáplálni kívánt folyadékkal, majd használj megfelelő folyadékkiszívó csövet vagy egy olyan gépet, amely leereszti. Az ismételt leeresztések a tárolt mennyiség csökkentése nélkül visszajuttatják a folyadékot. A Kreatív Tartály nem csatlakozik egyetlen függőleges tartályoszlophoz sem. Az átszállításonként szállított mennyiséget továbbra is korlátozza a leeresztési kérés és a tárolt puffer; nem kényszeríti a folyadékot a szomszédos gépekbe. Ehhez a tartályhoz nincs túlélő-craft recept vagy helyszíni fejlesztés.",
+      "Megszerzés és elkészítése",
+      "Szerezd meg a blokkot a kreatív készletből vagy a parancsokból.",
+      "Helyi fejlesztések",
+      "Nincsenek helyszíni fejlesztési tárgyak ehhez a tartályhoz.",
+      "Kapcsolódó tankok",
+      "[Tartály](buildcraftfactory:block/tank)"
     ]
   }
 }

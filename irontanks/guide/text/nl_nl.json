@@ -4,192 +4,172 @@
   "pages": {
     "irontanks/block/copper_tank": [
       "Meer ruimte voor de vloeistoffen die de industrie draaiende houden.",
-      "Een met BuildCraft compatibele tank met een inhoud van 27 emmers (27.000 mB).",
-      "Een tankupgrade verandert het materiaal van de tank zonder dat de opgeslagen vloeistof verloren gaat.",
+      "Een vroege metaalopslaglaag, met 11 meer emmers per blok dan de standaard 16-emmer BuildCraft tank.\n\nCapaciteit: 27 emmers (27,000 mB) per blok.",
+      "Gebruik een bijpassende in-place upgrade om een ​​geplaatste tank te wijzigen zonder deze leeg te maken.",
       "Werking",
-      "Je kunt compatibele tanks boven elkaar plaatsen om één vloeistofkolom te vormen. BuildCraft-vloeistofpijpen en machines kunnen vloeistof aan- en afvoeren."
+      "Plaats gewone Iron Tanks tanks direct boven of onder elkaar, of combineer ze met normale BuildCraft tanks om een ​​kolom te vormen. De totale capaciteit is de som van de compatibele tanks. Aangrenzende tanks op hetzelfde niveau blijven gescheiden. Vloeistoffen zakken naar de bodem en gassen naar boven. Verschillende vloeistoffen mengen niet. Gebruik de gebruikelijke BuildCraft emmerinteracties, vloeistofleidingen en comparatoruitvoer. De tank zelf pompt geen vloeistof via een leiding af; gebruik een geschikte afzuigleiding of een andere machine die de vloeistof afvoert.",
+      "Verkrijgen en maken",
+      "Maak een nieuwe koperen tank met een BuildCraft glazen tank als invoertank.\n\n<recipes_usages stack=\"irontanks:copper_tank\"/>",
+      "Upgrades ter plaatse",
+      "Voor een geplaatste tank, houd het bijbehorende upgrade-item vast en gebruik het op de brontank. Het blok wordt ter plaatse vervangen, gedeelde blokstatus-eigenschappen en de opgeslagen vloeistof worden gekopieerd en de nieuwe tank balanceert zijn kolom. Eén upgrade-item wordt verbruikt bij succes in de overlevingsmodus; spelers in de creatieve modus behouden het. Een brontank met een afwijkend item wordt niet omgezet. Dit is anders dan het maken van een nieuwe tank met een tankitem in het crafting-raster: gebruik een upgrade ter plaatse wanneer het behoud van de vloeistof die zich al in een geplaatst blok bevindt belangrijk is.\n\n<chapter name=\"Upgrade naar deze tank\"/>\n\nUpgrade van glazen naar koperen tank: BuildCraft Glazen tank (16 emmers) -> Koperen tank (27 emmers).\n\n<recipes_usages stack=\"irontanks:glass_copper_upgrade\"/>\n\n<chapter name=\"Upgrade van deze tank\"/>\n\nUpgrade van koper naar ijzeren tank: Koperen tank (27 emmers) -> IJzeren tank (32 emmers).\n\n<recipes_usages stack=\"irontanks:copper_iron_upgrade\"/>\n\nUpgrade van koper naar zilveren tank: Koperen tank (27 emmers) -> Zilveren tank (43 emmers).\n\n<recipes_usages stack=\"irontanks:copper_silver_upgrade\"/>",
+      "Gerelateerde tanks",
+      "[Tank](buildcraftfactory:block/tank)\n\n[IJzeren tank](irontanks:block/iron_tank)\n\n[Zilveren tank](irontanks:block/silver_tank)"
     ],
     "irontanks/block/iron_tank": [
       "Meer ruimte voor de vloeistoffen die de industrie draaiende houden.",
-      "Een met BuildCraft compatibele tank met een inhoud van 32 emmers (32.000 mB).",
-      "Een tankupgrade verandert het materiaal van de tank zonder dat de opgeslagen vloeistof verloren gaat.",
+      "Een basislaag voor ijzeropslag. De twee routes, van glas of koper, bieden een keuze aan materialen en voortgang.\n\nCapaciteit: 32 emmers (32,000 mB) per blok.",
+      "Gebruik een bijpassende in-place upgrade om een ​​geplaatste tank te wijzigen zonder deze leeg te maken.",
       "Werking",
-      "Je kunt compatibele tanks boven elkaar plaatsen om één vloeistofkolom te vormen. BuildCraft-vloeistofpijpen en machines kunnen vloeistof aan- en afvoeren."
+      "Plaats gewone Iron Tanks tanks direct boven of onder elkaar, of combineer ze met normale BuildCraft tanks om een ​​kolom te vormen. De totale capaciteit is de som van de compatibele tanks. Aangrenzende tanks op hetzelfde niveau blijven gescheiden. Vloeistoffen zakken naar de bodem en gassen naar boven. Verschillende vloeistoffen mengen niet. Gebruik de gebruikelijke BuildCraft emmerinteracties, vloeistofleidingen en comparatoruitvoer. De tank zelf pompt geen vloeistof via een leiding naar buiten; gebruik een geschikte afzuigleiding of een andere machine die de vloeistof afvoert. Een ijzeren tank onder een koperen tank vormt een 59-emmerkolom wanneer beide compatibele vloeistof bevatten.",
+      "Verkrijgen en maken",
+      "Maak een nieuwe ijzeren tank met een koperen tank als invoertank.\n\nMaak een nieuwe ijzeren tank met een glazen tank van BuildCraft als inputtank.\n\nEen apart recept gebruikt een ijzeren tank om een ​​zilveren tank te maken, maar er is geen item om ijzer direct naar zilver te upgraden.\n\n<recipes_usages stack=\"irontanks:iron_tank\"/>",
+      "Upgrades ter plaatse",
+      "Voor een geplaatste tank, houd het bijbehorende upgrade-item vast en gebruik het op de brontank. Het blok wordt ter plaatse vervangen, gedeelde blokstatus-eigenschappen en de opgeslagen vloeistof worden gekopieerd en de nieuwe tank balanceert zijn kolom. Eén upgrade-item wordt verbruikt bij succes in de overlevingsmodus; spelers in de creatieve modus behouden het. Een brontank met een afwijkend item wordt niet omgezet. Dit is anders dan het maken van een nieuwe tank met een tankitem in het crafting-raster: gebruik een upgrade ter plaatse wanneer het behoud van de vloeistof die zich al in een geplaatst blok bevindt belangrijk is.\n\n<chapter name=\"Upgrade naar deze tank\"/>\n\nUpgrade van glazen tank naar ijzeren tank: Glazen tank van BuildCraft (16 emmers) -> IJzeren tank (32 emmers).\n\n<recipes_usages stack=\"irontanks:glass_iron_upgrade\"/>\n\nUpgrade van koper naar ijzeren tank: Koperen tank (27 emmers) -> IJzeren tank (32 emmers).\n\n<recipes_usages stack=\"irontanks:copper_iron_upgrade\"/>\n\n<chapter name=\"Upgrade van deze tank\"/>\n\nUpgrade van ijzeren tank naar gouden tank: IJzeren tank (32 emmers) -> Gouden tank (48 emmers).\n\n<recipes_usages stack=\"irontanks:iron_gold_upgrade\"/>",
+      "Gerelateerde tanks",
+      "[Tank](buildcraftfactory:block/tank)\n\n[Koperen tank](irontanks:block/copper_tank)\n\n[Gouden tank](irontanks:block/gold_tank)\n\n[Zilveren tank](irontanks:block/silver_tank)"
     ],
     "irontanks/block/silver_tank": [
       "Meer ruimte voor de vloeistoffen die de industrie draaiende houden.",
-      "Een met BuildCraft compatibele tank met een inhoud van 43 emmers (43.000 mB).",
-      "Een tankupgrade verandert het materiaal van de tank zonder dat de opgeslagen vloeistof verloren gaat.",
+      "Een alternatief met een grotere capaciteit voor ijzer vóór goud. Voor zilverrecepten is een compatibele zilverstaaf nodig, die door een andere mod wordt geleverd.\n\nCapaciteit: 43 emmers (43,000 mB) per blok.",
+      "Gebruik een bijpassende in-place upgrade om een ​​geplaatste tank te wijzigen zonder deze leeg te maken.",
       "Werking",
-      "Je kunt compatibele tanks boven elkaar plaatsen om één vloeistofkolom te vormen. BuildCraft-vloeistofpijpen en machines kunnen vloeistof aan- en afvoeren."
+      "Plaats gewone Iron Tanks tanks direct boven of onder elkaar, of combineer ze met normale BuildCraft tanks om een ​​kolom te vormen. De totale capaciteit is de som van de compatibele tanks. Aangrenzende tanks op hetzelfde niveau blijven gescheiden. Vloeistoffen zakken naar de bodem en gassen naar boven. Verschillende vloeistoffen mengen niet. Gebruik de gebruikelijke BuildCraft emmerinteracties, vloeistofleidingen en comparatoruitvoer. De tank zelf pompt geen vloeistof via een leiding af; gebruik een geschikte afzuigleiding of een andere machine die de vloeistof afvoert.",
+      "Verkrijgen en maken",
+      "Maak een nieuwe zilveren tank met een koperen tank als invoertank.\n\nMaak een nieuwe zilveren tank met een ijzeren tank als invoertank.\n\nIJzer naar zilver is alleen beschikbaar als craftingrecept. Er is geen item dat direct ijzer naar zilver kan upgraden; de upgrade van koper naar zilver is de ondersteunde optie.\n\nDe bijbehorende metaaltag moet een beschikbaar ingrediënt in je modpack bevatten om het recept te kunnen gebruiken.\n\n<recipes_usages stack=\"irontanks:silver_tank\"/>",
+      "Upgrades ter plaatse",
+      "Voor een geplaatste tank, houd het bijbehorende upgrade-item vast en gebruik het op de brontank. Het blok wordt ter plaatse vervangen, gedeelde blokstatus-eigenschappen en de opgeslagen vloeistof worden gekopieerd en de nieuwe tank balanceert zijn kolom. Eén upgrade-item wordt verbruikt bij succes in de overlevingsmodus; spelers in de creatieve modus behouden het. Een brontank met een afwijkend item wordt niet omgezet. Dit is anders dan het maken van een nieuwe tank met een tankitem in het crafting-raster: gebruik een upgrade ter plaatse wanneer het behoud van de vloeistof die zich al in een geplaatst blok bevindt belangrijk is.\n\n<chapter name=\"Upgrade naar deze tank\"/>\n\nUpgrade van koper naar zilveren tank: Koperen tank (27 emmers) -> Zilveren tank (43 emmers).\n\n<recipes_usages stack=\"irontanks:copper_silver_upgrade\"/>\n\n<chapter name=\"Upgrade van deze tank\"/>\n\nUpgrade van zilver naar goud: Zilveren tank (43 emmers) -> Gouden tank (48 emmers).\n\n<recipes_usages stack=\"irontanks:silver_gold_upgrade\"/>",
+      "Gerelateerde tanks",
+      "[Koperen tank](irontanks:block/copper_tank)\n\n[Gouden tank](irontanks:block/gold_tank)\n\n[IJzeren tank](irontanks:block/iron_tank)\n\n[Tank](buildcraftfactory:block/tank)"
     ],
     "irontanks/block/gold_tank": [
       "Meer ruimte voor de vloeistoffen die de industrie draaiende houden.",
-      "Een met BuildCraft compatibele tank met een inhoud van 48 emmers (48.000 mB).",
-      "Een tankupgrade verandert het materiaal van de tank zonder dat de opgeslagen vloeistof verloren gaat.",
+      "De volgende opslaglaag na ijzer of zilver, en de gebruikelijke route naar diamant.\n\nCapaciteit: 48 emmers (48,000 mB) per blok.",
+      "Gebruik een bijpassende in-place upgrade om een ​​geplaatste tank te wijzigen zonder deze leeg te maken.",
       "Werking",
-      "Je kunt compatibele tanks boven elkaar plaatsen om één vloeistofkolom te vormen. BuildCraft-vloeistofpijpen en machines kunnen vloeistof aan- en afvoeren."
+      "Plaats gewone Iron Tanks tanks direct boven of onder elkaar, of combineer ze met normale BuildCraft tanks om een ​​kolom te vormen. De totale capaciteit is de som van de compatibele tanks. Aangrenzende tanks op hetzelfde niveau blijven gescheiden. Vloeistoffen zakken naar de bodem en gassen naar boven. Verschillende vloeistoffen mengen niet. Gebruik de gebruikelijke BuildCraft emmerinteracties, vloeistofleidingen en comparatoruitvoer. De tank zelf pompt geen vloeistof via een leiding af; gebruik een geschikte afzuigleiding of een andere machine die de vloeistof afvoert.",
+      "Verkrijgen en maken",
+      "Maak een nieuwe gouden tank met een ijzeren tank als inputtank.\n\nMaak een nieuwe gouden tank met een zilveren tank als inputtank.\n\n<recipes_usages stack=\"irontanks:gold_tank\"/>",
+      "Upgrades ter plaatse",
+      "Voor een geplaatste tank, houd het bijbehorende upgrade-item vast en gebruik het op de brontank. Het blok wordt ter plaatse vervangen, gedeelde blokstatus-eigenschappen en de opgeslagen vloeistof worden gekopieerd en de nieuwe tank balanceert zijn kolom. Eén upgrade-item wordt verbruikt bij succes in de overlevingsmodus; spelers in de creatieve modus behouden het. Een brontank met een afwijkend item wordt niet omgezet. Dit is anders dan het maken van een nieuwe tank met een tankitem in het crafting-raster: gebruik een upgrade ter plaatse wanneer het behoud van de vloeistof die zich al in een geplaatst blok bevindt belangrijk is.\n\n<chapter name=\"Upgrade naar deze tank\"/>\n\nUpgrade van ijzeren tank naar gouden tank: IJzeren tank (32 emmers) -> Gouden tank (48 emmers).\n\n<recipes_usages stack=\"irontanks:iron_gold_upgrade\"/>\n\nUpgrade van zilver naar goud: Zilveren tank (43 emmers) -> Gouden tank (48 emmers).\n\n<recipes_usages stack=\"irontanks:silver_gold_upgrade\"/>\n\n<chapter name=\"Upgrade van deze tank\"/>\n\nUpgrade van gouden naar diamanten tank: Gouden tank (48 emmers) -> Diamanten tank (64 emmers).\n\n<recipes_usages stack=\"irontanks:gold_diamond_upgrade\"/>",
+      "Gerelateerde tanks",
+      "[IJzeren tank](irontanks:block/iron_tank)\n\n[Zilveren tank](irontanks:block/silver_tank)\n\n[Diamanten tank](irontanks:block/diamond_tank)\n\n[Tank](buildcraftfactory:block/tank)"
     ],
     "irontanks/block/diamond_tank": [
       "Meer ruimte voor de vloeistoffen die de industrie draaiende houden.",
-      "Een met BuildCraft compatibele tank met een inhoud van 64 emmers (64.000 mB).",
-      "Een tankupgrade verandert het materiaal van de tank zonder dat de opgeslagen vloeistof verloren gaat.",
+      "Een opslagniveau van 64 emmers met drie upgrade-opties: explosiebestendigheid, smaragd of aluminium.\n\nCapaciteit: 64 emmers (64,000 mB) per blok.",
+      "Gebruik een bijpassende in-place upgrade om een ​​geplaatste tank te wijzigen zonder deze leeg te maken.",
       "Werking",
-      "Je kunt compatibele tanks boven elkaar plaatsen om één vloeistofkolom te vormen. BuildCraft-vloeistofpijpen en machines kunnen vloeistof aan- en afvoeren."
+      "Plaats gewone Iron Tanks tanks direct boven of onder elkaar, of combineer ze met normale BuildCraft tanks om een ​​kolom te vormen. De totale capaciteit is de som van de compatibele tanks. Aangrenzende tanks op hetzelfde niveau blijven gescheiden. Vloeistoffen zakken naar de bodem en gassen naar boven. Verschillende vloeistoffen mengen niet. Gebruik de gebruikelijke BuildCraft emmerinteracties, vloeistofleidingen en comparatoruitvoer. De tank zelf pompt geen vloeistof via een leiding af; gebruik een geschikte afzuigleiding of een andere machine die de vloeistof afvoert.",
+      "Verkrijgen en maken",
+      "Maak een nieuwe diamanten tank met een gouden tank als inputtank.\n\n<recipes_usages stack=\"irontanks:diamond_tank\"/>",
+      "Upgrades ter plaatse",
+      "Voor een geplaatste tank, houd het bijbehorende upgrade-item vast en gebruik het op de brontank. Het blok wordt ter plaatse vervangen, gedeelde blokstatus-eigenschappen en de opgeslagen vloeistof worden gekopieerd en de nieuwe tank balanceert zijn kolom. Eén upgrade-item wordt verbruikt bij succes in de overlevingsmodus; spelers in de creatieve modus behouden het. Een brontank met een afwijkend item wordt niet omgezet. Dit is anders dan het maken van een nieuwe tank met een tankitem in het crafting-raster: gebruik een upgrade ter plaatse wanneer het behoud van de vloeistof die zich al in een geplaatst blok bevindt belangrijk is.\n\n<chapter name=\"Upgrade naar deze tank\"/>\n\nUpgrade van gouden naar diamanten tank: Gouden tank (48 emmers) -> Diamanten tank (64 emmers).\n\n<recipes_usages stack=\"irontanks:gold_diamond_upgrade\"/>\n\n<chapter name=\"Upgrade van deze tank\"/>\n\nUpgrade van diamanttank naar obsidiaantank: Diamanttank (64 emmers) -> Obsidiaantank (64 emmers).\n\n<recipes_usages stack=\"irontanks:diamond_obsidian_upgrade\"/>\n\nUpgrade van diamanttank naar smaragdtank: Diamanttank (64 emmers) -> Smaragdtank (96 emmers).\n\n<recipes_usages stack=\"irontanks:diamond_emerald_upgrade\"/>\n\nUpgrade van diamanttank naar aluminiumtank: Diamanttank (64 emmers) -> Aluminiumtank (96 emmers).\n\n<recipes_usages stack=\"irontanks:diamond_aluminium_upgrade\"/>",
+      "Gerelateerde tanks",
+      "[Gouden tank](irontanks:block/gold_tank)\n\n[Obsidiaantank](irontanks:block/obsidian_tank)\n\n[Smaragden tank](irontanks:block/emerald_tank)\n\n[Aluminiumtank](irontanks:block/aluminium_tank)\n\n[Tank](buildcraftfactory:block/tank)"
     ],
     "irontanks/block/obsidian_tank": [
       "Meer ruimte voor de vloeistoffen die de industrie draaiende houden.",
-      "Een met BuildCraft compatibele tank met een inhoud van 64 emmers (64.000 mB).",
-      "Een tankupgrade verandert het materiaal van de tank zonder dat de opgeslagen vloeistof verloren gaat.",
+      "Een alternatief voor diamanttanks met dezelfde capaciteit en een veel grotere explosiebestendigheid. Het maakt gebruik van dezelfde vloeistofmechanica als gewone tanks.\n\nCapaciteit: 64 emmers (64,000 mB) per blok.",
+      "Gebruik een bijpassende in-place upgrade om een ​​geplaatste tank te wijzigen zonder deze leeg te maken.",
       "Werking",
-      "Je kunt compatibele tanks boven elkaar plaatsen om één vloeistofkolom te vormen. BuildCraft-vloeistofpijpen en machines kunnen vloeistof aan- en afvoeren."
+      "Plaats gewone Iron Tanks tanks direct boven of onder elkaar, of combineer ze met normale BuildCraft tanks om een ​​kolom te vormen. De totale capaciteit is de som van de compatibele tanks. Aangrenzende tanks op hetzelfde niveau blijven gescheiden. Vloeistoffen zakken naar de bodem en gassen naar boven. Verschillende vloeistoffen mengen niet. Gebruik de gebruikelijke BuildCraft emmerinteracties, vloeistofleidingen en comparatoruitvoer. De tank zelf pompt geen vloeistof via een leiding af; gebruik een geschikte afzuigleiding of een andere machine die de vloeistof afvoert.",
+      "Verkrijgen en maken",
+      "Maak een nieuwe Obsidiaantank met een Diamantentank als invoertank.\n\nKies obsidiaan voor explosiebestendigheid, niet voor extra vloeistofcapaciteit. Diamant en obsidiaan hebben elk een capaciteit van 64 emmers.\n\n<recipes_usages stack=\"irontanks:obsidian_tank\"/>",
+      "Upgrades ter plaatse",
+      "Voor een geplaatste tank, houd het bijbehorende upgrade-item vast en gebruik het op de brontank. Het blok wordt ter plaatse vervangen, gedeelde blokstatus-eigenschappen en de opgeslagen vloeistof worden gekopieerd en de nieuwe tank balanceert zijn kolom. Eén upgrade-item wordt verbruikt bij succes in de overlevingsmodus; spelers in de creatieve modus behouden het. Een brontank met een afwijkend item wordt niet omgezet. Dit is anders dan het maken van een nieuwe tank met een tankitem in het crafting-raster: gebruik een upgrade ter plaatse wanneer het behoud van de vloeistof die zich al in een geplaatst blok bevindt belangrijk is.\n\n<chapter name=\"Upgrade naar deze tank\"/>\n\nUpgrade van diamanttank naar obsidiaantank: Diamanttank (64 emmers) -> Obsidiaantank (64 emmers).\n\n<recipes_usages stack=\"irontanks:diamond_obsidian_upgrade\"/>\n\nEr zijn geen verdere upgrades beschikbaar voor dit niveau.",
+      "Gerelateerde tanks",
+      "[Diamanten tank](irontanks:block/diamond_tank)\n\n[Tank](buildcraftfactory:block/tank)"
     ],
     "irontanks/block/emerald_tank": [
       "Meer ruimte voor de vloeistoffen die de industrie draaiende houden.",
-      "Een met BuildCraft compatibele tank met een inhoud van 96 emmers (96.000 mB).",
-      "Een tankupgrade verandert het materiaal van de tank zonder dat de opgeslagen vloeistof verloren gaat.",
+      "Een opslagniveau van 96 emmers en één route van diamant naar roestvrij staal.\n\nCapaciteit: 96 emmers (96,000 mB) per blok.",
+      "Gebruik een bijpassende in-place upgrade om een ​​geplaatste tank te wijzigen zonder deze leeg te maken.",
       "Werking",
-      "Je kunt compatibele tanks boven elkaar plaatsen om één vloeistofkolom te vormen. BuildCraft-vloeistofpijpen en machines kunnen vloeistof aan- en afvoeren."
+      "Plaats gewone Iron Tanks tanks direct boven of onder elkaar, of combineer ze met normale BuildCraft tanks om een ​​kolom te vormen. De totale capaciteit is de som van de compatibele tanks. Aangrenzende tanks op hetzelfde niveau blijven gescheiden. Vloeistoffen zakken naar de bodem en gassen naar boven. Verschillende vloeistoffen mengen niet. Gebruik de gebruikelijke BuildCraft emmerinteracties, vloeistofleidingen en comparatoruitvoer. De tank zelf pompt geen vloeistof via een leiding af; gebruik een geschikte afzuigleiding of een andere machine die de vloeistof afvoert.",
+      "Verkrijgen en maken",
+      "Maak een nieuwe Smaragdtank met een Diamantentank als invoertank.\n\n<recipes_usages stack=\"irontanks:emerald_tank\"/>",
+      "Upgrades ter plaatse",
+      "Voor een geplaatste tank, houd het bijbehorende upgrade-item vast en gebruik het op de brontank. Het blok wordt ter plaatse vervangen, gedeelde blokstatus-eigenschappen en de opgeslagen vloeistof worden gekopieerd en de nieuwe tank balanceert zijn kolom. Eén upgrade-item wordt verbruikt bij succes in de overlevingsmodus; spelers in de creatieve modus behouden het. Een brontank met een afwijkend item wordt niet omgezet. Dit is anders dan het maken van een nieuwe tank met een tankitem in het crafting-raster: gebruik een upgrade ter plaatse wanneer het behoud van de vloeistof die zich al in een geplaatst blok bevindt belangrijk is.\n\n<chapter name=\"Upgrade naar deze tank\"/>\n\nUpgrade van diamanttank naar smaragdtank: Diamanttank (64 emmers) -> Smaragdtank (96 emmers).\n\n<recipes_usages stack=\"irontanks:diamond_emerald_upgrade\"/>\n\n<chapter name=\"Upgrade van deze tank\"/>\n\nUpgrade van Smaragd naar Roestvrij Staal: Smaragdtank (96 emmers) -> Roestvrijstalen Tank (128 emmers).\n\n<recipes_usages stack=\"irontanks:emerald_stainlesssteel_upgrade\"/>",
+      "Gerelateerde tanks",
+      "[Diamanten tank](irontanks:block/diamond_tank)\n\n[Roestvaststalen tank](irontanks:block/stainlesssteel_tank)\n\n[Tank](buildcraftfactory:block/tank)"
     ],
     "irontanks/block/aluminium_tank": [
       "Meer ruimte voor de vloeistoffen die de industrie draaiende houden.",
-      "Een met BuildCraft compatibele tank met een inhoud van 96 emmers (96.000 mB).",
-      "Een tankupgrade verandert het materiaal van de tank zonder dat de opgeslagen vloeistof verloren gaat.",
+      "Een alternatief voor smaragd met dezelfde capaciteit. Voor de recepten is een compatibele aluminiumstaaf nodig.\n\nCapaciteit: 96 emmers (96,000 mB) per blok.",
+      "Gebruik een bijpassende in-place upgrade om een ​​geplaatste tank te wijzigen zonder deze leeg te maken.",
       "Werking",
-      "Je kunt compatibele tanks boven elkaar plaatsen om één vloeistofkolom te vormen. BuildCraft-vloeistofpijpen en machines kunnen vloeistof aan- en afvoeren."
+      "Plaats gewone Iron Tanks tanks direct boven of onder elkaar, of combineer ze met normale BuildCraft tanks om een ​​kolom te vormen. De totale capaciteit is de som van de compatibele tanks. Aangrenzende tanks op hetzelfde niveau blijven gescheiden. Vloeistoffen zakken naar de bodem en gassen naar boven. Verschillende vloeistoffen mengen niet. Gebruik de gebruikelijke BuildCraft emmerinteracties, vloeistofleidingen en comparatoruitvoer. De tank zelf pompt geen vloeistof via een leiding af; gebruik een geschikte afzuigleiding of een andere machine die de vloeistof afvoert.",
+      "Verkrijgen en maken",
+      "Maak een nieuwe aluminium tank met een diamanten tank als input.\n\nDe bijbehorende metaaltag moet een beschikbaar ingrediënt in je modpack bevatten om het recept te kunnen gebruiken.\n\n<recipes_usages stack=\"irontanks:aluminium_tank\"/>",
+      "Upgrades ter plaatse",
+      "Voor een geplaatste tank, houd het bijbehorende upgrade-item vast en gebruik het op de brontank. Het blok wordt ter plaatse vervangen, gedeelde blokstatus-eigenschappen en de opgeslagen vloeistof worden gekopieerd en de nieuwe tank balanceert zijn kolom. Eén upgrade-item wordt verbruikt bij succes in de overlevingsmodus; spelers in de creatieve modus behouden het. Een brontank met een afwijkend item wordt niet omgezet. Dit is anders dan het maken van een nieuwe tank met een tankitem in het crafting-raster: gebruik een upgrade ter plaatse wanneer het behoud van de vloeistof die zich al in een geplaatst blok bevindt belangrijk is.\n\n<chapter name=\"Upgrade naar deze tank\"/>\n\nUpgrade van diamanttank naar aluminiumtank: Diamanttank (64 emmers) -> Aluminiumtank (96 emmers).\n\n<recipes_usages stack=\"irontanks:diamond_aluminium_upgrade\"/>\n\n<chapter name=\"Upgrade van deze tank\"/>\n\nUpgrade van aluminium naar roestvrijstalen tank: Aluminium tank (96 emmers) -> Roestvrijstalen tank (128 emmers).\n\n<recipes_usages stack=\"irontanks:aluminium_stainlesssteel_upgrade\"/>",
+      "Gerelateerde tanks",
+      "[Diamanten tank](irontanks:block/diamond_tank)\n\n[Roestvaststalen tank](irontanks:block/stainlesssteel_tank)\n\n[Tank](buildcraftfactory:block/tank)"
     ],
     "irontanks/block/stainlesssteel_tank": [
       "Meer ruimte voor de vloeistoffen die de industrie draaiende houden.",
-      "Een met BuildCraft compatibele tank met een inhoud van 128 emmers (128.000 mB).",
-      "Een tankupgrade verandert het materiaal van de tank zonder dat de opgeslagen vloeistof verloren gaat.",
+      "Een niveau van 128 emmers dat kan worden verkregen uit smaragd of aluminium en leidt tot titanium. Voor de recepten is een compatibele roestvrijstalen staaf nodig.\n\nCapaciteit: 128 emmers (128,000 mB) per blok.",
+      "Gebruik een bijpassende in-place upgrade om een ​​geplaatste tank te wijzigen zonder deze leeg te maken.",
       "Werking",
-      "Je kunt compatibele tanks boven elkaar plaatsen om één vloeistofkolom te vormen. BuildCraft-vloeistofpijpen en machines kunnen vloeistof aan- en afvoeren."
+      "Plaats gewone Iron Tanks tanks direct boven of onder elkaar, of combineer ze met normale BuildCraft tanks om een ​​kolom te vormen. De totale capaciteit is de som van de compatibele tanks. Aangrenzende tanks op hetzelfde niveau blijven gescheiden. Vloeistoffen zakken naar de bodem en gassen naar boven. Verschillende vloeistoffen mengen niet. Gebruik de gebruikelijke BuildCraft emmerinteracties, vloeistofleidingen en comparatoruitvoer. De tank zelf pompt geen vloeistof via een leiding af; gebruik een geschikte afzuigleiding of een andere machine die de vloeistof afvoert.",
+      "Verkrijgen en maken",
+      "Maak een nieuwe roestvrijstalen tank met een aluminium tank als input.\n\nMaak een nieuwe roestvrijstalen tank met een smaragdgroene tank als invoertank.\n\nDe bijbehorende metaaltag moet een beschikbaar ingrediënt in je modpack bevatten om het recept te kunnen gebruiken.\n\n<recipes_usages stack=\"irontanks:stainlesssteel_tank\"/>",
+      "Upgrades ter plaatse",
+      "Voor een geplaatste tank, houd het bijbehorende upgrade-item vast en gebruik het op de brontank. Het blok wordt ter plaatse vervangen, gedeelde blokstatus-eigenschappen en de opgeslagen vloeistof worden gekopieerd en de nieuwe tank balanceert zijn kolom. Eén upgrade-item wordt verbruikt bij succes in de overlevingsmodus; spelers in de creatieve modus behouden het. Een brontank met een afwijkend item wordt niet omgezet. Dit is anders dan het maken van een nieuwe tank met een tankitem in het crafting-raster: gebruik een upgrade ter plaatse wanneer het behoud van de vloeistof die zich al in een geplaatst blok bevindt belangrijk is.\n\n<chapter name=\"Upgrade naar deze tank\"/>\n\nUpgrade van Smaragd naar Roestvrij Staal: Smaragdtank (96 emmers) -> Roestvrijstalen Tank (128 emmers).\n\n<recipes_usages stack=\"irontanks:emerald_stainlesssteel_upgrade\"/>\n\nUpgrade van aluminium naar roestvrijstalen tank: Aluminium tank (96 emmers) -> Roestvrijstalen tank (128 emmers).\n\n<recipes_usages stack=\"irontanks:aluminium_stainlesssteel_upgrade\"/>\n\n<chapter name=\"Upgrade van deze tank\"/>\n\nUpgrade van roestvrijstalen tank naar titanium tank: Roestvrijstalen tank (128 emmers) -> Titanium tank (256 emmers).\n\n<recipes_usages stack=\"irontanks:stainlesssteel_titanium_upgrade\"/>",
+      "Gerelateerde tanks",
+      "[Smaragden tank](irontanks:block/emerald_tank)\n\n[Aluminiumtank](irontanks:block/aluminium_tank)\n\n[Titaniumtank](irontanks:block/titanium_tank)\n\n[Tank](buildcraftfactory:block/tank)"
     ],
     "irontanks/block/titanium_tank": [
       "Meer ruimte voor de vloeistoffen die de industrie draaiende houden.",
-      "Een met BuildCraft compatibele tank met een inhoud van 256 emmers (256.000 mB).",
-      "Een tankupgrade verandert het materiaal van de tank zonder dat de opgeslagen vloeistof verloren gaat.",
+      "Een opslagniveau van 256 emmers dat leidt tot wolfraamstaal. De recepten vereisen een compatibele titaniumstaaf.\n\nCapaciteit: 256 emmers (256,000 mB) per blok.",
+      "Gebruik een bijpassende in-place upgrade om een ​​geplaatste tank te wijzigen zonder deze leeg te maken.",
       "Werking",
-      "Je kunt compatibele tanks boven elkaar plaatsen om één vloeistofkolom te vormen. BuildCraft-vloeistofpijpen en machines kunnen vloeistof aan- en afvoeren."
+      "Plaats gewone Iron Tanks tanks direct boven of onder elkaar, of combineer ze met normale BuildCraft tanks om een ​​kolom te vormen. De totale capaciteit is de som van de compatibele tanks. Aangrenzende tanks op hetzelfde niveau blijven gescheiden. Vloeistoffen zakken naar de bodem en gassen naar boven. Verschillende vloeistoffen mengen niet. Gebruik de gebruikelijke BuildCraft emmerinteracties, vloeistofleidingen en comparatoruitvoer. De tank zelf pompt geen vloeistof via een leiding af; gebruik een geschikte afzuigleiding of een andere machine die de vloeistof afvoert.",
+      "Verkrijgen en maken",
+      "Maak een nieuwe titanium tank met een roestvrijstalen tank als invoertank.\n\nDe bijbehorende metaaltag moet een beschikbaar ingrediënt in je modpack bevatten om het recept te kunnen gebruiken.\n\n<recipes_usages stack=\"irontanks:titanium_tank\"/>",
+      "Upgrades ter plaatse",
+      "Voor een geplaatste tank, houd het bijbehorende upgrade-item vast en gebruik het op de brontank. Het blok wordt ter plaatse vervangen, gedeelde blokstatus-eigenschappen en de opgeslagen vloeistof worden gekopieerd en de nieuwe tank balanceert zijn kolom. Eén upgrade-item wordt verbruikt bij succes in de overlevingsmodus; spelers in de creatieve modus behouden het. Een brontank met een afwijkend item wordt niet omgezet. Dit is anders dan het maken van een nieuwe tank met een tankitem in het crafting-raster: gebruik een upgrade ter plaatse wanneer het behoud van de vloeistof die zich al in een geplaatst blok bevindt belangrijk is.\n\n<chapter name=\"Upgrade naar deze tank\"/>\n\nUpgrade van roestvrijstalen tank naar titanium tank: Roestvrijstalen tank (128 emmers) -> Titanium tank (256 emmers).\n\n<recipes_usages stack=\"irontanks:stainlesssteel_titanium_upgrade\"/>\n\n<chapter name=\"Upgrade van deze tank\"/>\n\nUpgrade van titanium tank naar wolfraamstaal: Titanium tank (256 emmers) -> Wolfraamstaal tank (512 emmers).\n\n<recipes_usages stack=\"irontanks:titanium_tungstensteel_upgrade\"/>",
+      "Gerelateerde tanks",
+      "[Roestvaststalen tank](irontanks:block/stainlesssteel_tank)\n\n[Wolfraamstalen tank](irontanks:block/tungstensteel_tank)\n\n[Tank](buildcraftfactory:block/tank)"
     ],
     "irontanks/block/tungstensteel_tank": [
       "Meer ruimte voor de vloeistoffen die de industrie draaiende houden.",
-      "Een met BuildCraft compatibele tank met een inhoud van 512 emmers (512.000 mB).",
-      "Een tankupgrade verandert het materiaal van de tank zonder dat de opgeslagen vloeistof verloren gaat.",
+      "De grootste gewone tank. Voor de recepten is een compatibele wolfraamstalen staaf nodig.\n\nCapaciteit: 512 emmers (512,000 mB) per blok.",
+      "Gebruik een bijpassende in-place upgrade om een ​​geplaatste tank te wijzigen zonder deze leeg te maken.",
       "Werking",
-      "Je kunt compatibele tanks boven elkaar plaatsen om één vloeistofkolom te vormen. BuildCraft-vloeistofpijpen en machines kunnen vloeistof aan- en afvoeren."
+      "Plaats gewone Iron Tanks tanks direct boven of onder elkaar, of combineer ze met normale BuildCraft tanks om een ​​kolom te vormen. De totale capaciteit is de som van de compatibele tanks. Aangrenzende tanks op hetzelfde niveau blijven gescheiden. Vloeistoffen zakken naar de bodem en gassen naar boven. Verschillende vloeistoffen mengen niet. Gebruik de gebruikelijke BuildCraft emmerinteracties, vloeistofleidingen en comparatoruitvoer. De tank zelf pompt geen vloeistof via een leiding af; gebruik een geschikte afzuigleiding of een andere machine die de vloeistof afvoert.",
+      "Verkrijgen en maken",
+      "Maak een nieuwe wolfraamstalen tank met een titanium tank als inputtank.\n\nDe bijbehorende metaaltag moet een beschikbaar ingrediënt in je modpack bevatten om het recept te kunnen gebruiken.\n\n<recipes_usages stack=\"irontanks:tungstensteel_tank\"/>",
+      "Upgrades ter plaatse",
+      "Voor een geplaatste tank, houd het bijbehorende upgrade-item vast en gebruik het op de brontank. Het blok wordt ter plaatse vervangen, gedeelde blokstatus-eigenschappen en de opgeslagen vloeistof worden gekopieerd en de nieuwe tank balanceert zijn kolom. Eén upgrade-item wordt verbruikt bij succes in de overlevingsmodus; spelers in de creatieve modus behouden het. Een brontank met een afwijkend item wordt niet omgezet. Dit is anders dan het maken van een nieuwe tank met een tankitem in het crafting-raster: gebruik een upgrade ter plaatse wanneer het behoud van de vloeistof die zich al in een geplaatst blok bevindt belangrijk is.\n\n<chapter name=\"Upgrade naar deze tank\"/>\n\nUpgrade van titanium tank naar wolfraamstaal: Titanium tank (256 emmers) -> Wolfraamstaal tank (512 emmers).\n\n<recipes_usages stack=\"irontanks:titanium_tungstensteel_upgrade\"/>\n\nEr zijn geen verdere upgrades beschikbaar voor dit niveau.",
+      "Gerelateerde tanks",
+      "[Titaniumtank](irontanks:block/titanium_tank)\n\n[Tank](buildcraftfactory:block/tank)"
     ],
     "irontanks/block/void_tank": [
-      "Vloeistof die je niet meer nodig hebt, verdwijnt hier.",
-      "Een compacte vernietigingstank die voortdurend maximaal 80 mB vloeistof per tick vernietigt.",
-      "Voer ongewenste vloeistof via een vloeistofpijp naar deze tank af.",
+      "Meer ruimte voor de vloeistoffen die de industrie draaiende houden.",
+      "Een afvoertank, geen opslagupgrade. Hij heeft een buffer van 8-emmers (8,000 mB) en verbruikt tot 80 mB van zijn eigen opgeslagen vloeistof per tick.",
+      "Deze speciale tank heeft geen in-place upgrade pad en kan niet worden aangesloten op een tankkolom.",
       "Werking",
-      "Hij kan verticaal met compatibele tanks worden verbonden. Vloeistof die deze tank binnenkomt, wordt permanent verwijderd."
+      "Sluit een vloeistofleiding aan of vul de tank direct. Met 20 ticks per seconde kan hij maximaal 1,600 mB per seconde vernietigen; een snellere invoer kan de buffer vullen en de leiding verstoppen. De Void Tank kan geen normale of speciale tanks in een gedeelde vloeistofkolom verbinden. Hij verwijdert alleen zijn eigen inhoud, nooit de inhoud van een aangrenzende tank. Bewaar waardevolle vloeistoffen op een aparte leiding.",
+      "Verkrijgen en maken",
+      "Maak deze tank van een normale BuildCraft glazen tank, glas, zwarte kleurstof en redstone-stof.\n\n<recipes_usages stack=\"irontanks:void_tank\"/>",
+      "Upgrades ter plaatse",
+      "Er zijn geen in-place upgrade-items voor deze tank.",
+      "Gerelateerde tanks",
+      "[Tank](buildcraftfactory:block/tank)"
     ],
     "irontanks/block/creative_tank": [
-      "Een onbeperkte bron voor vloeistoffen in de creatieve modus.",
-      "Een vloeistofbrontank voor de Creatieve modus. Zodra er één vloeistoftype in zit, kan hij dit blijven uitvoeren zonder dat de opgeslagen hoeveelheid afneemt.",
-      "Deze tank is bedoeld voor testopstellingen in de creatieve modus.",
+      "Meer ruimte voor de vloeistoffen die de industrie draaiende houden.",
+      "Een bron die alleen in de creatieve modus werkt, met een buffer van 1 (1,000 mB). Hij levert de geconfigureerde vloeistof herhaaldelijk zonder de opgeslagen hoeveelheid te verbruiken.",
+      "Deze speciale tank heeft geen in-place upgrade pad en kan niet worden aangesloten op een tankkolom.",
       "Werking",
-      "De creatieve tank vormt geen gezamenlijke vloeistofkolom met andere tanks. Daardoor kan hij onbeperkt vloeistof leveren zonder de inhoud van andere tanks te beïnvloeden."
-    ],
-    "irontanks/item/glass_copper_upgrade": [
-      "Vergroot de capaciteit, niet het handwerk.",
-      "Verandert een tank van glas direct in de wereld in een tank van koper.",
-      "Gebruik de upgrade op de juiste tank.",
-      "Inhoud behouden",
-      "Gebruik de upgrade op een passende tank. De tank wordt omgezet naar het nieuwe materiaal en behoudt de opgeslagen vloeistof."
-    ],
-    "irontanks/item/glass_iron_upgrade": [
-      "Vergroot de capaciteit, niet het handwerk.",
-      "Verandert een tank van glas direct in de wereld in een tank van ijzer.",
-      "Gebruik de upgrade op de juiste tank.",
-      "Inhoud behouden",
-      "Gebruik de upgrade op een passende tank. De tank wordt omgezet naar het nieuwe materiaal en behoudt de opgeslagen vloeistof."
-    ],
-    "irontanks/item/copper_iron_upgrade": [
-      "Vergroot de capaciteit, niet het handwerk.",
-      "Verandert een tank van koper direct in de wereld in een tank van ijzer.",
-      "Gebruik de upgrade op de juiste tank.",
-      "Inhoud behouden",
-      "Gebruik de upgrade op een passende tank. De tank wordt omgezet naar het nieuwe materiaal en behoudt de opgeslagen vloeistof."
-    ],
-    "irontanks/item/copper_silver_upgrade": [
-      "Vergroot de capaciteit, niet het handwerk.",
-      "Verandert een tank van koper direct in de wereld in een tank van zilver.",
-      "Gebruik de upgrade op de juiste tank.",
-      "Inhoud behouden",
-      "Gebruik de upgrade op een passende tank. De tank wordt omgezet naar het nieuwe materiaal en behoudt de opgeslagen vloeistof."
-    ],
-    "irontanks/item/iron_gold_upgrade": [
-      "Vergroot de capaciteit, niet het handwerk.",
-      "Verandert een tank van ijzer direct in de wereld in een tank van goud.",
-      "Gebruik de upgrade op de juiste tank.",
-      "Inhoud behouden",
-      "Gebruik de upgrade op een passende tank. De tank wordt omgezet naar het nieuwe materiaal en behoudt de opgeslagen vloeistof."
-    ],
-    "irontanks/item/silver_gold_upgrade": [
-      "Vergroot de capaciteit, niet het handwerk.",
-      "Verandert een tank van zilver direct in de wereld in een tank van goud.",
-      "Gebruik de upgrade op de juiste tank.",
-      "Inhoud behouden",
-      "Gebruik de upgrade op een passende tank. De tank wordt omgezet naar het nieuwe materiaal en behoudt de opgeslagen vloeistof."
-    ],
-    "irontanks/item/gold_diamond_upgrade": [
-      "Vergroot de capaciteit, niet het handwerk.",
-      "Verandert een tank van goud direct in de wereld in een tank van diamant.",
-      "Gebruik de upgrade op de juiste tank.",
-      "Inhoud behouden",
-      "Gebruik de upgrade op een passende tank. De tank wordt omgezet naar het nieuwe materiaal en behoudt de opgeslagen vloeistof."
-    ],
-    "irontanks/item/diamond_obsidian_upgrade": [
-      "Vergroot de capaciteit, niet het handwerk.",
-      "Verandert een tank van diamant direct in de wereld in een tank van obsidiaan.",
-      "Gebruik de upgrade op de juiste tank.",
-      "Inhoud behouden",
-      "Gebruik de upgrade op een passende tank. De tank wordt omgezet naar het nieuwe materiaal en behoudt de opgeslagen vloeistof."
-    ],
-    "irontanks/item/diamond_emerald_upgrade": [
-      "Vergroot de capaciteit, niet het handwerk.",
-      "Verandert een tank van diamant direct in de wereld in een tank van smaragd.",
-      "Gebruik de upgrade op de juiste tank.",
-      "Inhoud behouden",
-      "Gebruik de upgrade op een passende tank. De tank wordt omgezet naar het nieuwe materiaal en behoudt de opgeslagen vloeistof."
-    ],
-    "irontanks/item/diamond_aluminium_upgrade": [
-      "Vergroot de capaciteit, niet het handwerk.",
-      "Verandert een tank van diamant direct in de wereld in een tank van aluminium.",
-      "Gebruik de upgrade op de juiste tank.",
-      "Inhoud behouden",
-      "Gebruik de upgrade op een passende tank. De tank wordt omgezet naar het nieuwe materiaal en behoudt de opgeslagen vloeistof."
-    ],
-    "irontanks/item/emerald_stainlesssteel_upgrade": [
-      "Vergroot de capaciteit, niet het handwerk.",
-      "Verandert een tank van smaragd direct in de wereld in een tank van roestvast staal.",
-      "Gebruik de upgrade op de juiste tank.",
-      "Inhoud behouden",
-      "Gebruik de upgrade op een passende tank. De tank wordt omgezet naar het nieuwe materiaal en behoudt de opgeslagen vloeistof."
-    ],
-    "irontanks/item/aluminium_stainlesssteel_upgrade": [
-      "Vergroot de capaciteit, niet het handwerk.",
-      "Verandert een tank van aluminium direct in de wereld in een tank van roestvast staal.",
-      "Gebruik de upgrade op de juiste tank.",
-      "Inhoud behouden",
-      "Gebruik de upgrade op een passende tank. De tank wordt omgezet naar het nieuwe materiaal en behoudt de opgeslagen vloeistof."
-    ],
-    "irontanks/item/stainlesssteel_titanium_upgrade": [
-      "Vergroot de capaciteit, niet het handwerk.",
-      "Verandert een tank van roestvast staal direct in de wereld in een tank van titanium.",
-      "Gebruik de upgrade op de juiste tank.",
-      "Inhoud behouden",
-      "Gebruik de upgrade op een passende tank. De tank wordt omgezet naar het nieuwe materiaal en behoudt de opgeslagen vloeistof."
-    ],
-    "irontanks/item/titanium_tungstensteel_upgrade": [
-      "Vergroot de capaciteit, niet het handwerk.",
-      "Verandert een tank van titanium direct in de wereld in een tank van wolfraamstaal.",
-      "Gebruik de upgrade op de juiste tank.",
-      "Inhoud behouden",
-      "Gebruik de upgrade op een passende tank. De tank wordt omgezet naar het nieuwe materiaal en behoudt de opgeslagen vloeistof."
+      "Vul de tank met de vloeistof die je wilt toevoeren en gebruik vervolgens een geschikte vloeistofafvoerpijp of een machine die de tank leegt. Herhaaldelijk aftappen zorgt ervoor dat de vloeistof terugstroomt zonder dat de opgeslagen hoeveelheid afneemt. De Creative Tank kan niet worden aangesloten op een verticale tankkolom. De hoeveelheid die per overdracht wordt geleverd, is nog steeds beperkt door het aftapverzoek en de opgeslagen buffer; er wordt geen vloeistof in aangrenzende machines geperst. Er is geen survival crafting recept of in-place upgrade voor deze tank.",
+      "Verkrijgen en maken",
+      "Verkrijg het blok via de creatieve inventaris of commando's.",
+      "Upgrades ter plaatse",
+      "Er zijn geen in-place upgrade-items voor deze tank.",
+      "Gerelateerde tanks",
+      "[Tank](buildcraftfactory:block/tank)"
     ]
   }
 }
