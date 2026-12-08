@@ -1,5 +1,11 @@
 {
   "_comment": "File di lingua BuildCraft unificato; completato in base alle chiavi attualmente usate dal codice.",
+  "buildcraft.projecte.recipes": "Ricette di BuildCraft",
+  "buildcraft.projecte.recipes.tooltip": "Include le ricette del tavolo di assemblaggio, dei tubi, delle porte logiche e delle facciate nel calcolo dell’EMC.",
+  "buildcraft.projecte.recipes.button": "Ricette di BuildCraft",
+  "buildcraft.projecte.machines": "Ricette delle macchine di BuildCraft",
+  "buildcraft.projecte.machines.tooltip": "Include le ricette di assemblaggio, programmazione e integrazione dell’API v2 nel calcolo dell’EMC.",
+  "buildcraft.projecte.machines.button": "Ricette delle macchine di BuildCraft",
   "gui.buildcraftlib.physics.paused": "Non disponibile su strutture fisiche",
   "gui.buildcraftlib.update.title": "È disponibile una nuova versione!",
   "gui.buildcraftlib.update.description": "È disponibile una versione più recente BCCE.",
@@ -629,9 +635,10 @@
   "tile.refineryBlock.name": "Raffineria",
   "tile.stampingTableBlock.name": "Tavolo di stampaggio",
   "tile.zonePlannerBlock.tip": "Crea e modifica le aree di lavoro dei robot.",
-  "tip.PipeItemsEmerald": "Tubo di estrazione circolare",
+  "tip.PipeItemsEmerald": "Estrazione filtrata di oggetti (con modalità ciclica opzionale)",
   "tip.PipeItemsEmerald.blacklist": "Lista bloccata",
-  "tip.PipeItemsEmerald.roundrobin": "Ciclico alternato",
+  "tip.PipeItemsEmerald.roundrobin": "Ciclico alternato (salta)",
+  "tip.PipeItemsEmerald.blocking": "Ciclico alternato (attendi)",
   "tip.PipeItemsEmerald.whitelist": "Lista consentita",
   "tip.PipeItemsGold": "Velocizza oggetti",
   "tip.PipeItemsIron": "Dirige oggetti",
@@ -1772,6 +1779,8 @@
   "gui.buildcraft.configuration.world": "Mondo",
   "gui.buildcraft.configuration.server": "Server",
   "gui.buildcraft.configuration.balance": "Bilanciamento",
+  "gui.buildcraft.configuration.enable_balance": "Abilita bilanciamento personalizzato",
+  "gui.buildcraft.configuration.balance_disabled": "È in uso il bilanciamento predefinito",
   "gui.buildcraft.configuration.addons": "Componenti aggiuntivi",
   "gui.buildcraft.configuration.search": "Impostazioni di ricerca...",
   "gui.buildcraft.configuration.general": "Generale",
@@ -2107,5 +2116,7 @@
   "fluid_type.buildcraftenergy.classic.oil": "Petrolio",
   "fluid_type.buildcraftenergy.classic.fuel": "Carburante",
   "item.buildcraftenergy.classic.oil_bucket": "Secchio di petrolio",
-  "item.buildcraftenergy.classic.fuel_bucket": "Secchio di carburante"
+  "item.buildcraftenergy.classic.fuel_bucket": "Secchio di carburante",
+  "config.buildcraft.balance.machines.use_config.name": "Usa il bilanciamento personalizzato delle macchine",
+  "config.buildcraft.balance.robots.use_config.name": "Usa il bilanciamento personalizzato dei robot"
 }

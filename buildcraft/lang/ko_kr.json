@@ -1,5 +1,11 @@
 {
   "_comment": "통합 BuildCraft 언어 파일; 현재 소스에 맞게 보완됨",
+  "buildcraft.projecte.recipes": "BuildCraft 제작법",
+  "buildcraft.projecte.recipes.tooltip": "조립 테이블, 파이프, 게이트 및 외장재 제작법을 EMC 계산에 포함합니다.",
+  "buildcraft.projecte.recipes.button": "BuildCraft 제작법",
+  "buildcraft.projecte.machines": "BuildCraft 기계 제작법",
+  "buildcraft.projecte.machines.tooltip": "API v2의 조립, 프로그래밍 및 통합 제작법을 EMC 계산에 포함합니다.",
+  "buildcraft.projecte.machines.button": "BuildCraft 기계 제작법",
   "gui.buildcraftlib.physics.paused": "물리적 구조물에서 사용할 수 없습니다",
   "gui.buildcraftlib.update.title": "새 버전이 있습니다!",
   "gui.buildcraftlib.update.description": "최신 BCCE 릴리스가 있습니다.",
@@ -629,9 +635,10 @@
   "tile.refineryBlock.name": "정유기",
   "tile.stampingTableBlock.name": "스탬핑 테이블",
   "tile.zonePlannerBlock.tip": "로봇의 작업 영역을 만들고 편집합니다.",
-  "tip.PipeItemsEmerald": "필터를 사용해 아이템을 추출합니다",
+  "tip.PipeItemsEmerald": "필터를 사용한 아이템 추출(순차 분배 가능)",
   "tip.PipeItemsEmerald.blacklist": "차단 목록",
-  "tip.PipeItemsEmerald.roundrobin": "순차 분배",
+  "tip.PipeItemsEmerald.roundrobin": "순차 분배 (건너뛰기)",
+  "tip.PipeItemsEmerald.blocking": "순차 분배 (대기)",
   "tip.PipeItemsEmerald.whitelist": "허용 목록",
   "tip.PipeItemsGold": "아이템 운송 속도를 높입니다",
   "tip.PipeItemsIron": "아이템의 이동 방향을 설정합니다",
@@ -1772,6 +1779,8 @@
   "gui.buildcraft.configuration.world": "월드",
   "gui.buildcraft.configuration.server": "서버",
   "gui.buildcraft.configuration.balance": "밸런스",
+  "gui.buildcraft.configuration.enable_balance": "사용자 지정 밸런스 활성화",
+  "gui.buildcraft.configuration.balance_disabled": "기본 밸런스 사용 중",
   "gui.buildcraft.configuration.addons": "애드온",
   "gui.buildcraft.configuration.search": "설정 검색...",
   "gui.buildcraft.configuration.general": "일반",
@@ -2107,5 +2116,7 @@
   "fluid_type.buildcraftenergy.classic.oil": "원유",
   "fluid_type.buildcraftenergy.classic.fuel": "연료",
   "item.buildcraftenergy.classic.oil_bucket": "석유 양동이",
-  "item.buildcraftenergy.classic.fuel_bucket": "연료 양동이"
+  "item.buildcraftenergy.classic.fuel_bucket": "연료 양동이",
+  "config.buildcraft.balance.machines.use_config.name": "사용자 지정 기계 밸런스 사용",
+  "config.buildcraft.balance.robots.use_config.name": "사용자 지정 로봇 밸런스 사용"
 }

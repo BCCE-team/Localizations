@@ -1,5 +1,11 @@
 {
   "_comment": "統合済みBuildCraft言語ファイル（現在のソースに合わせて補完）",
+  "buildcraft.projecte.recipes": "BuildCraftのレシピ",
+  "buildcraft.projecte.recipes.tooltip": "組立テーブル、パイプ、ゲート、ファサードのレシピをEMCの計算対象にします。",
+  "buildcraft.projecte.recipes.button": "BuildCraftのレシピ",
+  "buildcraft.projecte.machines": "BuildCraftの機械レシピ",
+  "buildcraft.projecte.machines.tooltip": "API v2の組立、プログラミング、統合レシピをEMCの計算対象にします。",
+  "buildcraft.projecte.machines.button": "BuildCraftの機械レシピ",
   "gui.buildcraftlib.physics.paused": "物理構造物では利用できません",
   "gui.buildcraftlib.update.title": "新バージョンが利用可能です！",
   "gui.buildcraftlib.update.description": "より新しいBCCEリリースが利用可能です。",
@@ -629,9 +635,10 @@
   "tile.refineryBlock.name": "精製機",
   "tile.stampingTableBlock.name": "スタンピングテーブル",
   "tile.zonePlannerBlock.tip": "ロボットの作業範囲を作成・編集します。",
-  "tip.PipeItemsEmerald": "フィルター付き搬出パイプ",
+  "tip.PipeItemsEmerald": "フィルター付きアイテム搬出（順番式に対応）",
   "tip.PipeItemsEmerald.blacklist": "ブラックリスト",
-  "tip.PipeItemsEmerald.roundrobin": "順番に抽出",
+  "tip.PipeItemsEmerald.roundrobin": "順番に抽出（スキップ）",
+  "tip.PipeItemsEmerald.blocking": "順番に抽出（待機）",
   "tip.PipeItemsEmerald.whitelist": "ホワイトリスト",
   "tip.PipeItemsGold": "アイテムの搬送速度を上げる",
   "tip.PipeItemsIron": "アイテムを一定方向に流す",
@@ -1772,6 +1779,8 @@
   "gui.buildcraft.configuration.world": "ワールド",
   "gui.buildcraft.configuration.server": "サーバー",
   "gui.buildcraft.configuration.balance": "バランス",
+  "gui.buildcraft.configuration.enable_balance": "カスタムバランスを有効化",
+  "gui.buildcraft.configuration.balance_disabled": "標準のバランスを使用中",
   "gui.buildcraft.configuration.addons": "アドオン",
   "gui.buildcraft.configuration.search": "設定を検索...",
   "gui.buildcraft.configuration.general": "一般",
@@ -2107,5 +2116,7 @@
   "fluid_type.buildcraftenergy.classic.oil": "原油",
   "fluid_type.buildcraftenergy.classic.fuel": "燃料",
   "item.buildcraftenergy.classic.oil_bucket": "原油入りバケツ",
-  "item.buildcraftenergy.classic.fuel_bucket": "燃料入りバケツ"
+  "item.buildcraftenergy.classic.fuel_bucket": "燃料入りバケツ",
+  "config.buildcraft.balance.machines.use_config.name": "機械のカスタムバランスを使用",
+  "config.buildcraft.balance.robots.use_config.name": "ロボットのカスタムバランスを使用"
 }

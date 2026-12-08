@@ -1,5 +1,11 @@
 {
   "_comment": "Yhdistetty BuildCraft-kielitiedosto; täydennetty nykyisen lähdekoodin mukaan",
+  "buildcraft.projecte.recipes": "BuildCraftin reseptit",
+  "buildcraft.projecte.recipes.tooltip": "Sisällyttää kokoonpanopöydän, putkien, porttien ja julkisivujen reseptit EMC-laskentaan.",
+  "buildcraft.projecte.recipes.button": "BuildCraftin reseptit",
+  "buildcraft.projecte.machines": "BuildCraftin konereseptit",
+  "buildcraft.projecte.machines.tooltip": "Sisällyttää API v2:n kokoonpano-, ohjelmointi- ja integrointireseptit EMC-laskentaan.",
+  "buildcraft.projecte.machines.button": "BuildCraftin konereseptit",
   "gui.buildcraftlib.physics.paused": "Ei saatavilla fyysisissä rakenteissa",
   "gui.buildcraftlib.update.title": "Uusi versio on saatavilla!",
   "gui.buildcraftlib.update.description": "Uudempi BCCE-julkaisu on saatavilla.",
@@ -629,9 +635,10 @@
   "tile.refineryBlock.name": "Jalostamo",
   "tile.stampingTableBlock.name": "Leimauspöytä",
   "tile.zonePlannerBlock.tip": "Luo ja muokkaa robottien työalueita.",
-  "tip.PipeItemsEmerald": "Vuorotteleva poistoputki",
+  "tip.PipeItemsEmerald": "Suodatettu esineiden poiminta (vuorottelumahdollisuus)",
   "tip.PipeItemsEmerald.blacklist": "Estoluettelo",
-  "tip.PipeItemsEmerald.roundrobin": "Vuorottelu",
+  "tip.PipeItemsEmerald.roundrobin": "Vuorottelu (ohita)",
+  "tip.PipeItemsEmerald.blocking": "Vuorottelu (odota)",
   "tip.PipeItemsEmerald.whitelist": "Sallittujen luettelo",
   "tip.PipeItemsGold": "Nopeuttaa esineitä",
   "tip.PipeItemsIron": "Ohjaa esineitä haluttuun suuntaan",
@@ -1772,6 +1779,8 @@
   "gui.buildcraft.configuration.world": "Maailma",
   "gui.buildcraft.configuration.server": "Palvelin",
   "gui.buildcraft.configuration.balance": "Tasapaino",
+  "gui.buildcraft.configuration.enable_balance": "Ota mukautettu tasapaino käyttöön",
+  "gui.buildcraft.configuration.balance_disabled": "Käytetään sisäistä tasapainoa",
   "gui.buildcraft.configuration.addons": "Lisäosat",
   "gui.buildcraft.configuration.search": "Hakuasetukset...",
   "gui.buildcraft.configuration.general": "Yleiset",
@@ -2107,5 +2116,7 @@
   "fluid_type.buildcraftenergy.classic.oil": "Öljy",
   "fluid_type.buildcraftenergy.classic.fuel": "Polttoaine",
   "item.buildcraftenergy.classic.oil_bucket": "Öljyämpäri",
-  "item.buildcraftenergy.classic.fuel_bucket": "Polttoaineämpäri"
+  "item.buildcraftenergy.classic.fuel_bucket": "Polttoaineämpäri",
+  "config.buildcraft.balance.machines.use_config.name": "Käytä mukautettua koneiden tasapainoa",
+  "config.buildcraft.balance.robots.use_config.name": "Käytä mukautettua robottien tasapainoa"
 }

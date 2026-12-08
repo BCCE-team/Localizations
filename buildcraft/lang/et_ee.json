@@ -1,5 +1,11 @@
 {
   "_comment": "Ühendatud BuildCrafti keelefail; täiendatud vastavalt praegusele lähtekoodile",
+  "buildcraft.projecte.recipes": "BuildCrafti retseptid",
+  "buildcraft.projecte.recipes.tooltip": "Kaasab kokkupanekulaua, torude, väravate ja fassaadide retseptid EMC arvutusse.",
+  "buildcraft.projecte.recipes.button": "BuildCrafti retseptid",
+  "buildcraft.projecte.machines": "BuildCrafti masinate retseptid",
+  "buildcraft.projecte.machines.tooltip": "Kaasab API v2 kokkupaneku-, programmeerimis- ja integreerimisretseptid EMC arvutusse.",
+  "buildcraft.projecte.machines.button": "BuildCrafti masinate retseptid",
   "gui.buildcraftlib.physics.paused": "Füüsilistes struktuurides pole saadaval",
   "gui.buildcraftlib.update.title": "Uus versioon on saadaval!",
   "gui.buildcraftlib.update.description": "Saadaval on uuem BCCE väljalase.",
@@ -629,9 +635,10 @@
   "tile.refineryBlock.name": "Rafineerimistehas",
   "tile.stampingTableBlock.name": "Stantsimislaud",
   "tile.zonePlannerBlock.tip": "Loob ja muudab robotite tööalasid.",
-  "tip.PipeItemsEmerald": "Võtab esemeid välja ringjärjekorras",
+  "tip.PipeItemsEmerald": "Esemete filtreeritud väljavõtmine (ringjärjekorra võimalus)",
   "tip.PipeItemsEmerald.blacklist": "Keelatud loend",
-  "tip.PipeItemsEmerald.roundrobin": "Ringjärjekord",
+  "tip.PipeItemsEmerald.roundrobin": "Ringjärjekord (jäta vahele)",
+  "tip.PipeItemsEmerald.blocking": "Ringjärjekord (oota)",
   "tip.PipeItemsEmerald.whitelist": "Lubatud loend",
   "tip.PipeItemsGold": "Kiirendab esemeid",
   "tip.PipeItemsIron": "Suunab esemeid",
@@ -1772,6 +1779,8 @@
   "gui.buildcraft.configuration.world": "Maailm",
   "gui.buildcraft.configuration.server": "Server",
   "gui.buildcraft.configuration.balance": "Tasakaal",
+  "gui.buildcraft.configuration.enable_balance": "Luba kohandatud tasakaal",
+  "gui.buildcraft.configuration.balance_disabled": "Kasutusel on sisseehitatud tasakaal",
   "gui.buildcraft.configuration.addons": "Lisandmoodulid",
   "gui.buildcraft.configuration.search": "Otsingu seaded...",
   "gui.buildcraft.configuration.general": "Üldine",
@@ -2107,5 +2116,7 @@
   "fluid_type.buildcraftenergy.classic.oil": "Nafta",
   "fluid_type.buildcraftenergy.classic.fuel": "Kütus",
   "item.buildcraftenergy.classic.oil_bucket": "Naftaämber",
-  "item.buildcraftenergy.classic.fuel_bucket": "Kütuseämber"
+  "item.buildcraftenergy.classic.fuel_bucket": "Kütuseämber",
+  "config.buildcraft.balance.machines.use_config.name": "Kasuta kohandatud masinate tasakaalu",
+  "config.buildcraft.balance.robots.use_config.name": "Kasuta kohandatud robotite tasakaalu"
 }

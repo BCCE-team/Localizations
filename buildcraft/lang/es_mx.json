@@ -1,5 +1,11 @@
 {
   "_comment": "Traducción de BuildCraft al español de México, con las claves usadas actualmente por el mod.",
+  "buildcraft.projecte.recipes": "Recetas de BuildCraft",
+  "buildcraft.projecte.recipes.tooltip": "Incluye las recetas de la mesa de ensamblaje, tuberías, compuertas y fachadas en el cálculo de EMC.",
+  "buildcraft.projecte.recipes.button": "Recetas de BuildCraft",
+  "buildcraft.projecte.machines": "Recetas de máquinas de BuildCraft",
+  "buildcraft.projecte.machines.tooltip": "Incluye las recetas de ensamblaje, programación e integración de la API v2 en el cálculo de EMC.",
+  "buildcraft.projecte.machines.button": "Recetas de máquinas de BuildCraft",
   "gui.buildcraftlib.physics.paused": "No disponible en estructuras físicas",
   "gui.buildcraftlib.update.title": "¡Hay una nueva versión disponible!",
   "gui.buildcraftlib.update.description": "Hay disponible una versión más reciente, la BCCE.",
@@ -629,9 +635,10 @@
   "tile.refineryBlock.name": "Refinería",
   "tile.stampingTableBlock.name": "Mesa de estampado",
   "tile.zonePlannerBlock.tip": "Crea y edita las zonas de trabajo de los robots.",
-  "tip.PipeItemsEmerald": "Tubería de extracción cíclica",
+  "tip.PipeItemsEmerald": "Extracción de objetos con filtro (opción de reparto cíclico)",
   "tip.PipeItemsEmerald.blacklist": "Lista negra",
-  "tip.PipeItemsEmerald.roundrobin": "Reparto cíclico",
+  "tip.PipeItemsEmerald.roundrobin": "Reparto cíclico (omitir)",
+  "tip.PipeItemsEmerald.blocking": "Reparto cíclico (esperar)",
   "tip.PipeItemsEmerald.whitelist": "Lista blanca",
   "tip.PipeItemsGold": "Acelera objetos",
   "tip.PipeItemsIron": "Dirige objetos",
@@ -1772,6 +1779,8 @@
   "gui.buildcraft.configuration.world": "Mundo",
   "gui.buildcraft.configuration.server": "Servidor",
   "gui.buildcraft.configuration.balance": "Equilibrio",
+  "gui.buildcraft.configuration.enable_balance": "Activar el equilibrio personalizado",
+  "gui.buildcraft.configuration.balance_disabled": "Se usa el equilibrio predeterminado",
   "gui.buildcraft.configuration.addons": "Complementos",
   "gui.buildcraft.configuration.search": "Buscar ajustes...",
   "gui.buildcraft.configuration.general": "General",
@@ -2107,5 +2116,7 @@
   "fluid_type.buildcraftenergy.classic.oil": "Petróleo",
   "fluid_type.buildcraftenergy.classic.fuel": "Combustible",
   "item.buildcraftenergy.classic.oil_bucket": "Cubeta de petróleo",
-  "item.buildcraftenergy.classic.fuel_bucket": "Cubeta de combustible"
+  "item.buildcraftenergy.classic.fuel_bucket": "Cubeta de combustible",
+  "config.buildcraft.balance.machines.use_config.name": "Usar el equilibrio personalizado de las máquinas",
+  "config.buildcraft.balance.robots.use_config.name": "Usar el equilibrio personalizado de los robots"
 }

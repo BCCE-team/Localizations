@@ -1,5 +1,11 @@
 {
   "_comment": "Objedinjena BuildCraft jezička datoteka; dopunjena prema trenutnom izvornom kodu",
+  "buildcraft.projecte.recipes": "BuildCraft recepti",
+  "buildcraft.projecte.recipes.tooltip": "Uključuje recepte montažnog stola, cevi, kapija i fasada u proračun EMC-a.",
+  "buildcraft.projecte.recipes.button": "BuildCraft recepti",
+  "buildcraft.projecte.machines": "Recepti BuildCraft mašina",
+  "buildcraft.projecte.machines.tooltip": "Uključuje recepte sklapanja, programiranja i integracije iz API-ja v2 u proračun EMC-a.",
+  "buildcraft.projecte.machines.button": "Recepti BuildCraft mašina",
   "gui.buildcraftlib.physics.paused": "Nije dostupno na fizičkim strukturama",
   "gui.buildcraftlib.update.title": "Nova verzija je dostupna!",
   "gui.buildcraftlib.update.description": "Dostupno je novije izdanje BCCE.",
@@ -629,9 +635,10 @@
   "tile.refineryBlock.name": "Rafinerija",
   "tile.stampingTableBlock.name": "Sto za utiskivanje",
   "tile.zonePlannerBlock.tip": "Pravi i uređuje radne oblasti robota.",
-  "tip.PipeItemsEmerald": "Filtrirano izvlačenje predmeta (uz kružni izbor)",
+  "tip.PipeItemsEmerald": "Filtrirano izvlačenje predmeta (uz mogućnost kružnog izbora)",
   "tip.PipeItemsEmerald.blacklist": "Crna lista",
-  "tip.PipeItemsEmerald.roundrobin": "Kružni redosled",
+  "tip.PipeItemsEmerald.roundrobin": "Kružni redosled (preskoči)",
+  "tip.PipeItemsEmerald.blocking": "Kružni redosled (čekaj)",
   "tip.PipeItemsEmerald.whitelist": "Bela lista",
   "tip.PipeItemsGold": "Ubrzava predmete",
   "tip.PipeItemsIron": "Usmerava predmete",
@@ -1772,6 +1779,8 @@
   "gui.buildcraft.configuration.world": "Svet",
   "gui.buildcraft.configuration.server": "Server",
   "gui.buildcraft.configuration.balance": "Balans",
+  "gui.buildcraft.configuration.enable_balance": "Omogući prilagođeni balans",
+  "gui.buildcraft.configuration.balance_disabled": "Koristi se ugrađeni balans",
   "gui.buildcraft.configuration.addons": "Dodaci",
   "gui.buildcraft.configuration.search": "Podešavanja pretrage...",
   "gui.buildcraft.configuration.general": "Opšte",
@@ -2107,5 +2116,7 @@
   "fluid_type.buildcraftenergy.classic.oil": "Nafta",
   "fluid_type.buildcraftenergy.classic.fuel": "Gorivo",
   "item.buildcraftenergy.classic.oil_bucket": "Kanta nafte",
-  "item.buildcraftenergy.classic.fuel_bucket": "Kanta goriva"
+  "item.buildcraftenergy.classic.fuel_bucket": "Kanta goriva",
+  "config.buildcraft.balance.machines.use_config.name": "Koristi prilagođeni balans mašina",
+  "config.buildcraft.balance.robots.use_config.name": "Koristi prilagođeni balans robota"
 }

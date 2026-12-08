@@ -1,5 +1,11 @@
 {
   "_comment": "Dansk BuildCraft-lokalisering overført fra det oprindelige BuildCraft-Localization-lager og opdateret til den aktuelle version.",
+  "buildcraft.projecte.recipes": "BuildCraft-opskrifter",
+  "buildcraft.projecte.recipes.tooltip": "Medtag opskrifter fra samlebordet samt opskrifter på rør, porte og facader i EMC-beregningen.",
+  "buildcraft.projecte.recipes.button": "BuildCraft-opskrifter",
+  "buildcraft.projecte.machines": "BuildCraft-maskinopskrifter",
+  "buildcraft.projecte.machines.tooltip": "Medtag API v2-opskrifter til samling, programmering og integration i EMC-beregningen.",
+  "buildcraft.projecte.machines.button": "BuildCraft-maskinopskrifter",
   "gui.buildcraftlib.physics.paused": "Ikke tilgængelig på fysiske strukturer",
   "gui.buildcraftlib.update.title": "En ny version er tilgængelig!",
   "gui.buildcraftlib.update.description": "En nyere BCCE udgivelse er tilgængelig.",
@@ -629,9 +635,10 @@
   "tile.refineryBlock.name": "Raffinaderi",
   "tile.stampingTableBlock.name": "Stempelbord",
   "tile.zonePlannerBlock.tip": "Opretter og redigerer robotternes arbejdsområder.",
-  "tip.PipeItemsEmerald": "Rundgangssorteret udtrækningsrør",
+  "tip.PipeItemsEmerald": "Filtreret udtræk af genstande (med mulighed for rundgang)",
   "tip.PipeItemsEmerald.blacklist": "Sortliste",
-  "tip.PipeItemsEmerald.roundrobin": "På skift",
+  "tip.PipeItemsEmerald.roundrobin": "På skift (spring over)",
+  "tip.PipeItemsEmerald.blocking": "På skift (vent)",
   "tip.PipeItemsEmerald.whitelist": "Hvidliste",
   "tip.PipeItemsGold": "Sætter fart på genstande",
   "tip.PipeItemsIron": "Styrer genstandenes retning",
@@ -1772,6 +1779,8 @@
   "gui.buildcraft.configuration.world": "Verden",
   "gui.buildcraft.configuration.server": "Server",
   "gui.buildcraft.configuration.balance": "Balance",
+  "gui.buildcraft.configuration.enable_balance": "Aktivér brugerdefineret balance",
+  "gui.buildcraft.configuration.balance_disabled": "Bruger indbygget balance",
   "gui.buildcraft.configuration.addons": "Tilføjelser",
   "gui.buildcraft.configuration.search": "Søgeindstillinger...",
   "gui.buildcraft.configuration.general": "Generelt",
@@ -2107,5 +2116,7 @@
   "fluid_type.buildcraftenergy.classic.oil": "Olie",
   "fluid_type.buildcraftenergy.classic.fuel": "Brændstof",
   "item.buildcraftenergy.classic.oil_bucket": "Oliespand",
-  "item.buildcraftenergy.classic.fuel_bucket": "Brændstofspand"
+  "item.buildcraftenergy.classic.fuel_bucket": "Brændstofspand",
+  "config.buildcraft.balance.machines.use_config.name": "Brug brugerdefineret maskinbalance",
+  "config.buildcraft.balance.robots.use_config.name": "Brug brugerdefineret robotbalance"
 }

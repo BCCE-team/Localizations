@@ -1,5 +1,11 @@
 {
   "_comment": "Birleştirilmiş BuildCraft dil dosyası; mevcut kaynak koduna göre tamamlandı",
+  "buildcraft.projecte.recipes": "BuildCraft tarifleri",
+  "buildcraft.projecte.recipes.tooltip": "Montaj masası, boru, geçit ve cephe tariflerini EMC hesaplamasına dahil eder.",
+  "buildcraft.projecte.recipes.button": "BuildCraft tarifleri",
+  "buildcraft.projecte.machines": "BuildCraft makine tarifleri",
+  "buildcraft.projecte.machines.tooltip": "API v2 montaj, programlama ve entegrasyon tariflerini EMC hesaplamasına dahil eder.",
+  "buildcraft.projecte.machines.button": "BuildCraft makine tarifleri",
   "gui.buildcraftlib.physics.paused": "Fiziksel yapılarda kullanılamaz",
   "gui.buildcraftlib.update.title": "Yeni bir sürüm mevcut!",
   "gui.buildcraftlib.update.description": "Daha yeni bir BCCE sürümü mevcut.",
@@ -631,7 +637,8 @@
   "tile.zonePlannerBlock.tip": "Robotların çalışma alanlarını oluşturur ve düzenler.",
   "tip.PipeItemsEmerald": "Filtreli eşya çıkarma (sırayla seçme seçeneğiyle)",
   "tip.PipeItemsEmerald.blacklist": "Kara liste",
-  "tip.PipeItemsEmerald.roundrobin": "Round Robin (Sırayla)",
+  "tip.PipeItemsEmerald.roundrobin": "Sırayla (atla)",
+  "tip.PipeItemsEmerald.blocking": "Sırayla (bekle)",
   "tip.PipeItemsEmerald.whitelist": "Beyaz liste",
   "tip.PipeItemsGold": "Eşyaları hızlandırır",
   "tip.PipeItemsIron": "Eşyaları belirli bir yöne yönlendirir",
@@ -1772,6 +1779,8 @@
   "gui.buildcraft.configuration.world": "Dünya",
   "gui.buildcraft.configuration.server": "Sunucu",
   "gui.buildcraft.configuration.balance": "Denge",
+  "gui.buildcraft.configuration.enable_balance": "Özel dengeyi etkinleştir",
+  "gui.buildcraft.configuration.balance_disabled": "Yerleşik denge kullanılıyor",
   "gui.buildcraft.configuration.addons": "Eklentiler",
   "gui.buildcraft.configuration.search": "Arama ayarları...",
   "gui.buildcraft.configuration.general": "Genel",
@@ -2107,5 +2116,7 @@
   "fluid_type.buildcraftenergy.classic.oil": "Petrol",
   "fluid_type.buildcraftenergy.classic.fuel": "Yakıt",
   "item.buildcraftenergy.classic.oil_bucket": "Petrol Kovası",
-  "item.buildcraftenergy.classic.fuel_bucket": "Yakıt Kovası"
+  "item.buildcraftenergy.classic.fuel_bucket": "Yakıt Kovası",
+  "config.buildcraft.balance.machines.use_config.name": "Özel makine dengesini kullan",
+  "config.buildcraft.balance.robots.use_config.name": "Özel robot dengesini kullan"
 }

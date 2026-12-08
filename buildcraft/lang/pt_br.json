@@ -1,5 +1,11 @@
 {
   "_comment": "Arquivo unificado de idioma do BuildCraft; concluído de acordo com as chaves usadas atualmente pelo código.",
+  "buildcraft.projecte.recipes": "Receitas do BuildCraft",
+  "buildcraft.projecte.recipes.tooltip": "Inclui as receitas da mesa de montagem, dos tubos, dos portões lógicos e das fachadas no cálculo de EMC.",
+  "buildcraft.projecte.recipes.button": "Receitas do BuildCraft",
+  "buildcraft.projecte.machines": "Receitas das máquinas do BuildCraft",
+  "buildcraft.projecte.machines.tooltip": "Inclui as receitas de montagem, programação e integração da API v2 no cálculo de EMC.",
+  "buildcraft.projecte.machines.button": "Receitas das máquinas do BuildCraft",
   "gui.buildcraftlib.physics.paused": "Indisponível em estruturas físicas",
   "gui.buildcraftlib.update.title": "Uma nova versão está disponível!",
   "gui.buildcraftlib.update.description": "Uma versão mais recente BCCE está disponível.",
@@ -629,9 +635,10 @@
   "tile.refineryBlock.name": "Refinaria",
   "tile.stampingTableBlock.name": "Mesa de estampagem",
   "tile.zonePlannerBlock.tip": "Cria e edita as áreas de trabalho dos robôs.",
-  "tip.PipeItemsEmerald": "Tubo de extração com filtro",
+  "tip.PipeItemsEmerald": "Extração de itens com filtro (opção de rodízio)",
   "tip.PipeItemsEmerald.blacklist": "Lista de bloqueio",
-  "tip.PipeItemsEmerald.roundrobin": "Rodízio",
+  "tip.PipeItemsEmerald.roundrobin": "Rodízio (pular)",
+  "tip.PipeItemsEmerald.blocking": "Rodízio (aguardar)",
   "tip.PipeItemsEmerald.whitelist": "Lista de permissões",
   "tip.PipeItemsGold": "Acelera itens",
   "tip.PipeItemsIron": "Roteia itens",
@@ -1772,6 +1779,8 @@
   "gui.buildcraft.configuration.world": "Mundo",
   "gui.buildcraft.configuration.server": "Servidor",
   "gui.buildcraft.configuration.balance": "Balanceamento",
+  "gui.buildcraft.configuration.enable_balance": "Ativar balanceamento personalizado",
+  "gui.buildcraft.configuration.balance_disabled": "Usando o balanceamento padrão",
   "gui.buildcraft.configuration.addons": "Complementos",
   "gui.buildcraft.configuration.search": "Configurações de busca...",
   "gui.buildcraft.configuration.general": "Geral",
@@ -2107,5 +2116,7 @@
   "fluid_type.buildcraftenergy.classic.oil": "Petróleo",
   "fluid_type.buildcraftenergy.classic.fuel": "Combustível",
   "item.buildcraftenergy.classic.oil_bucket": "Balde de Petróleo",
-  "item.buildcraftenergy.classic.fuel_bucket": "Balde de Combustível"
+  "item.buildcraftenergy.classic.fuel_bucket": "Balde de Combustível",
+  "config.buildcraft.balance.machines.use_config.name": "Usar balanceamento personalizado das máquinas",
+  "config.buildcraft.balance.robots.use_config.name": "Usar balanceamento personalizado dos robôs"
 }

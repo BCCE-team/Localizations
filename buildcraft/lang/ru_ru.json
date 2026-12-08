@@ -1,5 +1,11 @@
 {
   "_comment": "Русская локализация BuildCraft Community Edition.",
+  "buildcraft.projecte.recipes": "Рецепты BuildCraft",
+  "buildcraft.projecte.recipes.tooltip": "Учитывать рецепты сборочного стола, труб, гейтов и фасадов при расчёте EMC.",
+  "buildcraft.projecte.recipes.button": "Рецепты BuildCraft",
+  "buildcraft.projecte.machines": "Рецепты механизмов BuildCraft",
+  "buildcraft.projecte.machines.tooltip": "Учитывать рецепты сборки, программирования и интеграции API v2 при расчёте EMC.",
+  "buildcraft.projecte.machines.button": "Рецепты механизмов BuildCraft",
   "gui.buildcraftlib.physics.paused": "Недоступно на физических конструкциях",
   "gui.buildcraftlib.update.title": "Доступна новая версия!",
   "gui.buildcraftlib.update.description": "Доступна более новая версия BCCE.",
@@ -629,9 +635,10 @@
   "tile.refineryBlock.name": "Нефтеперерабатывающий завод",
   "tile.stampingTableBlock.name": "Стол штамповки",
   "tile.zonePlannerBlock.tip": "Создаёт и редактирует рабочие зоны роботов.",
-  "tip.PipeItemsEmerald": "Последовательно извлекающая труба",
+  "tip.PipeItemsEmerald": "Извлечение предметов с фильтром (с возможностью циклического выбора)",
   "tip.PipeItemsEmerald.blacklist": "Чёрный список",
-  "tip.PipeItemsEmerald.roundrobin": "По кругу",
+  "tip.PipeItemsEmerald.roundrobin": "По кругу (с пропуском)",
+  "tip.PipeItemsEmerald.blocking": "По кругу (с ожиданием)",
   "tip.PipeItemsEmerald.whitelist": "Белый список",
   "tip.PipeItemsGold": "Ускоряет предметы",
   "tip.PipeItemsIron": "Направляет предметы",
@@ -1772,6 +1779,8 @@
   "gui.buildcraft.configuration.world": "Мир",
   "gui.buildcraft.configuration.server": "Сервер",
   "gui.buildcraft.configuration.balance": "Баланс",
+  "gui.buildcraft.configuration.enable_balance": "Включить пользовательский баланс",
+  "gui.buildcraft.configuration.balance_disabled": "Используется встроенный баланс",
   "gui.buildcraft.configuration.addons": "Дополнения",
   "gui.buildcraft.configuration.search": "Поиск настроек…",
   "gui.buildcraft.configuration.general": "Общие",
@@ -2107,5 +2116,7 @@
   "fluid_type.buildcraftenergy.classic.oil": "Нефть",
   "fluid_type.buildcraftenergy.classic.fuel": "Топливо",
   "item.buildcraftenergy.classic.oil_bucket": "Ведро нефти",
-  "item.buildcraftenergy.classic.fuel_bucket": "Ведро топлива"
+  "item.buildcraftenergy.classic.fuel_bucket": "Ведро топлива",
+  "config.buildcraft.balance.machines.use_config.name": "Использовать пользовательский баланс механизмов",
+  "config.buildcraft.balance.robots.use_config.name": "Использовать пользовательский баланс роботов"
 }

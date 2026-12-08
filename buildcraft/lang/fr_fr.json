@@ -1,5 +1,11 @@
 {
   "_comment": "Fichier de langue BuildCraft unifié ; complété selon les clés actuellement utilisées par le code.",
+  "buildcraft.projecte.recipes": "Recettes de BuildCraft",
+  "buildcraft.projecte.recipes.tooltip": "Inclut les recettes de la table d’assemblage, des tuyaux, des portes logiques et des façades dans le calcul de l’EMC.",
+  "buildcraft.projecte.recipes.button": "Recettes de BuildCraft",
+  "buildcraft.projecte.machines": "Recettes des machines de BuildCraft",
+  "buildcraft.projecte.machines.tooltip": "Inclut les recettes d’assemblage, de programmation et d’intégration de l’API v2 dans le calcul de l’EMC.",
+  "buildcraft.projecte.machines.button": "Recettes des machines de BuildCraft",
   "gui.buildcraftlib.physics.paused": "Non disponible sur les structures physiques",
   "gui.buildcraftlib.update.title": "Une nouvelle version est disponible !",
   "gui.buildcraftlib.update.description": "Une version plus récente (BCCE) est disponible.",
@@ -629,9 +635,10 @@
   "tile.refineryBlock.name": "Raffinerie",
   "tile.stampingTableBlock.name": "Table d'étiquetage",
   "tile.zonePlannerBlock.tip": "Crée et modifie les zones de travail des robots.",
-  "tip.PipeItemsEmerald": "Tuyau d’extraction à répartition cyclique",
+  "tip.PipeItemsEmerald": "Extraction d’objets filtrée (répartition cyclique en option)",
   "tip.PipeItemsEmerald.blacklist": "Liste noire",
-  "tip.PipeItemsEmerald.roundrobin": "Répartition cyclique",
+  "tip.PipeItemsEmerald.roundrobin": "Répartition cyclique (ignorer)",
+  "tip.PipeItemsEmerald.blocking": "Répartition cyclique (attendre)",
   "tip.PipeItemsEmerald.whitelist": "Liste blanche",
   "tip.PipeItemsGold": "Accélère les objets",
   "tip.PipeItemsIron": "Tuyau à sens unique",
@@ -1772,6 +1779,8 @@
   "gui.buildcraft.configuration.world": "Monde",
   "gui.buildcraft.configuration.server": "Serveur",
   "gui.buildcraft.configuration.balance": "Équilibrage",
+  "gui.buildcraft.configuration.enable_balance": "Activer l’équilibrage personnalisé",
+  "gui.buildcraft.configuration.balance_disabled": "Équilibrage intégré utilisé",
   "gui.buildcraft.configuration.addons": "Extensions",
   "gui.buildcraft.configuration.search": "Paramètres de recherche...",
   "gui.buildcraft.configuration.general": "Général",
@@ -2107,5 +2116,7 @@
   "fluid_type.buildcraftenergy.classic.oil": "Pétrole",
   "fluid_type.buildcraftenergy.classic.fuel": "Carburant",
   "item.buildcraftenergy.classic.oil_bucket": "Seau de pétrole",
-  "item.buildcraftenergy.classic.fuel_bucket": "Seau d'essence"
+  "item.buildcraftenergy.classic.fuel_bucket": "Seau d'essence",
+  "config.buildcraft.balance.machines.use_config.name": "Utiliser l’équilibrage personnalisé des machines",
+  "config.buildcraft.balance.robots.use_config.name": "Utiliser l’équilibrage personnalisé des robots"
 }

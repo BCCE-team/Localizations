@@ -1,5 +1,11 @@
 {
   "_comment": "Samengevoegd BuildCraft-taalbestand; aangevuld op basis van de huidige broncode",
+  "buildcraft.projecte.recipes": "BuildCraft-recepten",
+  "buildcraft.projecte.recipes.tooltip": "Neemt recepten van de assemblagetafel, pijpen, poorten en facades mee in de EMC-berekening.",
+  "buildcraft.projecte.recipes.button": "BuildCraft-recepten",
+  "buildcraft.projecte.machines": "BuildCraft-machinerecepten",
+  "buildcraft.projecte.machines.tooltip": "Neemt assemblage-, programmeer- en integratierecepten van API v2 mee in de EMC-berekening.",
+  "buildcraft.projecte.machines.button": "BuildCraft-machinerecepten",
   "gui.buildcraftlib.physics.paused": "Niet beschikbaar op fysieke structuren",
   "gui.buildcraftlib.update.title": "Er is een nieuwe versie beschikbaar!",
   "gui.buildcraftlib.update.description": "Er is een nieuwere BCCE-release beschikbaar.",
@@ -629,9 +635,10 @@
   "tile.refineryBlock.name": "Raffinaderij",
   "tile.stampingTableBlock.name": "Stempeltafel",
   "tile.zonePlannerBlock.tip": "Maakt en bewerkt werkgebieden van robots.",
-  "tip.PipeItemsEmerald": "Om-en-omextractiepijp",
+  "tip.PipeItemsEmerald": "Gefilterde itemextractie (optioneel om beurten)",
   "tip.PipeItemsEmerald.blacklist": "Zwarte lijst",
-  "tip.PipeItemsEmerald.roundrobin": "Om beurten",
+  "tip.PipeItemsEmerald.roundrobin": "Om beurten (overslaan)",
+  "tip.PipeItemsEmerald.blocking": "Om beurten (wachten)",
   "tip.PipeItemsEmerald.whitelist": "Witte lijst",
   "tip.PipeItemsGold": "Versnelt voorwerpen",
   "tip.PipeItemsIron": "Stuurt voorwerpen",
@@ -1772,6 +1779,8 @@
   "gui.buildcraft.configuration.world": "Wereld",
   "gui.buildcraft.configuration.server": "Server",
   "gui.buildcraft.configuration.balance": "Balans",
+  "gui.buildcraft.configuration.enable_balance": "Aangepaste balans inschakelen",
+  "gui.buildcraft.configuration.balance_disabled": "Ingebouwde balans wordt gebruikt",
   "gui.buildcraft.configuration.addons": "Add-ons",
   "gui.buildcraft.configuration.search": "Zoekinstellingen...",
   "gui.buildcraft.configuration.general": "Algemeen",
@@ -2107,5 +2116,7 @@
   "fluid_type.buildcraftenergy.classic.oil": "Olie",
   "fluid_type.buildcraftenergy.classic.fuel": "Brandstof",
   "item.buildcraftenergy.classic.oil_bucket": "Emmer olie",
-  "item.buildcraftenergy.classic.fuel_bucket": "Emmer brandstof"
+  "item.buildcraftenergy.classic.fuel_bucket": "Emmer brandstof",
+  "config.buildcraft.balance.machines.use_config.name": "Aangepaste machinebalans gebruiken",
+  "config.buildcraft.balance.robots.use_config.name": "Aangepaste robotbalans gebruiken"
 }

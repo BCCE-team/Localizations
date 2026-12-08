@@ -1,5 +1,11 @@
 {
   "_comment": "Fullständigt granskad svensk BuildCraft-lokalisering.",
+  "buildcraft.projecte.recipes": "BuildCraft-recept",
+  "buildcraft.projecte.recipes.tooltip": "Tar med monteringsbänkens recept samt rör-, grind- och fasadrecept i EMC-beräkningen.",
+  "buildcraft.projecte.recipes.button": "BuildCraft-recept",
+  "buildcraft.projecte.machines": "BuildCraft-maskinrecept",
+  "buildcraft.projecte.machines.tooltip": "Tar med monterings-, programmerings- och integrationsrecept från API v2 i EMC-beräkningen.",
+  "buildcraft.projecte.machines.button": "BuildCraft-maskinrecept",
   "gui.buildcraftlib.physics.paused": "Ej tillgänglig på fysiska strukturer",
   "gui.buildcraftlib.update.title": "En ny version är tillgänglig!",
   "gui.buildcraftlib.update.description": "En nyare BCCE-version är tillgänglig.",
@@ -629,9 +635,10 @@
   "tile.refineryBlock.name": "Raffinaderi",
   "tile.stampingTableBlock.name": "Stämpelbord",
   "tile.zonePlannerBlock.tip": "Skapar och redigerar robotarnas arbetsområden.",
-  "tip.PipeItemsEmerald": "Uttagsrör med turordning",
+  "tip.PipeItemsEmerald": "Filtrerat uttag av föremål (med valbar turordning)",
   "tip.PipeItemsEmerald.blacklist": "Svartlista",
-  "tip.PipeItemsEmerald.roundrobin": "Turordning",
+  "tip.PipeItemsEmerald.roundrobin": "Turordning (hoppa över)",
+  "tip.PipeItemsEmerald.blocking": "Turordning (vänta)",
   "tip.PipeItemsEmerald.whitelist": "Vitlista",
   "tip.PipeItemsGold": "Ökar föremålens hastighet",
   "tip.PipeItemsIron": "Styr föremålens riktning",
@@ -1772,6 +1779,8 @@
   "gui.buildcraft.configuration.world": "Värld",
   "gui.buildcraft.configuration.server": "Server",
   "gui.buildcraft.configuration.balance": "Balans",
+  "gui.buildcraft.configuration.enable_balance": "Aktivera anpassad balans",
+  "gui.buildcraft.configuration.balance_disabled": "Använder inbyggd balans",
   "gui.buildcraft.configuration.addons": "Tillägg",
   "gui.buildcraft.configuration.search": "Sökinställningar...",
   "gui.buildcraft.configuration.general": "Allmänt",
@@ -2107,5 +2116,7 @@
   "fluid_type.buildcraftenergy.classic.oil": "Olja",
   "fluid_type.buildcraftenergy.classic.fuel": "Bränsle",
   "item.buildcraftenergy.classic.oil_bucket": "Oljehink",
-  "item.buildcraftenergy.classic.fuel_bucket": "Bränslehink"
+  "item.buildcraftenergy.classic.fuel_bucket": "Bränslehink",
+  "config.buildcraft.balance.machines.use_config.name": "Använd anpassad maskinbalans",
+  "config.buildcraft.balance.robots.use_config.name": "Använd anpassad robotbalans"
 }

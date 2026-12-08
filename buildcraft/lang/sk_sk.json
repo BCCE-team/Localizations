@@ -1,5 +1,11 @@
 {
   "_comment": "Slovenská lokalizácia BuildCraftu prevedená z pôvodného repozitára BuildCraft-Localization a doplnená pre aktuálnu verziu.",
+  "buildcraft.projecte.recipes": "Recepty BuildCraftu",
+  "buildcraft.projecte.recipes.tooltip": "Zahŕňa recepty montážneho stola, potrubí, brán a fasád do výpočtu EMC.",
+  "buildcraft.projecte.recipes.button": "Recepty BuildCraftu",
+  "buildcraft.projecte.machines": "Recepty strojov BuildCraftu",
+  "buildcraft.projecte.machines.tooltip": "Zahŕňa recepty montáže, programovania a integrácie z API v2 do výpočtu EMC.",
+  "buildcraft.projecte.machines.button": "Recepty strojov BuildCraftu",
   "gui.buildcraftlib.physics.paused": "Nedostupné na fyzických stavbách",
   "gui.buildcraftlib.update.title": "K dispozícii je nová verzia!",
   "gui.buildcraftlib.update.description": "K dispozícii je novšia verzia BCCE.",
@@ -629,9 +635,10 @@
   "tile.refineryBlock.name": "Rafinéria",
   "tile.stampingTableBlock.name": "Lisovací stôl",
   "tile.zonePlannerBlock.tip": "Vytvára a upravuje pracovné oblasti robotov.",
-  "tip.PipeItemsEmerald": "Extrakčné potrubie riadené zoznamom",
+  "tip.PipeItemsEmerald": "Filtrované vyberanie predmetov (s možnosťou cyklického výberu)",
   "tip.PipeItemsEmerald.blacklist": "Čierna listina",
-  "tip.PipeItemsEmerald.roundrobin": "Poporadí",
+  "tip.PipeItemsEmerald.roundrobin": "Cyklicky (preskočiť)",
+  "tip.PipeItemsEmerald.blocking": "Cyklicky (čakať)",
   "tip.PipeItemsEmerald.whitelist": "Biela listina",
   "tip.PipeItemsGold": "Zrýchľuje predmety",
   "tip.PipeItemsIron": "Smeruje predmety",
@@ -1772,6 +1779,8 @@
   "gui.buildcraft.configuration.world": "Svet",
   "gui.buildcraft.configuration.server": "Server",
   "gui.buildcraft.configuration.balance": "Vyváženie",
+  "gui.buildcraft.configuration.enable_balance": "Povoliť vlastné vyváženie",
+  "gui.buildcraft.configuration.balance_disabled": "Používa sa vstavané vyváženie",
   "gui.buildcraft.configuration.addons": "Doplnky",
   "gui.buildcraft.configuration.search": "Nastavenia vyhľadávania...",
   "gui.buildcraft.configuration.general": "Všeobecné",
@@ -2107,5 +2116,7 @@
   "fluid_type.buildcraftenergy.classic.oil": "Ropa",
   "fluid_type.buildcraftenergy.classic.fuel": "Benzín",
   "item.buildcraftenergy.classic.oil_bucket": "Vedro ropy",
-  "item.buildcraftenergy.classic.fuel_bucket": "Vedro paliva"
+  "item.buildcraftenergy.classic.fuel_bucket": "Vedro paliva",
+  "config.buildcraft.balance.machines.use_config.name": "Použiť vlastné vyváženie strojov",
+  "config.buildcraft.balance.robots.use_config.name": "Použiť vlastné vyváženie robotov"
 }

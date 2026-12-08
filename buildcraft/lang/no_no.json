@@ -1,5 +1,11 @@
 {
   "_comment": "Norsk BuildCraft-lokalisering overført fra det opprinnelige BuildCraft-Localization-arkivet og oppdatert for den gjeldende versjonen.",
+  "buildcraft.projecte.recipes": "BuildCraft-oppskrifter",
+  "buildcraft.projecte.recipes.tooltip": "Tar med oppskrifter fra monteringsbordet samt rør-, port- og fasadeoppskrifter i EMC-beregningen.",
+  "buildcraft.projecte.recipes.button": "BuildCraft-oppskrifter",
+  "buildcraft.projecte.machines": "BuildCraft-maskinoppskrifter",
+  "buildcraft.projecte.machines.tooltip": "Tar med monterings-, programmerings- og integrasjonsoppskrifter fra API v2 i EMC-beregningen.",
+  "buildcraft.projecte.machines.button": "BuildCraft-maskinoppskrifter",
   "gui.buildcraftlib.physics.paused": "Ikke tilgjengelig på fysiske strukturer",
   "gui.buildcraftlib.update.title": "En ny versjon er tilgjengelig!",
   "gui.buildcraftlib.update.description": "En nyere BCCE-utgivelse er tilgjengelig.",
@@ -629,9 +635,10 @@
   "tile.refineryBlock.name": "Raffineri",
   "tile.stampingTableBlock.name": "Stansebord",
   "tile.zonePlannerBlock.tip": "Oppretter og redigerer robotenes arbeidsområder.",
-  "tip.PipeItemsEmerald": "Filtrert uttrekk (kan bruke rundgang)",
+  "tip.PipeItemsEmerald": "Filtrert uttrekk av gjenstander (kan bruke rundgang)",
   "tip.PipeItemsEmerald.blacklist": "Svarteliste",
-  "tip.PipeItemsEmerald.roundrobin": "Rundgang",
+  "tip.PipeItemsEmerald.roundrobin": "Rundgang (hopp over)",
+  "tip.PipeItemsEmerald.blocking": "Rundgang (vent)",
   "tip.PipeItemsEmerald.whitelist": "Hviteliste",
   "tip.PipeItemsGold": "Skyndar på gjenstander",
   "tip.PipeItemsIron": "Øverfør gjenstander",
@@ -1772,6 +1779,8 @@
   "gui.buildcraft.configuration.world": "Verden",
   "gui.buildcraft.configuration.server": "Server",
   "gui.buildcraft.configuration.balance": "Balanse",
+  "gui.buildcraft.configuration.enable_balance": "Aktiver tilpasset balanse",
+  "gui.buildcraft.configuration.balance_disabled": "Bruker innebygd balanse",
   "gui.buildcraft.configuration.addons": "Tillegg",
   "gui.buildcraft.configuration.search": "Søkeinnstillinger...",
   "gui.buildcraft.configuration.general": "Generelt",
@@ -2107,5 +2116,7 @@
   "fluid_type.buildcraftenergy.classic.oil": "Olje",
   "fluid_type.buildcraftenergy.classic.fuel": "Drivstoff",
   "item.buildcraftenergy.classic.oil_bucket": "Oliebøtte",
-  "item.buildcraftenergy.classic.fuel_bucket": "Drivstoffbøtte"
+  "item.buildcraftenergy.classic.fuel_bucket": "Drivstoffbøtte",
+  "config.buildcraft.balance.machines.use_config.name": "Bruk tilpasset maskinbalanse",
+  "config.buildcraft.balance.robots.use_config.name": "Bruk tilpasset robotbalanse"
 }

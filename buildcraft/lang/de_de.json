@@ -1,5 +1,11 @@
 {
   "_comment": "Vollständig überarbeitete deutsche BuildCraft-Lokalisierung.",
+  "buildcraft.projecte.recipes": "BuildCraft-Rezepte",
+  "buildcraft.projecte.recipes.tooltip": "Berücksichtigt Rezepte der Montagebank sowie Rohr-, Gatter- und Fassadenrezepte bei der EMC-Berechnung.",
+  "buildcraft.projecte.recipes.button": "BuildCraft-Rezepte",
+  "buildcraft.projecte.machines": "BuildCraft-Maschinenrezepte",
+  "buildcraft.projecte.machines.tooltip": "Berücksichtigt Montage-, Programmier- und Integrationsrezepte der API v2 bei der EMC-Berechnung.",
+  "buildcraft.projecte.machines.button": "BuildCraft-Maschinenrezepte",
   "gui.buildcraftlib.physics.paused": "Auf physischen Strukturen nicht verfügbar",
   "gui.buildcraftlib.update.title": "Eine neue Version ist verfügbar!",
   "gui.buildcraftlib.update.description": "Eine neuere Version BCCE ist verfügbar.",
@@ -629,9 +635,10 @@
   "tile.refineryBlock.name": "Raffinerie",
   "tile.stampingTableBlock.name": "Stanztisch",
   "tile.zonePlannerBlock.tip": "Erstellt und bearbeitet Arbeitsbereiche von Robotern.",
-  "tip.PipeItemsEmerald": "Entnimmt Gegenstände reihum",
+  "tip.PipeItemsEmerald": "Gefilterte Gegenstandsentnahme (optional reihum)",
   "tip.PipeItemsEmerald.blacklist": "Schwarze Liste",
-  "tip.PipeItemsEmerald.roundrobin": "Reihum",
+  "tip.PipeItemsEmerald.roundrobin": "Reihum (überspringen)",
+  "tip.PipeItemsEmerald.blocking": "Reihum (warten)",
   "tip.PipeItemsEmerald.whitelist": "Weiße Liste",
   "tip.PipeItemsGold": "Beschleunigt Gegenstände",
   "tip.PipeItemsIron": "Leitet Gegenstände",
@@ -1772,6 +1779,8 @@
   "gui.buildcraft.configuration.world": "Welt",
   "gui.buildcraft.configuration.server": "Server",
   "gui.buildcraft.configuration.balance": "Balance",
+  "gui.buildcraft.configuration.enable_balance": "Benutzerdefinierte Balance aktivieren",
+  "gui.buildcraft.configuration.balance_disabled": "Voreingestellte Balance wird verwendet",
   "gui.buildcraft.configuration.addons": "Add-ons",
   "gui.buildcraft.configuration.search": "Einstellungen suchen...",
   "gui.buildcraft.configuration.general": "Allgemein",
@@ -2107,5 +2116,7 @@
   "fluid_type.buildcraftenergy.classic.oil": "Öl",
   "fluid_type.buildcraftenergy.classic.fuel": "Kraftstoff",
   "item.buildcraftenergy.classic.oil_bucket": "Öleimer",
-  "item.buildcraftenergy.classic.fuel_bucket": "Kraftstoffeimer"
+  "item.buildcraftenergy.classic.fuel_bucket": "Kraftstoffeimer",
+  "config.buildcraft.balance.machines.use_config.name": "Benutzerdefinierte Maschinenbalance verwenden",
+  "config.buildcraft.balance.robots.use_config.name": "Benutzerdefinierte Roboterbalance verwenden"
 }

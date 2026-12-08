@@ -1,5 +1,11 @@
 {
   "_comment": "Česká lokalizace BuildCraftu převedená z původního repozitáře BuildCraft-Localization a doplněná pro aktuální verzi.",
+  "buildcraft.projecte.recipes": "Recepty BuildCraftu",
+  "buildcraft.projecte.recipes.tooltip": "Zahrne recepty montážního stolu, trubek, hradel a fasád do výpočtu EMC.",
+  "buildcraft.projecte.recipes.button": "Recepty BuildCraftu",
+  "buildcraft.projecte.machines": "Recepty strojů BuildCraftu",
+  "buildcraft.projecte.machines.tooltip": "Zahrne recepty montáže, programování a integrace z API v2 do výpočtu EMC.",
+  "buildcraft.projecte.machines.button": "Recepty strojů BuildCraftu",
   "gui.buildcraftlib.physics.paused": "Nedostupné na fyzických strukturách",
   "gui.buildcraftlib.update.title": "Je k dispozici nová verze!",
   "gui.buildcraftlib.update.description": "Je k dispozici novější vydání BCCE.",
@@ -629,9 +635,10 @@
   "tile.refineryBlock.name": "Rafinerie",
   "tile.stampingTableBlock.name": "Lisovací stůl",
   "tile.zonePlannerBlock.tip": "Vytváří a upravuje pracovní oblasti robotů.",
-  "tip.PipeItemsEmerald": "Vytahuje jen zadané předměty",
+  "tip.PipeItemsEmerald": "Filtrované vytahování předmětů (s možností cyklického výběru)",
   "tip.PipeItemsEmerald.blacklist": "Černá listina",
-  "tip.PipeItemsEmerald.roundrobin": "Cyklické rozdělování",
+  "tip.PipeItemsEmerald.roundrobin": "Cyklicky (s přeskakováním)",
+  "tip.PipeItemsEmerald.blocking": "Cyklicky (s čekáním)",
   "tip.PipeItemsEmerald.whitelist": "Bílá listina",
   "tip.PipeItemsGold": "Zrychluje předměty",
   "tip.PipeItemsIron": "Směruje předměty pouze jedním výstupem",
@@ -1772,6 +1779,8 @@
   "gui.buildcraft.configuration.world": "Svět",
   "gui.buildcraft.configuration.server": "Server",
   "gui.buildcraft.configuration.balance": "Vyvážení",
+  "gui.buildcraft.configuration.enable_balance": "Povolit vlastní vyvážení",
+  "gui.buildcraft.configuration.balance_disabled": "Používá se vestavěné vyvážení",
   "gui.buildcraft.configuration.addons": "Doplňky",
   "gui.buildcraft.configuration.search": "Nastavení vyhledávání...",
   "gui.buildcraft.configuration.general": "Obecné",
@@ -2107,5 +2116,7 @@
   "fluid_type.buildcraftenergy.classic.oil": "Ropa",
   "fluid_type.buildcraftenergy.classic.fuel": "Lehké palivo",
   "item.buildcraftenergy.classic.oil_bucket": "Kbelík ropy",
-  "item.buildcraftenergy.classic.fuel_bucket": "Kbelík paliva"
+  "item.buildcraftenergy.classic.fuel_bucket": "Kbelík paliva",
+  "config.buildcraft.balance.machines.use_config.name": "Použít vlastní vyvážení strojů",
+  "config.buildcraft.balance.robots.use_config.name": "Použít vlastní vyvážení robotů"
 }

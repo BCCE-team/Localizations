@@ -1,5 +1,11 @@
 {
   "_comment": "BuildCraft 简体中文本地化：统一了常用术语、界面提示和指南用语。",
+  "buildcraft.projecte.recipes": "BuildCraft 配方",
+  "buildcraft.projecte.recipes.tooltip": "将组装台、管道、逻辑门和外观覆盖板的配方纳入 EMC 计算。",
+  "buildcraft.projecte.recipes.button": "BuildCraft 配方",
+  "buildcraft.projecte.machines": "BuildCraft 机器配方",
+  "buildcraft.projecte.machines.tooltip": "将 API v2 的组装、编程和集成配方纳入 EMC 计算。",
+  "buildcraft.projecte.machines.button": "BuildCraft 机器配方",
   "gui.buildcraftlib.physics.paused": "物理结构上不可用",
   "gui.buildcraftlib.update.title": "新版本可用！",
   "gui.buildcraftlib.update.description": "更新的 BCCE 版本可用。",
@@ -629,9 +635,10 @@
   "tile.refineryBlock.name": "精炼厂",
   "tile.stampingTableBlock.name": "压印台",
   "tile.zonePlannerBlock.tip": "创建和编辑机器人的工作区域。",
-  "tip.PipeItemsEmerald": "循环提取管道",
+  "tip.PipeItemsEmerald": "过滤式物品提取（可选循环分配）",
   "tip.PipeItemsEmerald.blacklist": "黑名单",
-  "tip.PipeItemsEmerald.roundrobin": "循环分配",
+  "tip.PipeItemsEmerald.roundrobin": "循环分配（跳过）",
+  "tip.PipeItemsEmerald.blocking": "循环分配（等待）",
   "tip.PipeItemsEmerald.whitelist": "白名单",
   "tip.PipeItemsGold": "加速物品",
   "tip.PipeItemsIron": "改变物品运输路线",
@@ -1772,6 +1779,8 @@
   "gui.buildcraft.configuration.world": "世界",
   "gui.buildcraft.configuration.server": "服务器",
   "gui.buildcraft.configuration.balance": "平衡性",
+  "gui.buildcraft.configuration.enable_balance": "启用自定义平衡",
+  "gui.buildcraft.configuration.balance_disabled": "正在使用内置平衡",
   "gui.buildcraft.configuration.addons": "插件",
   "gui.buildcraft.configuration.search": "搜索设置...",
   "gui.buildcraft.configuration.general": "常规",
@@ -2107,5 +2116,7 @@
   "fluid_type.buildcraftenergy.classic.oil": "原油",
   "fluid_type.buildcraftenergy.classic.fuel": "燃料",
   "item.buildcraftenergy.classic.oil_bucket": "原油桶",
-  "item.buildcraftenergy.classic.fuel_bucket": "燃油桶"
+  "item.buildcraftenergy.classic.fuel_bucket": "燃油桶",
+  "config.buildcraft.balance.machines.use_config.name": "使用自定义机器平衡",
+  "config.buildcraft.balance.robots.use_config.name": "使用自定义机器人平衡"
 }
