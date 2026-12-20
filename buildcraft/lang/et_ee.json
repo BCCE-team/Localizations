@@ -1328,6 +1328,7 @@
   "gui.buildcraftrobotics.robot_processor.max_queue": "Maksimaalne ülesannete järjekord: %s",
   "gui.buildcraftrobotics.robot_processor.disk.required": "Sisesta kõvaketas",
   "gui.buildcraftrobotics.robot_processor.disk.invalid": "Sobimatu kõvaketas",
+  "gui.buildcraftrobotics.robot_processor.disk.disabled": "Maailmas väljas",
   "gui.buildcraftrobotics.robot_processor.disk.power": "Toide MJ toide",
   "gui.buildcraftrobotics.robot_processor.no_linked": "Pole ühendatud",
   "gui.buildcraftrobotics.robot_processor.no_robot_selected": "Robotit pole valitud",

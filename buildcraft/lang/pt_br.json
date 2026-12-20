@@ -1328,6 +1328,7 @@
   "gui.buildcraftrobotics.robot_processor.max_queue": "Fila de tarefas máxima: %s",
   "gui.buildcraftrobotics.robot_processor.disk.required": "Inserir disco rígido",
   "gui.buildcraftrobotics.robot_processor.disk.invalid": "Disco rígido inválido",
+  "gui.buildcraftrobotics.robot_processor.disk.disabled": "Desat. neste mundo",
   "gui.buildcraftrobotics.robot_processor.disk.power": "Fornecer energia MJ",
   "gui.buildcraftrobotics.robot_processor.no_linked": "Nenhum vinculado",
   "gui.buildcraftrobotics.robot_processor.no_robot_selected": "Nenhum robô selecionado",

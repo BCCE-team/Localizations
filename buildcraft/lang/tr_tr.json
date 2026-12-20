@@ -1328,6 +1328,7 @@
   "gui.buildcraftrobotics.robot_processor.max_queue": "Maksimum görev kuyruğu: %s",
   "gui.buildcraftrobotics.robot_processor.disk.required": "Sabit diski tak",
   "gui.buildcraftrobotics.robot_processor.disk.invalid": "Geçersiz sabit disk",
+  "gui.buildcraftrobotics.robot_processor.disk.disabled": "Dünyada kapalı",
   "gui.buildcraftrobotics.robot_processor.disk.power": "Güç sağla MJ",
   "gui.buildcraftrobotics.robot_processor.no_linked": "Bağlantı yok",
   "gui.buildcraftrobotics.robot_processor.no_robot_selected": "Seçili robot yok",

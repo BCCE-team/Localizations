@@ -1328,6 +1328,7 @@
   "gui.buildcraftrobotics.robot_processor.max_queue": "Numero massimo di attività in coda: %s",
   "gui.buildcraftrobotics.robot_processor.disk.required": "Inserisci disco rigido",
   "gui.buildcraftrobotics.robot_processor.disk.invalid": "Disco rigido non valido",
+  "gui.buildcraftrobotics.robot_processor.disk.disabled": "Disatt. nel mondo",
   "gui.buildcraftrobotics.robot_processor.disk.power": "Alimentazione MJ",
   "gui.buildcraftrobotics.robot_processor.no_linked": "Nessun collegamento",
   "gui.buildcraftrobotics.robot_processor.no_robot_selected": "Nessun robot selezionato",

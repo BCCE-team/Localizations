@@ -1328,6 +1328,7 @@
   "gui.buildcraftrobotics.robot_processor.max_queue": "Maksimalni broj zadataka u redu čekanja: %s",
   "gui.buildcraftrobotics.robot_processor.disk.required": "Umetni tvrdi disk",
   "gui.buildcraftrobotics.robot_processor.disk.invalid": "Nevažeći tvrdi disk",
+  "gui.buildcraftrobotics.robot_processor.disk.disabled": "Isključeno u svijetu",
   "gui.buildcraftrobotics.robot_processor.disk.power": "Napajanje MJ",
   "gui.buildcraftrobotics.robot_processor.no_linked": "Nije povezano",
   "gui.buildcraftrobotics.robot_processor.no_robot_selected": "Nije odabran robot",

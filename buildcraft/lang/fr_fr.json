@@ -1328,6 +1328,7 @@
   "gui.buildcraftrobotics.robot_processor.max_queue": "File d'attente de tâches max. : %s",
   "gui.buildcraftrobotics.robot_processor.disk.required": "Insérer un disque dur",
   "gui.buildcraftrobotics.robot_processor.disk.invalid": "Disque dur invalide",
+  "gui.buildcraftrobotics.robot_processor.disk.disabled": "Désact. dans ce monde",
   "gui.buildcraftrobotics.robot_processor.disk.power": "Alimentation : MJ",
   "gui.buildcraftrobotics.robot_processor.no_linked": "Aucun robot ni station lié",
   "gui.buildcraftrobotics.robot_processor.no_robot_selected": "Aucun robot sélectionné",

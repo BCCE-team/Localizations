@@ -1328,6 +1328,7 @@
   "gui.buildcraftrobotics.robot_processor.max_queue": "タスクキュー最大数: %s",
   "gui.buildcraftrobotics.robot_processor.disk.required": "ハードドライブを挿入",
   "gui.buildcraftrobotics.robot_processor.disk.invalid": "無効なハードドライブ",
+  "gui.buildcraftrobotics.robot_processor.disk.disabled": "ワールド設定で無効",
   "gui.buildcraftrobotics.robot_processor.disk.power": "MJ に電源を供給",
   "gui.buildcraftrobotics.robot_processor.no_linked": "リンクされていません",
   "gui.buildcraftrobotics.robot_processor.no_robot_selected": "ロボットが選択されていません",

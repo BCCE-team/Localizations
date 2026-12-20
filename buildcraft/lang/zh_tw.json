@@ -1328,6 +1328,7 @@
   "gui.buildcraftrobotics.robot_processor.max_queue": "最大任務隊列：%s",
   "gui.buildcraftrobotics.robot_processor.disk.required": "插入硬碟",
   "gui.buildcraftrobotics.robot_processor.disk.invalid": "硬碟無效",
+  "gui.buildcraftrobotics.robot_processor.disk.disabled": "已在世界設定中關閉",
   "gui.buildcraftrobotics.robot_processor.disk.power": "供電 MJ",
   "gui.buildcraftrobotics.robot_processor.no_linked": "未綁定機器人或停靠站",
   "gui.buildcraftrobotics.robot_processor.no_robot_selected": "未選擇機器人",

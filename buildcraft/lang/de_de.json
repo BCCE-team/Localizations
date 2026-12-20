@@ -1328,6 +1328,7 @@
   "gui.buildcraftrobotics.robot_processor.max_queue": "Maximale Aufgabenwarteschlange: %s",
   "gui.buildcraftrobotics.robot_processor.disk.required": "Festplatte einlegen",
   "gui.buildcraftrobotics.robot_processor.disk.invalid": "Ungültige Festplatte",
+  "gui.buildcraftrobotics.robot_processor.disk.disabled": "In Weltoptionen aus",
   "gui.buildcraftrobotics.robot_processor.disk.power": "MJ-Energie zuführen",
   "gui.buildcraftrobotics.robot_processor.no_linked": "Keine Roboter oder Stationen verknüpft",
   "gui.buildcraftrobotics.robot_processor.no_robot_selected": "Kein Roboter ausgewählt",

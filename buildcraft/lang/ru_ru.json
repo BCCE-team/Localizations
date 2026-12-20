@@ -1328,6 +1328,7 @@
   "gui.buildcraftrobotics.robot_processor.max_queue": "Лимит очереди: %s",
   "gui.buildcraftrobotics.robot_processor.disk.required": "Вставьте жёсткий диск",
   "gui.buildcraftrobotics.robot_processor.disk.invalid": "Несовместимый жёсткий диск",
+  "gui.buildcraftrobotics.robot_processor.disk.disabled": "Откл. в мире",
   "gui.buildcraftrobotics.robot_processor.disk.power": "Подайте энергию MJ",
   "gui.buildcraftrobotics.robot_processor.no_linked": "Нет привязанных роботов или станций",
   "gui.buildcraftrobotics.robot_processor.no_robot_selected": "Робот не выбран",

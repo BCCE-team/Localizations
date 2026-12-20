@@ -1328,6 +1328,7 @@
   "gui.buildcraftrobotics.robot_processor.max_queue": "Tehtäväjonon maksimimäärä: %s",
   "gui.buildcraftrobotics.robot_processor.disk.required": "Aseta kiintolevy",
   "gui.buildcraftrobotics.robot_processor.disk.invalid": "Virheellinen kiintolevy",
+  "gui.buildcraftrobotics.robot_processor.disk.disabled": "Pois tässä maailmassa",
   "gui.buildcraftrobotics.robot_processor.disk.power": "Syöttö MJ virta",
   "gui.buildcraftrobotics.robot_processor.no_linked": "Ei linkitettyjä",
   "gui.buildcraftrobotics.robot_processor.no_robot_selected": "Ei robottia valittuna",

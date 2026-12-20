@@ -1328,6 +1328,7 @@
   "gui.buildcraftrobotics.robot_processor.max_queue": "Maximální počet úloh ve frontě: %s",
   "gui.buildcraftrobotics.robot_processor.disk.required": "Vložit pevný disk",
   "gui.buildcraftrobotics.robot_processor.disk.invalid": "Neplatný pevný disk",
+  "gui.buildcraftrobotics.robot_processor.disk.disabled": "Vypnuto pro svět",
   "gui.buildcraftrobotics.robot_processor.disk.power": "Napájení MJ",
   "gui.buildcraftrobotics.robot_processor.no_linked": "Žádné propojené",
   "gui.buildcraftrobotics.robot_processor.no_robot_selected": "Není vybrán žádný robot",

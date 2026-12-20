@@ -1328,6 +1328,7 @@
   "gui.buildcraftrobotics.robot_processor.max_queue": "Max uppgiftskö: %s",
   "gui.buildcraftrobotics.robot_processor.disk.required": "Sätt i hårddisk",
   "gui.buildcraftrobotics.robot_processor.disk.invalid": "Ogiltig hårddisk",
+  "gui.buildcraftrobotics.robot_processor.disk.disabled": "Av i den här världen",
   "gui.buildcraftrobotics.robot_processor.disk.power": "Matning MJ ström",
   "gui.buildcraftrobotics.robot_processor.no_linked": "Ingen länkad",
   "gui.buildcraftrobotics.robot_processor.no_robot_selected": "Ingen robot vald",

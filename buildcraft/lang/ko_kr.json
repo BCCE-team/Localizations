@@ -1328,6 +1328,7 @@
   "gui.buildcraftrobotics.robot_processor.max_queue": "최대 작업 대기열: %s",
   "gui.buildcraftrobotics.robot_processor.disk.required": "하드 드라이브 삽입",
   "gui.buildcraftrobotics.robot_processor.disk.invalid": "잘못된 하드 드라이브",
+  "gui.buildcraftrobotics.robot_processor.disk.disabled": "월드 설정에서 꺼짐",
   "gui.buildcraftrobotics.robot_processor.disk.power": "전원 공급 MJ",
   "gui.buildcraftrobotics.robot_processor.no_linked": "연결되지 않음",
   "gui.buildcraftrobotics.robot_processor.no_robot_selected": "로봇이 선택되지 않음",

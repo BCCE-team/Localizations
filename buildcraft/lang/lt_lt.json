@@ -1328,6 +1328,7 @@
   "gui.buildcraftrobotics.robot_processor.max_queue": "Maksimali užduočių eilė: %s",
   "gui.buildcraftrobotics.robot_processor.disk.required": "Įdėti standųjį diską",
   "gui.buildcraftrobotics.robot_processor.disk.invalid": "Netinkamas standusis diskas",
+  "gui.buildcraftrobotics.robot_processor.disk.disabled": "Pasaulyje išjungta",
   "gui.buildcraftrobotics.robot_processor.disk.power": "Maitinimas MJ maitinimas",
   "gui.buildcraftrobotics.robot_processor.no_linked": "Nesusieta",
   "gui.buildcraftrobotics.robot_processor.no_robot_selected": "Robotas nepasirinktas",

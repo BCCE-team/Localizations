@@ -1328,6 +1328,7 @@
   "gui.buildcraftrobotics.robot_processor.max_queue": "Maksymalna liczba zadań w kolejce: %s",
   "gui.buildcraftrobotics.robot_processor.disk.required": "Włóż dysk twardy",
   "gui.buildcraftrobotics.robot_processor.disk.invalid": "Nieprawidłowy dysk twardy",
+  "gui.buildcraftrobotics.robot_processor.disk.disabled": "Wył. dla tego świata",
   "gui.buildcraftrobotics.robot_processor.disk.power": "Zasilanie MJ",
   "gui.buildcraftrobotics.robot_processor.no_linked": "Brak połączonych",
   "gui.buildcraftrobotics.robot_processor.no_robot_selected": "Nie wybrano robota",

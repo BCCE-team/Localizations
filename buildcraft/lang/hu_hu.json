@@ -1328,6 +1328,7 @@
   "gui.buildcraftrobotics.robot_processor.max_queue": "Maximális feladatsor: %s",
   "gui.buildcraftrobotics.robot_processor.disk.required": "Merevlemez behelyezése",
   "gui.buildcraftrobotics.robot_processor.disk.invalid": "Érvénytelen merevlemez",
+  "gui.buildcraftrobotics.robot_processor.disk.disabled": "Kikapcsolva a világban",
   "gui.buildcraftrobotics.robot_processor.disk.power": "Tápellátás MJ tápellátás",
   "gui.buildcraftrobotics.robot_processor.no_linked": "Nincs csatlakoztatva",
   "gui.buildcraftrobotics.robot_processor.no_robot_selected": "Nincs robot kiválasztva",

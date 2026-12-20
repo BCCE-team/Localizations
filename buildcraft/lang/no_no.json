@@ -1328,6 +1328,7 @@
   "gui.buildcraftrobotics.robot_processor.max_queue": "Maks. oppgavekø: %s",
   "gui.buildcraftrobotics.robot_processor.disk.required": "Sett inn harddisk",
   "gui.buildcraftrobotics.robot_processor.disk.invalid": "Ugyldig harddisk",
+  "gui.buildcraftrobotics.robot_processor.disk.disabled": "Av i denne verdenen",
   "gui.buildcraftrobotics.robot_processor.disk.power": "Forsyning MJ strøm",
   "gui.buildcraftrobotics.robot_processor.no_linked": "Ingen koblet",
   "gui.buildcraftrobotics.robot_processor.no_robot_selected": "Ingen robot valgt",

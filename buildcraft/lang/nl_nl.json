@@ -1328,6 +1328,7 @@
   "gui.buildcraftrobotics.robot_processor.max_queue": "Maximale taakwachtrij: %s",
   "gui.buildcraftrobotics.robot_processor.disk.required": "Harde schijf plaatsen",
   "gui.buildcraftrobotics.robot_processor.disk.invalid": "Ongeldige harde schijf",
+  "gui.buildcraftrobotics.robot_processor.disk.disabled": "Uit in deze wereld",
   "gui.buildcraftrobotics.robot_processor.disk.power": "Voeding MJ",
   "gui.buildcraftrobotics.robot_processor.no_linked": "Niet gekoppeld",
   "gui.buildcraftrobotics.robot_processor.no_robot_selected": "Geen robot geselecteerd",
